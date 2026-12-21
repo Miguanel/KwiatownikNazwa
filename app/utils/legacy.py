@@ -88,14 +88,18 @@ def get_legacy_plant(plants_dir, pid):
         _collect_urls(v, urls)
     return {"kategoria": cat, "gatunek": d.get("gatunek"), "nazwa_lacinska": d.get("nazwa_lacinska"),
             "zdjecia": [z for z in (d.get("zdjecia") or []) if isinstance(z, str)],
-            "sekcje": sections, "bibliografia": urls}
+            "sekcje": sections, "bibliografia": urls,
+            "weryfikacja": d.get("weryfikacja") if isinstance(d.get("weryfikacja"), dict) else None}
 
 
 def _text(v):
+    """Tekst pola: zwykly napis albo zweryfikowana informacja {"tekst": ..., "zrodlo": [...]}."""
     if isinstance(v, str):
         return v
     if isinstance(v, dict):
-        return v.get("opis") or v.get("uwaga") or ""
+        if isinstance(v.get("tekst"), str):
+            return v["tekst"]
+        return _text(v.get("opis")) or _text(v.get("uwaga")) or ""
     return ""
 
 
@@ -108,7 +112,7 @@ def legacy_as_plant(plants_dir, pid):
     cechy = raw.get("Cechy") if isinstance(raw.get("Cechy"), dict) else {}
     hist = cechy.get("cechy_i_historia") if isinstance(cechy.get("cechy_i_historia"), dict) else {}
     uwagi = cechy.get("uwagi_i_ostrzezenia") or []
-    ciek = [c for c in (hist.get("ciekawostki") or []) + (raw.get("ciekawostki_kulturowe") or []) if isinstance(c, str)]
+    ciek = [t for t in (_text(c) for c in (hist.get("ciekawostki") or []) + (raw.get("ciekawostki_kulturowe") or [])) if t]
     zbior = [z for z in (raw.get("nazwa_zbioru") or []) if isinstance(z, str)]
     return {
         "id": pid,

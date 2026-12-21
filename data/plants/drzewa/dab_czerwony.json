@@ -12,74 +12,185 @@
     "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Quercus_rubra.jpg/480px-Quercus_rubra.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Quercus_rubra_2.jpg/480px-Quercus_rubra_2.jpg"
   ],
+  "weryfikacja": {
+    "data": "2026-12-21",
+    "uwaga": "Treści tego pliku zostały pierwotnie wygenerowane przez AI (Gemini). Zostały tylko informacje potwierdzone w źródłach; każda ma własne źródło w polu „zrodlo”.",
+    "potwierdzone": 9,
+    "poprawione": 14,
+    "usuniete": 6,
+    "raport": "Raport_weryfikacji_archiwum_Kwiatownika.xlsx"
+  },
   "ciekawostki_kulturowe": [
-    "W Ameryce Północnej dąb czerwony uważany jest za drzewo siły i długowieczności – tubylcze plemiona sadziły go przy obrzędowych miejscach.",
-    "Żołędzie dębu czerwonego były dawniej prażone i używane jako substytut kawy podczas wojen.",
-    "W Polsce sadzony od XVIII wieku jako drzewo ozdobne i leśne – dziś bywa symbolem parków i alei.",
-    "W tradycji północnoamerykańskiej liście dębu czerwonego wkładano do legowisk zwierząt, aby chroniły je przed złymi duchami.",
-    "Jesienią liście dębu czerwonego przebarwiają się na intensywny czerwono-purpurowy kolor, co czyni go jedną z najbardziej efektownych ozdób parkowych."
+    {
+      "tekst": "Prażone żołędzie dębów bywały namiastką kawy, gdy brakowało prawdziwej – m.in. w czasie wojny secesyjnej w USA i w Niemczech podczas I wojny światowej. Żołędzie dębów czerwonych zawierają przy tym szczególnie dużo garbników.",
+      "zrodlo": [
+        "https://en.wikipedia.org/wiki/Acorn"
+      ]
+    },
+    {
+      "tekst": "Do Polski sprowadzony na przełomie XVIII i XIX w. jako drzewo kolekcyjne i ozdobne, a później leśne; najstarsze drzewostany założono w 1798 r.",
+      "zrodlo": [
+        "https://www.gov.pl/attachment/38b49a99-59d2-4f82-a89e-350b8a44f599",
+        "https://lpb-ibl.sggw.edu.pl/article/download/11633/9694/22949"
+      ]
+    },
+    {
+      "tekst": "Jesienią liście przebarwiają się na intensywnie czerwony (czasem brązowy) kolor, dlatego dąb czerwony jest efektownym drzewem parkowym.",
+      "zrodlo": [
+        "https://en.wikipedia.org/wiki/Quercus_rubra",
+        "https://www.gov.pl/attachment/38b49a99-59d2-4f82-a89e-350b8a44f599"
+      ]
+    }
   ],
   "permakultura": {
-    "opis": "Dąb czerwony to drzewo szybko rosnące, zadomowione w Europie. W permakulturze stosowany jest jako element warstwy drzewnej w ogrodach leśnych. Poprawia strukturę gleby przez głęboki system korzeniowy i daje schronienie dla ptaków.",
+    "opis": {
+      "tekst": "Szybko rosnący, w Polsce średnio inwazyjny gatunek obcy: hamuje odnawianie się rodzimych drzew i krzewów, jego wolno rozkładająca się ściółka może zakwaszać glebę, a w płatach z jego dużym udziałem runo niemal zanika i jest mniej gatunków ptaków.",
+      "zrodlo": [
+        "https://www.gov.pl/web/gdos/quercus-rubra---dab-czerwony",
+        "https://www.gov.pl/attachment/38b49a99-59d2-4f82-a89e-350b8a44f599"
+      ]
+    },
     "funkcje": [
-      "Tworzy cień i mikroklimat w ogrodzie leśnym",
-      "Źródło żołędzi, które mogą być wykorzystywane po odpowiedniej obróbce",
-      "Poprawia bioróżnorodność – przyciąga owady i ptaki",
-      "Może stabilizować zbocza i chronić glebę przed erozją"
-    ],
-    "gildie": [
-      "Dobrze rośnie w towarzystwie leszczyny, grabu, lipy i krzewów runa leśnego (marzanki, szczawiku, poziomek)",
-      "Tworzy stabilne ekosystemy w ogrodach parkowych i leśnych"
+      {
+        "tekst": "Popularne drzewo cieniodajne o gęstym ulistnieniu.",
+        "zrodlo": [
+          "https://research.fs.usda.gov/silvics/northern-red-oak"
+        ]
+      },
+      {
+        "tekst": "Daje żołędzie jadalne po wypłukaniu gorzkich garbników.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Quercus_rubra"
+        ]
+      },
+      {
+        "tekst": "Bywa sadzony przy rekultywacji terenów zdegradowanych, np. przy zalesianiu hałd.",
+        "zrodlo": [
+          "https://www.gov.pl/attachment/38b49a99-59d2-4f82-a89e-350b8a44f599"
+        ]
+      }
     ]
   },
   "Cechy": {
     "wystepowanie": {
-      "obszar": "Naturalnie w Ameryce Północnej (Kanada, USA), introdukowany do Europy od XVIII w.",
-      "w_polsce": "Często sadzony w parkach, ogrodach, lasach gospodarczych, szczególnie na Śląsku i w zachodniej Polsce.",
-      "zrodlo": [
-        "https://pl.wikipedia.org/wiki/D%C4%85b_czerwony"
-      ]
+      "obszar": {
+        "tekst": "Naturalnie we wschodniej części Ameryki Północnej (Kanada, USA); do Europy sprowadzony w XVIII w.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Quercus_rubra"
+        ]
+      },
+      "w_polsce": {
+        "tekst": "Częsty składnik lasów gospodarczych w całym kraju (poza najwyższymi partiami Karpat i Sudetów); rośnie też w parkach, ogrodach, przy drogach i na terenach poprzemysłowych.",
+        "zrodlo": [
+          "https://www.gov.pl/web/gdos/quercus-rubra---dab-czerwony",
+          "https://www.gov.pl/attachment/38b49a99-59d2-4f82-a89e-350b8a44f599"
+        ]
+      }
     },
     "opis_botaniczny": {
-      "pokroj": "Drzewo liściaste osiągające 25–30 m wysokości, z szeroką koroną.",
-      "liscie": "Liście duże, klapowane, jesienią przebarwiają się na czerwono.",
-      "kwiaty": "Niepozorne, rozdzielnopłciowe, pojawiają się w maju.",
-      "owoce": "Żołędzie dojrzewające w drugim roku, jajowate, spłaszczone.",
-      "kora": "Młoda gładka i szara, z wiekiem ciemnieje i spęka.",
-      "zrodlo": [
-        "https://www.monaconatureencyclopedia.com/quercus-rubra/"
-      ]
+      "pokroj": {
+        "tekst": "Drzewo liściaste dorastające zwykle do ok. 28 m (wyjątkowo 43 m).",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Quercus_rubra"
+        ]
+      },
+      "liscie": {
+        "tekst": "Liście duże, klapowane (7–11 klap), jesienią przebarwiają się na czerwono.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Quercus_rubra"
+        ]
+      },
+      "kwiaty": {
+        "tekst": "Niepozorne, rozdzielnopłciowe (roślina jednopienna, wiatropylna); kwitnie w maju.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Quercus_rubra",
+          "https://collections.si.edu/search/detail/edanmdm:ofeo-sg_2011-3014A"
+        ]
+      },
+      "owoce": {
+        "tekst": "Żołędzie dojrzewają w drugim roku; podłużnie jajowate, z szeroką, płaską podstawą i płytką miseczką.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Quercus_rubra"
+        ]
+      },
+      "kora": {
+        "tekst": "U młodych drzew gładka i jasnoszara, z wiekiem ciemnieje i spęka płytkimi bruzdami.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Quercus_rubra",
+          "https://biokic4.rc.asu.edu/sandbox/dev/taxa/index.php?tid=46960"
+        ]
+      }
     },
     "wlasciwosci_i_skladniki": [
       {
         "nazwa": "Taniny (garbniki)",
-        "dzialanie": "działanie ściągające, przeciwzapalne, antybakteryjne",
-        "sklad": "taniny katechinowe, kwasy fenolowe",
+        "dzialanie": "kora bogata w garbniki; w badaniach laboratoryjnych ekstrakty z kory działały przeciwutleniająco i przeciwdrobnoustrojowo; garbniki kory dębów działają ściągająco, przeciwzapalnie i przeciwbakteryjnie",
+        "sklad": "garbniki, katechiny, kwasy fenolowe i hydroksycynamonowe",
         "zrodlo": [
-          "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/quercus-rubra"
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9503445",
+          "https://doi.org/10.15587/2519-4852.2023.277969"
         ]
       },
       {
         "nazwa": "Flawonoidy",
-        "dzialanie": "działanie antyoksydacyjne, ochronne na naczynia krwionośne",
-        "sklad": "kwercetyna, katechiny",
+        "dzialanie": "przeciwutleniające",
+        "sklad": "rutyna, glikozyd kwercetyny, luteolina; katechiny (liście)",
         "zrodlo": [
-          "https://pubmed.ncbi.nlm.nih.gov/19650007/"
+          "https://doi.org/10.15587/2519-4852.2023.277969",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9503445"
         ]
       }
     ],
     "cechy_i_historia": {
-      "opis": "Dąb czerwony został sprowadzony do Europy w XVIII wieku jako drzewo ozdobne i szybko zadomowił się w parkach i lasach. W Ameryce był drzewem o znaczeniu rytualnym i praktycznym – żołędzie służyły jako pokarm po usunięciu goryczy, a drewno wykorzystywano w budownictwie.",
+      "opis": {
+        "tekst": "Dąb czerwony sprowadzono do Europy w XVIII w. jako drzewo ozdobne, później sadzono go także w lasach. W Ameryce Północnej rdzenni mieszkańcy jedli jego żołędzie po usunięciu garbników (gotowanie lub moczenie w ługu), a z kory robili napary lecznicze; drewno wykorzystuje się w budownictwie i meblarstwie.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Quercus_rubra",
+          "https://nymf.bbg.org/species/483",
+          "https://collections.si.edu/search/detail/edanmdm:ofeo-sg_2011-3014A"
+        ]
+      },
       "cechy": [
-        "Szybki wzrost – do 1 m rocznie",
-        "Piękne czerwone liście jesienią",
-        "Drewno trwałe, używane w meblarstwie i stolarstwie",
-        "Żołędzie gorzkie, wymagają wypłukania tanin"
+        {
+          "tekst": "Szybki wzrost – w dobrych warunkach 10-letnie drzewo ma 5–6 m; rośnie szybciej niż rodzime dęby europejskie.",
+          "zrodlo": [
+            "https://en.wikipedia.org/wiki/Quercus_rubra",
+            "https://www.gov.pl/attachment/38b49a99-59d2-4f82-a89e-350b8a44f599"
+          ]
+        },
+        {
+          "tekst": "Czerwone liście jesienią.",
+          "zrodlo": [
+            "https://en.wikipedia.org/wiki/Quercus_rubra"
+          ]
+        },
+        {
+          "tekst": "Drewno twarde i mocne (mniej odporne na wilgoć niż drewno dębu białego), używane do mebli, podłóg, boazerii i drzwi.",
+          "zrodlo": [
+            "https://www.inaturalist.org/guide_taxa/501020",
+            "https://www.gov.pl/attachment/38b49a99-59d2-4f82-a89e-350b8a44f599"
+          ]
+        },
+        {
+          "tekst": "Żołędzie gorzkie, wymagają wypłukania garbników.",
+          "zrodlo": [
+            "https://en.wikipedia.org/wiki/Quercus_rubra"
+          ]
+        }
       ],
       "zastosowanie_historyczne": [
-        "Żołędzie jako pokarm w czasach głodu (po wymoczeniu)",
-        "Drewno do budowy domów, mostów i narzędzi",
-        "Symbol siły i ochrony w kulturach indiańskich"
+        {
+          "tekst": "Żołędzie jako pokarm rdzennych mieszkańców Ameryki Północnej – po usunięciu garbników gotowaniem lub moczeniem w ługu.",
+          "zrodlo": [
+            "https://nymf.bbg.org/species/483"
+          ]
+        },
+        {
+          "tekst": "Drewno na podłogi, okleiny, meble, podkłady kolejowe i słupki ogrodzeniowe.",
+          "zrodlo": [
+            "https://en.wikipedia.org/wiki/Quercus_rubra"
+          ]
+        }
       ]
     }
   }

@@ -206,6 +206,9 @@ function showRecipeModal(recipe) {
                 sourceLine.innerHTML = `<i class="bi bi-link-45deg" aria-hidden="true"></i> Źródło: `
                     + `<a href="${esc(first.url)}" target="_blank" rel="noopener nofollow" data-kw-src="${esc(domain)}">${esc(first.name || domain)} ↗</a>`
                     + (all.length > 1 ? ` <span class="recipe-source-more">+${all.length - 1}</span>` : '');
+            } else if (recipe.wygenerowano_ai) {
+                // pierwsze wpisy Kwiatownika: tresc napisana przez model AI, bez zrodla
+                sourceLine.innerHTML = `<i class="bi bi-robot" aria-hidden="true"></i> ${esc(recipe.wygenerowano_ai)}`;
             } else if (all.length) {
                 sourceLine.innerHTML = `<i class="bi bi-book" aria-hidden="true"></i> Źródło: ${esc(String(all[0].name).slice(0, 90))}`
                     + (all.length > 1 ? ` <span class="recipe-source-more">+${all.length - 1}</span>` : '');
@@ -233,6 +236,10 @@ function showRecipeModal(recipe) {
         if(lead) {
             tagsHtml += `<span class="alchemical-tag lead-tag" title="Przepis znany tylko ze wzmianki – bez potwierdzonych składników i kroków">🔎 Wzmianka</span>`;
             plainTextTags += `Wzmianka (bez pełnego przepisu)<br>`;
+        }
+        if(recipe.wygenerowano_ai) {
+            tagsHtml += `<span class="alchemical-tag ai-tag" title="Treść napisana przez model AI, bez potwierdzonego źródła">🤖 ${esc(recipe.wygenerowano_ai)}</span>`;
+            plainTextTags += `${esc(recipe.wygenerowano_ai)}<br>`;
         }
         if(recipe._z_sieci) {
             tagsHtml += `<span class="alchemical-tag web-tag" title="Przepis zebrany z internetu i przetłumaczony przez Siedzibę Kwiatownika">🌐 Z sieci</span>`;

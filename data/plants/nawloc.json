@@ -109,12 +109,11 @@
   "url": {
     "Pokrój": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Solidago_virgaurea_001.JPG/960px-Solidago_virgaurea_001.JPG",
     "Kwiaty": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Solidago_virgaurea_-_Jyv%C3%A4skyl%C3%A4_Huhtasuo.jpg/960px-Solidago_virgaurea_-_Jyv%C3%A4skyl%C3%A4_Huhtasuo.jpg",
-    "Liście": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Solidago_virgaurea_Naw%C5%82o%C4%87_pospolita_2021-08-21_%C5%9Al%C4%99%C5%BCa_01.jpg/960px-Solidago_virgaurea_Naw%C5%82o%C4%87_pospolita_2021-08-21_%C5%9Al%C4%99%C5%BCa_01.jpg",
     "Owoce": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Solidago_virgaurea_frucht.jpeg",
     "Rycina": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Illustration_Solidago_virgaurea0_clean.jpg/960px-Illustration_Solidago_virgaurea0_clean.jpg"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-10-21",
+    "zaktualizowano": "2026-11-27",
     "w_url": true,
     "zdjecia": [
       {
@@ -131,15 +130,6 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Solidago_virgaurea_-_Jyv%C3%A4skyl%C3%A4_Huhtasuo.jpg/960px-Solidago_virgaurea_-_Jyv%C3%A4skyl%C3%A4_Huhtasuo.jpg",
         "plik": "https://commons.wikimedia.org/wiki/File:Solidago_virgaurea_-_Jyv%C3%A4skyl%C3%A4_Huhtasuo.jpg",
         "autor": "Tiia Monto",
-        "licencja": "CC BY-SA 4.0",
-        "licencja_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "zrodlo": "Wikimedia Commons"
-      },
-      {
-        "podpis": "Liście",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Solidago_virgaurea_Naw%C5%82o%C4%87_pospolita_2021-08-21_%C5%9Al%C4%99%C5%BCa_01.jpg/960px-Solidago_virgaurea_Naw%C5%82o%C4%87_pospolita_2021-08-21_%C5%9Al%C4%99%C5%BCa_01.jpg",
-        "plik": "https://commons.wikimedia.org/wiki/File:Solidago_virgaurea_Naw%C5%82o%C4%87_pospolita_2021-08-21_%C5%9Al%C4%99%C5%BCa_01.jpg",
-        "autor": "Agnieszka Kwiecień, Nova",
         "licencja": "CC BY-SA 4.0",
         "licencja_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "zrodlo": "Wikimedia Commons"
@@ -166,23 +156,37 @@
   },
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-10-21",
-    "uporzadkowano": "2026-10-21",
-    "uklad": "deterministyczny: nieznana sekcja None",
+    "zaktualizowano": "2026-11-27",
+    "uporzadkowano": "2026-11-27",
+    "uklad": "deterministyczny",
     "zrodla": [
+      {
+        "nazwa": "Wikipedia (pl): Nawłoć pospolita",
+        "url": "https://pl.wikipedia.org/wiki/Naw%C5%82o%C4%87_pospolita",
+        "jezyk": "pl",
+        "typ": "wikipedia",
+        "nr": 1
+      },
       {
         "nazwa": "Wikipedia (de): Gewöhnliche Goldrute",
         "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnliche_Goldrute",
         "jezyk": "de",
         "typ": "wikipedia",
-        "nr": 1
+        "nr": 2
       },
       {
         "nazwa": "Wikipedia (en): Solidago virgaurea",
         "url": "https://en.wikipedia.org/wiki/Solidago_virgaurea",
         "jezyk": "en",
         "typ": "wikipedia",
-        "nr": 2
+        "nr": 3
+      },
+      {
+        "nazwa": "stronazdrowia.pl",
+        "url": "https://stronazdrowia.pl/polska-mimoza-to-lecznicze-zloto-z-nawloci-zrobisz-miod-i-herbate-ktore-wylecza-przeziebienie/ar/c14-15804936",
+        "jezyk": "pl-PL",
+        "typ": "strona",
+        "nr": 4
       }
     ],
     "sekcje": [
@@ -193,13 +197,33 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "Kwiaty Drobne, żółte, zebrane w koszyczki (od 5 do 14 kwiatków w jednym koszyczku), a te w wiechowate kwiatostany na szczycie łodygi.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3497"
+            ]
+          },
+          {
             "tekst": "Na szczycie łodygi tworzy się wiele małych żółtych koszyczków kwiatowych, tworząc charakterystyczny, wiechowaty kwiatostan.",
             "czesc": "kwiaty",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2022"
+            ]
+          },
+          {
+            "tekst": "Eliptyczne lub lancetowate liście są ząbkowane, a koszyczki kwiatowe są dość duże i tworzą wąskie wiechy lub grona złożone.",
+            "czesc": "liście",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3511"
             ]
           }
         ]
@@ -211,10 +235,20 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Jest rośliną półkryptofitą, rosnącą na suchych, ubogich w składniki odżywcze stanowiskach, takich jak leśne skraje, zarośla i ubogie łąki, preferując lekko kwaśne podłoże.",
+            "tekst": "Rośnie na polanach, w zaroślach i widnych lasach, na miedzach, suchych łąkach i wrzosowiskach.",
             "czesc": null,
             "zrodla": [
               1
+            ],
+            "fakty": [
+              "s3496"
+            ]
+          },
+          {
+            "tekst": "Jest rośliną półkryptofitą, rosnącą na suchych, ubogich w składniki odżywcze stanowiskach, takich jak leśne skraje, zarośla i ubogie łąki, preferując lekko kwaśne podłoże.",
+            "czesc": null,
+            "zrodla": [
+              2
             ],
             "fakty": [
               "s2029"
@@ -224,10 +258,20 @@
             "tekst": "Nawłoć pospolita występuje w całej Europie, a także w Afryce Północnej i w Azji – m.in. w Chinach, Rosji, Indiach i Turcji.",
             "czesc": null,
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2020"
+            ]
+          },
+          {
+            "tekst": "- Nawłoć pospolita (Solidago virgaurea) – rośnie dziko na terenach Europy, Azji, na północy Afryki oraz w Ameryce Północnej.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3510"
             ]
           }
         ]
@@ -242,7 +286,7 @@
             "tekst": "W tradycyjnych preparatach zielarskich wykorzystuje się całe kwiatostany, ponieważ to właśnie one zawierają wszystkie aktywne składniki.",
             "czesc": "kwiaty",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2023"
@@ -252,10 +296,30 @@
             "tekst": "Roślina posiada rozgałęziony podziemny pęd (caudex) oraz zdrewniałe kłącze, które stanowią podstawę jej długowieczności.",
             "czesc": "kłącze",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2021"
+            ]
+          },
+          {
+            "tekst": "Surowiec zielarski: ziele (Herba Solidaginis) zawiera garbniki, kwasy organiczne, saponiny, olejki eteryczne oraz flawonoidy, wśród których najważniejsze to: rutyna i kwercetyna, kwasy wielofenolowe (m.in. kwas kawowy oraz kwas chlorogenowy).",
+            "czesc": "ziele",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3493"
+            ]
+          },
+          {
+            "tekst": "Surowcem leczniczym jest kwitnące ziele nawłoci, czyli złocistożółte koszyczki nawłoci wraz z liśćmi i częścią łodygi.",
+            "czesc": "ziele",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3509"
             ]
           }
         ]
@@ -270,10 +334,38 @@
             "tekst": "Głównymi składnikami są fenolowe glikozydy (Leiocarposid i Virgaureosid A), flawonoidy oraz olejek eteryczny z γ‑kadinenem jako głównym seskwiterpenem.",
             "czesc": null,
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2027"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "zastosowanie_lecznicze",
+        "tytul": "Ziołolecznictwo i medycyna ludowa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Wewnętrznie jest stosowana przy stanach zapalnych dróg moczowych, kamicy nerkowej, skazie moczanowej, pomocniczo w chorobach reumatycznych, nadciśnieniu.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3494"
+            ]
+          },
+          {
+            "tekst": "Kąpiel z dodatkiem nawłoci działa korzystnie na zwiotczałą skórę i mięśnie.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3498"
             ]
           }
         ]
@@ -288,10 +380,20 @@
             "tekst": "Dzięki zawartości flawonoidów można używać jej do barwienia wełny lub bawełny, uzyskując złocisto‑żółty odcień.",
             "czesc": null,
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2028"
+            ]
+          },
+          {
+            "tekst": "W starożytności z liści i kwiatów wytwarzano żółty barwnik.",
+            "czesc": "liście",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3495"
             ]
           }
         ]
@@ -306,10 +408,30 @@
             "tekst": "W XV i XVI wieku w Europie używano jej do leczenia ran, co dało roślinie nazwę „woundwort”.",
             "czesc": null,
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2024"
+            ]
+          },
+          {
+            "tekst": "Nawłoć (Solidago) to nazwa rodzaju roślin astrowatych, które należą do miododajnych i dostarczają cennych surowców leczniczych. Pochodzi ona od łacińskiego solidare lub consolidare, co oznacza wzmacnianie i przywracanie sił.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3506"
+            ]
+          },
+          {
+            "tekst": "Właściwości rośliny ceniono od czasów starożytnych – wśród Germanów nawłoć uchodziła za jedno z najlepszych ziół wspomagających leczenie ran.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3507"
             ]
           }
         ]
@@ -321,13 +443,33 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Petrusstab, Ungsengkraut i Heidnisch Wundkraut to tradycyjne niemieckie nazwy Nawłoć pospolitej.",
+            "tekst": "Inne nazwy zwyczajowe (dawne i ludowe): polska mimoza, złota dziewica, złota rózga, złotnik, włoć, prosiana włoć, głowienki czerwone, urasz.",
             "czesc": null,
             "zrodla": [
               1
             ],
             "fakty": [
+              "s3492"
+            ]
+          },
+          {
+            "tekst": "Petrusstab, Ungsengkraut i Heidnisch Wundkraut to tradycyjne niemieckie nazwy Nawłoć pospolitej.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
               "s2025"
+            ]
+          },
+          {
+            "tekst": "Staropolskie nazwy głównej odmiany rośliny stosowanej w lecznictwie, czyli nawłoci pospolitej czy zwyczajnej (Solidago virgaurea), to m.in. złota rózga, złotnik, złote ziele, prosianowłoć, złota dziewica czy polska mimoza.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3508"
             ]
           }
         ]
@@ -342,7 +484,7 @@
             "tekst": "Roślina jest praktycznie nietoksyczna, lecz przy częstym kontakcie może wywołać alergię skórną, prawdopodobnie spowodowaną seskwiterpenowymi laktonami.",
             "czesc": null,
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2026"
@@ -353,11 +495,20 @@
     ],
     "czesci": {
       "kwiaty": [
+        "s3497",
         "s2022",
         "s2023"
       ],
+      "liście": [
+        "s3511",
+        "s3495"
+      ],
       "kłącze": [
         "s2021"
+      ],
+      "ziele": [
+        "s3493",
+        "s3509"
       ]
     },
     "fakty": [
@@ -480,12 +631,168 @@
           "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnliche_Goldrute"
         },
         "cytat": "Bei der Gewöhnlichen Goldrute handelt es sich um einen Hemikryptophyten. ... wächst an eher trockenen, nährstoffärmeren Standorten wie in lichten Laubwäldern, an trockenen Wald-, Gebüsch- oder Wegrändern und in Magerrasen."
+      },
+      {
+        "id": "s3492",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Inne nazwy zwyczajowe (dawne i ludowe): polska mimoza, złota dziewica, złota rózga, złotnik, włoć, prosiana włoć, głowienki czerwone, urasz.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Nawłoć pospolita",
+          "url": "https://pl.wikipedia.org/wiki/Naw%C5%82o%C4%87_pospolita"
+        },
+        "cytat": "Inne nazwy zwyczajowe (dawne i ludowe): polska mimoza, złota dziewica, złota rózga, złotnik, włoć, prosiana włoć, głowienki czerwone, urasz."
+      },
+      {
+        "id": "s3493",
+        "sekcja": "czesci_rosliny",
+        "czesc": "ziele",
+        "tekst": "Surowiec zielarski: ziele (Herba Solidaginis) zawiera garbniki, kwasy organiczne, saponiny, olejki eteryczne oraz flawonoidy, wśród których najważniejsze to: rutyna i kwercetyna, kwasy wielofenolowe (m.in. kwas kawowy oraz kwas chlorogenowy).",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Nawłoć pospolita",
+          "url": "https://pl.wikipedia.org/wiki/Naw%C5%82o%C4%87_pospolita"
+        },
+        "cytat": "Surowiec zielarski: ziele (Herba Solidaginis) zawiera garbniki, kwasy organiczne, saponiny, olejki eteryczne oraz flawonoidy, wśród których najważniejsze to: rutyna i kwercetyna, kwasy wielofenolowe (m.in. kwas kawowy oraz kwas chlorogenowy"
+      },
+      {
+        "id": "s3494",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": null,
+        "tekst": "Wewnętrznie jest stosowana przy stanach zapalnych dróg moczowych, kamicy nerkowej, skazie moczanowej, pomocniczo w chorobach reumatycznych, nadciśnieniu.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Nawłoć pospolita",
+          "url": "https://pl.wikipedia.org/wiki/Naw%C5%82o%C4%87_pospolita"
+        },
+        "cytat": "Wewnętrznie jest stosowana przy stanach zapalnych dróg moczowych, kamicy nerkowej, skazie moczanowej, pomocniczo w chorobach reumatycznych, nadciśnieniu."
+      },
+      {
+        "id": "s3495",
+        "sekcja": "barwienie",
+        "czesc": "liście",
+        "tekst": "W starożytności z liści i kwiatów wytwarzano żółty barwnik.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Nawłoć pospolita",
+          "url": "https://pl.wikipedia.org/wiki/Naw%C5%82o%C4%87_pospolita"
+        },
+        "cytat": "W starożytności z liści i kwiatów wytwarzano żółty barwnik."
+      },
+      {
+        "id": "s3496",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Rośnie na polanach, w zaroślach i widnych lasach, na miedzach, suchych łąkach i wrzosowiskach.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Nawłoć pospolita",
+          "url": "https://pl.wikipedia.org/wiki/Naw%C5%82o%C4%87_pospolita"
+        },
+        "cytat": "Rośnie na polanach, w zaroślach i widnych lasach, na miedzach, suchych łąkach i wrzosowiskach."
+      },
+      {
+        "id": "s3497",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Kwiaty Drobne, żółte, zebrane w koszyczki (od 5 do 14 kwiatków w jednym koszyczku), a te w wiechowate kwiatostany na szczycie łodygi.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Nawłoć pospolita",
+          "url": "https://pl.wikipedia.org/wiki/Naw%C5%82o%C4%87_pospolita"
+        },
+        "cytat": "Kwiaty Drobne, żółte, zebrane w koszyczki (od 5 do 14 kwiatków w jednym koszyczku), a te w wiechowate kwiatostany na szczycie łodygi."
+      },
+      {
+        "id": "s3498",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": null,
+        "tekst": "Kąpiel z dodatkiem nawłoci działa korzystnie na zwiotczałą skórę i mięśnie.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Nawłoć pospolita",
+          "url": "https://pl.wikipedia.org/wiki/Naw%C5%82o%C4%87_pospolita"
+        },
+        "cytat": "Kąpiel z dodatkiem nawłoci działa korzystnie na zwiotczałą skórę i mięśnie."
+      },
+      {
+        "id": "s3506",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Nawłoć (Solidago) to nazwa rodzaju roślin astrowatych, które należą do miododajnych i dostarczają cennych surowców leczniczych. Pochodzi ona od łacińskiego solidare lub consolidare, co oznacza wzmacnianie i przywracanie sił.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "stronazdrowia.pl",
+          "url": "https://stronazdrowia.pl/polska-mimoza-to-lecznicze-zloto-z-nawloci-zrobisz-miod-i-herbate-ktore-wylecza-przeziebienie/ar/c14-15804936"
+        },
+        "cytat": "Nawłoć (Solidago) to nazwa rodzaju roślin astrowatych, które należą do miododajnych i dostarczają cennych surowców leczniczych. Pochodzi ona od łacińskiego solidare lub consolidare, co oznacza wzmacnianie i przywracanie sił."
+      },
+      {
+        "id": "s3507",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Właściwości rośliny ceniono od czasów starożytnych – wśród Germanów nawłoć uchodziła za jedno z najlepszych ziół wspomagających leczenie ran.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "stronazdrowia.pl",
+          "url": "https://stronazdrowia.pl/polska-mimoza-to-lecznicze-zloto-z-nawloci-zrobisz-miod-i-herbate-ktore-wylecza-przeziebienie/ar/c14-15804936"
+        },
+        "cytat": "Właściwości rośliny ceniono od czasów starożytnych – wśród Germanów nawłoć uchodziła za jedno z najlepszych ziół wspomagających leczenie ran."
+      },
+      {
+        "id": "s3508",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Staropolskie nazwy głównej odmiany rośliny stosowanej w lecznictwie, czyli nawłoci pospolitej czy zwyczajnej (Solidago virgaurea), to m.in. złota rózga, złotnik, złote ziele, prosianowłoć, złota dziewica czy polska mimoza.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "stronazdrowia.pl",
+          "url": "https://stronazdrowia.pl/polska-mimoza-to-lecznicze-zloto-z-nawloci-zrobisz-miod-i-herbate-ktore-wylecza-przeziebienie/ar/c14-15804936"
+        },
+        "cytat": "Staropolskie nazwy głównej odmiany rośliny stosowanej w lecznictwie, czyli nawłoci pospolitej czy zwyczajnej (Solidago virgaurea), to m.in. złota rózga, złotnik, złote ziele, prosianowłoć, złota dziewica czy polska mimoza."
+      },
+      {
+        "id": "s3509",
+        "sekcja": "czesci_rosliny",
+        "czesc": "ziele",
+        "tekst": "Surowcem leczniczym jest kwitnące ziele nawłoci, czyli złocistożółte koszyczki nawłoci wraz z liśćmi i częścią łodygi.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "stronazdrowia.pl",
+          "url": "https://stronazdrowia.pl/polska-mimoza-to-lecznicze-zloto-z-nawloci-zrobisz-miod-i-herbate-ktore-wylecza-przeziebienie/ar/c14-15804936"
+        },
+        "cytat": "Surowcem leczniczym jest kwitnące ziele nawłoci, czyli złocistożółte koszyczki nawłoci wraz z liśćmi i częścią łodygi."
+      },
+      {
+        "id": "s3510",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "- Nawłoć pospolita (Solidago virgaurea) – rośnie dziko na terenach Europy, Azji, na północy Afryki oraz w Ameryce Północnej.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "stronazdrowia.pl",
+          "url": "https://stronazdrowia.pl/polska-mimoza-to-lecznicze-zloto-z-nawloci-zrobisz-miod-i-herbate-ktore-wylecza-przeziebienie/ar/c14-15804936"
+        },
+        "cytat": "- Nawłoć pospolita (Solidago virgaurea) – rośnie dziko na terenach Europy, Azji, na północy Afryki oraz w Ameryce Północnej."
+      },
+      {
+        "id": "s3511",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Eliptyczne lub lancetowate liście są ząbkowane, a koszyczki kwiatowe są dość duże i tworzą wąskie wiechy lub grona złożone.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "stronazdrowia.pl",
+          "url": "https://stronazdrowia.pl/polska-mimoza-to-lecznicze-zloto-z-nawloci-zrobisz-miod-i-herbate-ktore-wylecza-przeziebienie/ar/c14-15804936"
+        },
+        "cytat": "Eliptyczne lub lancetowate liście są ząbkowane, a koszyczki kwiatowe są dość duże i tworzą wąskie wiechy lub grona złożone."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-10-21",
+    "zaktualizowano": "2026-11-27",
     "pola": {
       "identyfikacja.cechy_kluczowe": {
         "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
@@ -499,12 +806,8 @@
         "tresc": [
           {
             "tekst": "Kwiatostan to wydłużona, prosta wiecha (nie rozłożysta jak u nawłoci kanadyjskiej).",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s2022"
-            ]
+            "zrodla": [],
+            "fakty": []
           },
           {
             "tekst": "Koszyczki kwiatowe są znacznie większe (ok. 10-15 mm) niż u gatunków inwazyjnych.",
@@ -520,76 +823,97 @@
             "tekst": "Łodyga jest zazwyczaj pojedyncza, sztywna i często przebarwiona na fioletowo u nasady.",
             "zrodla": [],
             "fakty": []
-          }
-        ],
-        "model": "ollama/SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
-        "wejscie": "0ad87c20d15834cc"
-      },
-      "wymagania.gleba": {
-        "tytul": "Natura i siedlisko - Gleba",
-        "typ": "tekst",
-        "oryginal": "Przepuszczalna, piaszczysto-gliniasta, umiarkowanie żyzna. Znacznie mniej wymagająca niż rośliny ogrodowe, ale nie lubi skrajnych mokradeł.",
-        "tresc": [
-          {
-            "tekst": "Przepuszczalna, piaszczysto-gliniasta, umiarkowanie żyzna.",
-            "zrodla": [],
-            "fakty": []
           },
           {
-            "tekst": "Znacznie mniej wymagająca niż rośliny ogrodowe, ale nie lubi skrajnych mokradeł.",
+            "tekst": "Kwiaty Drobne, żółte, zebrane w koszyczki (od 5 do 14 kwiatków w jednym koszyczku), a te w wiechowate kwiatostany na szczycie łodygi.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3497"
+            ]
+          },
+          {
+            "tekst": "Na szczycie łodygi tworzy się wiele małych żółtych koszyczków kwiatowych, tworząc charakterystyczny, wiechowaty kwiatostan.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s2022"
+            ]
+          },
+          {
+            "tekst": "Eliptyczne lub lancetowate liście są ząbkowane, a koszyczki kwiatowe są dość duże i tworzą wąskie wiechy lub grona złożone.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3511"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "d1dc8057b904bcf6"
+      },
+      "wymagania.ph_gleby": {
+        "tytul": "Natura i siedlisko - pH gleby",
+        "typ": "tekst",
+        "oryginal": "5.0 - 7.0 (Lekko kwaśna do obojętnej).",
+        "tresc": [
+          {
+            "tekst": "5.0 - 7.0 (Lekko kwaśna do obojętnej).",
             "zrodla": [],
             "fakty": []
           },
           {
             "tekst": "Jest rośliną półkryptofitą, rosnącą na suchych, ubogich w składniki odżywcze stanowiskach, takich jak leśne skraje, zarośla i ubogie łąki, preferując lekko kwaśne podłoże.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2029"
             ]
           }
         ],
-        "model": "bez LLM: brak modelu",
-        "wejscie": "05dc7b6d164b3422"
+        "model": "bez LLM",
+        "wejscie": "f9731b956212d4bb"
       },
-      "opis": {
-        "tytul": "Opis - Opis ogólny",
+      "czesci_rosliny.ziele.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Herba Solidaginis: Opis surowca",
         "typ": "tekst",
-        "oryginal": "Wieloletnia bylina rodzima dla polskiego krajobrazu, dorastająca do 100 cm wysokości. W przeciwieństwie do swoich ekspansywnych kuzynem z Ameryki, rośnie zazwyczaj w świetlistych lasach i na polanach. Kwitnie od lipca do września, tworząc sztywne, wyprostowane łodygi zakończone wiechowatymi kwiatostanami o złocistożółtej barwie. Jest uważana za jeden z najskuteczniejszych naturalnych środków odkażających i regenerujących nerki.",
+        "oryginal": "Górne części pędów (ok. 25 cm) zbierane na samym początku kwitnienia.",
         "tresc": [
           {
-            "tekst": "Wieloletnia bylina rodzima dla polskiego krajobrazu, dorastająca do 100 cm wysokości.",
+            "tekst": "Górne części pędów (ok.",
             "zrodla": [],
             "fakty": []
           },
           {
-            "tekst": "W przeciwieństwie do swoich ekspansywnych kuzynem z Ameryki, rośnie zazwyczaj w świetlistych lasach i na polanach.",
+            "tekst": "25 cm) zbierane na samym początku kwitnienia.",
             "zrodla": [],
             "fakty": []
           },
           {
-            "tekst": "Kwitnie od lipca do września, tworząc sztywne, wyprostowane łodygi zakończone wiechowatymi kwiatostanami o złocistożółtej barwie.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Jest uważana za jeden z najskuteczniejszych naturalnych środków odkażających i regenerujących nerki.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Nawłoć pospolita występuje w całej Europie, a także w Afryce Północnej i w Azji – m.in. w Chinach, Rosji, Indiach i Turcji.",
+            "tekst": "Surowiec zielarski: ziele (Herba Solidaginis) zawiera garbniki, kwasy organiczne, saponiny, olejki eteryczne oraz flawonoidy, wśród których najważniejsze to: rutyna i kwercetyna, kwasy wielofenolowe (m.in. kwas kawowy oraz kwas chlorogenowy).",
             "zrodla": [
-              2
+              1
             ],
             "fakty": [
-              "s2020"
+              "s3493"
+            ]
+          },
+          {
+            "tekst": "Surowcem leczniczym jest kwitnące ziele nawłoci, czyli złocistożółte koszyczki nawłoci wraz z liśćmi i częścią łodygi.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3509"
             ]
           }
         ],
-        "model": "bez LLM: brak modelu",
-        "wejscie": "2b82ec6fd32923ef"
+        "model": "bez LLM",
+        "wejscie": "37a45a2389339d6c"
       },
       "czesci_rosliny.ziele.skladniki_aktywne": {
         "tytul": "Surowce i zbiory - Herba Solidaginis: Substancje czynne",
@@ -636,15 +960,47 @@
           {
             "tekst": "Głównymi składnikami są fenolowe glikozydy (Leiocarposid i Virgaureosid A), flawonoidy oraz olejek eteryczny z γ‑kadinenem jako głównym seskwiterpenem.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2027"
             ]
           }
         ],
-        "model": "bez LLM: brak modelu",
+        "model": "bez LLM",
         "wejscie": "6e91bb1b4c2c669a"
+      },
+      "zastosowanie.medyczne": {
+        "tytul": "Praktyczne zastosowanie - Medycyna",
+        "typ": "tekst",
+        "oryginal": "Zapalenie pęcherza i nerek, kamica nerkowa (piasek), dna moczanowa, reumatyzm, przerost prostaty (pomocniczo), biegunki, stany zapalne jamy ustnej (płukanki).",
+        "tresc": [
+          {
+            "tekst": "Zapalenie pęcherza i nerek, kamica nerkowa (piasek), dna moczanowa, reumatyzm, przerost prostaty (pomocniczo), biegunki, stany zapalne jamy ustnej (płukanki).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Wewnętrznie jest stosowana przy stanach zapalnych dróg moczowych, kamicy nerkowej, skazie moczanowej, pomocniczo w chorobach reumatycznych, nadciśnieniu.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3494"
+            ]
+          },
+          {
+            "tekst": "Kąpiel z dodatkiem nawłoci działa korzystnie na zwiotczałą skórę i mięśnie.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3498"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "3440b3da1bf10af0"
       },
       "zastosowanie.rzemieslnicze": {
         "tytul": "Praktyczne zastosowanie - Rzemiosło",
@@ -659,15 +1015,24 @@
           {
             "tekst": "Dzięki zawartości flawonoidów można używać jej do barwienia wełny lub bawełny, uzyskując złocisto‑żółty odcień.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2028"
             ]
+          },
+          {
+            "tekst": "W starożytności z liści i kwiatów wytwarzano żółty barwnik.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3495"
+            ]
           }
         ],
-        "model": "bez LLM: brak modelu",
-        "wejscie": "564bc5982c7a798c"
+        "model": "bez LLM",
+        "wejscie": "d0fd796988e5545a"
       },
       "ciekawostki": {
         "tytul": "Wiedza tajemna - Ciekawostki",
@@ -708,24 +1073,60 @@
           {
             "tekst": "W XV i XVI wieku w Europie używano jej do leczenia ran, co dało roślinie nazwę „woundwort”.",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2024"
             ]
           },
           {
-            "tekst": "Petrusstab, Ungsengkraut i Heidnisch Wundkraut to tradycyjne niemieckie nazwy Nawłoć pospolitej.",
+            "tekst": "Nawłoć (Solidago) to nazwa rodzaju roślin astrowatych, które należą do miododajnych i dostarczają cennych surowców leczniczych. Pochodzi ona od łacińskiego solidare lub consolidare, co oznacza wzmacnianie i przywracanie sił.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3506"
+            ]
+          },
+          {
+            "tekst": "Właściwości rośliny ceniono od czasów starożytnych – wśród Germanów nawłoć uchodziła za jedno z najlepszych ziół wspomagających leczenie ran.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3507"
+            ]
+          },
+          {
+            "tekst": "Inne nazwy zwyczajowe (dawne i ludowe): polska mimoza, złota dziewica, złota rózga, złotnik, włoć, prosiana włoć, głowienki czerwone, urasz.",
             "zrodla": [
               1
             ],
             "fakty": [
+              "s3492"
+            ]
+          },
+          {
+            "tekst": "Petrusstab, Ungsengkraut i Heidnisch Wundkraut to tradycyjne niemieckie nazwy Nawłoć pospolitej.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
               "s2025"
+            ]
+          },
+          {
+            "tekst": "Staropolskie nazwy głównej odmiany rośliny stosowanej w lecznictwie, czyli nawłoci pospolitej czy zwyczajnej (Solidago virgaurea), to m.in. złota rózga, złotnik, złote ziele, prosianowłoć, złota dziewica czy polska mimoza.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3508"
             ]
           }
         ],
-        "model": "bez LLM: brak modelu",
-        "wejscie": "c296b67ae618992a"
+        "model": "bez LLM",
+        "wejscie": "1bd9ded10c323f31"
       },
       "ostrzezenia": {
         "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
@@ -745,34 +1146,86 @@
           {
             "tekst": "Roślina jest praktycznie nietoksyczna, lecz przy częstym kontakcie może wywołać alergię skórną, prawdopodobnie spowodowaną seskwiterpenowymi laktonami.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2026"
             ]
           }
         ],
-        "model": "bez LLM: brak modelu",
+        "model": "bez LLM",
         "wejscie": "628cd15bdd390c84"
       }
     },
     "uzyte_fakty": [
-      "s2020",
       "s2022",
       "s2024",
       "s2025",
       "s2026",
       "s2027",
       "s2028",
-      "s2029"
+      "s2029",
+      "s3492",
+      "s3493",
+      "s3494",
+      "s3495",
+      "s3497",
+      "s3498",
+      "s3506",
+      "s3507",
+      "s3508",
+      "s3509",
+      "s3511"
     ]
   },
   "rozmieszczenie": {
     "wersja": 1,
-    "zaktualizowano": "2026-10-21",
+    "zaktualizowano": "2026-11-27",
     "jak": "reguly",
-    "wejscie": "b73a7d526e065485",
+    "wejscie": "6932e41ddbab3293",
     "wstawki": [
+      {
+        "miejsce": "natura/wystepowanie",
+        "rozdzial": "Natura i siedlisko",
+        "tytul": "Występowanie i zasięg",
+        "ikona": "ra-compass",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Rośnie na polanach, w zaroślach i widnych lasach, na miedzach, suchych łąkach i wrzosowiskach.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s3496"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          },
+          {
+            "tekst": "Nawłoć pospolita występuje w całej Europie, a także w Afryce Północnej i w Azji – m.in. w Chinach, Rosji, Indiach i Turcji.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s2020"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          },
+          {
+            "tekst": "- Nawłoć pospolita (Solidago virgaurea) – rośnie dziko na terenach Europy, Azji, na północy Afryki oraz w Ameryce Północnej.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3510"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          }
+        ]
+      },
       {
         "miejsce": "surowce/czesc:kwiaty",
         "rozdzial": "Surowce i zbiory",
@@ -783,7 +1236,7 @@
           {
             "tekst": "W tradycyjnych preparatach zielarskich wykorzystuje się całe kwiatostany, ponieważ to właśnie one zawierają wszystkie aktywne składniki.",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2023"
@@ -803,7 +1256,7 @@
           {
             "tekst": "Roślina posiada rozgałęziony podziemny pęd (caudex) oraz zdrewniałe kłącze, które stanowią podstawę jej długowieczności.",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2021"

@@ -13,96 +13,255 @@
     "https://upload.wikimedia.org/wikipedia/commons/a/ae/Urtica_dioica_leaves.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/7/7a/Urtica_dioica_flowers.jpg"
   ],
+  "weryfikacja": {
+    "data": "2026-12-21",
+    "uwaga": "Treści tego pliku zostały pierwotnie wygenerowane przez AI (Gemini). Zostały tylko informacje potwierdzone w źródłach; każda ma własne źródło w polu „zrodlo”.",
+    "potwierdzone": 15,
+    "poprawione": 15,
+    "usuniete": 9,
+    "raport": "Raport_weryfikacji_archiwum_Kwiatownika.xlsx"
+  },
   "Ogrodnictwo": {
-    "wystepowanie_i_siedlisko": "Rośnie w całej Europie, Azji i Ameryce Północnej. W Polsce bardzo pospolita – przy drogach, na miedzach, w lasach, ogrodach i siedliskach ruderalnych.",
-    "stanowisko": "Preferuje miejsca nasłonecznione do półcienistych, o umiarkowanej wilgotności.",
-    "gleba": "Najlepiej rośnie na glebach próchnicznych, żyznych, bogatych w azot, wilgotnych.",
-    "podlewanie": "Nie wymaga dodatkowego podlewania poza okresami długiej suszy.",
-    "mrozoodpornosc": "Całkowicie mrozoodporna w warunkach polskich.",
-    "rozmnazanie": "Rozmnaża się głównie wegetatywnie przez kłącza; możliwe też rozmnażanie z nasion.",
-    "uprawa": "Można uprawiać w ogrodach zielarskich lub permakulturowych; wymaga kontroli ze względu na ekspansywność.",
-    "zbior_i_przechowywanie": "Liście i pędy zbiera się od wiosny do lata. Suszyć w cieniu, w przewiewnych miejscach. Korzenie wykopuje się jesienią lub wczesną wiosną.",
-    "zmianowanie_i_wplyw_na_ziemie": "Wzbogaca glebę w azot i próchnicę. Po jej występowaniu poznaje się żyzność gleby.",
-    "towarzystwo_roslin": "Dobrze współgra z chmielem, malinami, krzewami owocowymi i drzewami. W pobliżu roślin uprawnych może być uciążliwa.",
-    "choroby_i_szkodniki": "Odporna na większość szkodników i chorób. Czasami bywa atakowana przez mszyce i grzyby rdzy.",
-    "pojemniki": "Możliwa uprawa w dużych pojemnikach, aby ograniczyć rozrastanie kłączy.",
-    "kalendarz": {
-      "wiosna": "Wschodzi i intensywnie rośnie – zbiór młodych liści.",
-      "lato": "Kontrola rozrastania, zbiór liści i ziela.",
-      "jesien": "Wykopywanie korzeni do celów zielarskich.",
-      "zima": "Stan spoczynku – kłącza zimują w glebie."
+    "wystepowanie_i_siedlisko": {
+      "tekst": "Rodzima w Europie, umiarkowanej Azji i północnej Afryce, dziś rozprzestrzeniona na całym świecie. W Polsce pospolita w całym kraju – w lasach i na siedliskach ruderalnych.",
+      "zrodlo": [
+        "https://en.wikipedia.org/wiki/Urtica_dioica",
+        "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm"
+      ]
     },
-    "zrodlo": [
-      "https://www.ogrodinfo.pl/ogrodnik-polski/pokrzywa-w-ogrodzie/",
-      "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm"
-    ]
+    "stanowisko": {
+      "tekst": "Rośnie w miejscach słonecznych i półcienistych (dobrze znosi umiarkowane zacienienie), na glebach wilgotnych.",
+      "zrodlo": [
+        "https://doi.org/10.1111/j.1365-2745.2009.01575.x",
+        "https://peeref.com/works/11609026",
+        "https://lovethegarden.com/pl-pl/problemy-ogrodnicze/pokrzywa"
+      ]
+    },
+    "gleba": {
+      "tekst": "Gleby żyzne i wilgotne, bogate w azot i fosforany, o odczynie lekko kwaśnym do lekko zasadowego.",
+      "zrodlo": [
+        "https://peeref.com/works/11609026",
+        "https://fermanagh.bsbi.org/urtica-dioica-l"
+      ]
+    },
+    "mrozoodpornosc": {
+      "tekst": "Zimą część nadziemna obumiera do ziemi, a kłącza przezimowują w glebie.",
+      "zrodlo": [
+        "https://en.wikipedia.org/wiki/Urtica_dioica"
+      ]
+    },
+    "rozmnazanie": {
+      "tekst": "Rozrasta się głównie przez poziome kłącza – gęsty łan bywa jednym osobnikiem; rozmnaża się też z nasion.",
+      "zrodlo": [
+        "https://peeref.com/works/11609026",
+        "https://doi.org/10.1111/j.1365-2745.2009.01575.x"
+      ]
+    },
+    "uprawa": {
+      "tekst": "Bywa uprawiana (np. na włókno – potrzebuje mało nawozów i środków ochrony), ale w ogrodzie jest ekspansywna: silne kłącza zagłuszają siewki.",
+      "zrodlo": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9230748",
+        "https://lovethegarden.com/pl-pl/problemy-ogrodnicze/pokrzywa"
+      ]
+    },
+    "zbior_i_przechowywanie": {
+      "tekst": "Liście zbiera się przed kwitnieniem, korzenie wykopuje się jesienią lub wczesną wiosną; surowiec suszy się w przewiewnym miejscu w temperaturze do 40°C.",
+      "zrodlo": [
+        "https://www.medicover.pl/o-zdrowiu/pokrzywa-zwyczajna-wlasciwosci-dzialanie-lecznicze,5022,n,2669",
+        "https://ojs.pum.edu.pl/pomjlifesci/article/download/78/76",
+        "https://www.doz.pl/ziola/z1538-Pokrzywa_zwyczajna"
+      ]
+    },
+    "zmianowanie_i_wplyw_na_ziemie": {
+      "tekst": "Jej obecność wskazuje na gleby żyzne, bogate w azot i fosforany – łany pokrzyw znaczą nawet miejsca dawnych osad.",
+      "zrodlo": [
+        "https://fermanagh.bsbi.org/urtica-dioica-l",
+        "https://herbaria.plants.ox.ac.uk/bol/plants400/profiles/UV/Urticadioica"
+      ]
+    },
+    "choroby_i_szkodniki": {
+      "tekst": "Żeruje na niej wiele owadów, m.in. mszyce (np. Microlophium carnosum, Aphis urticata); bywa porażana przez rdzę (Puccinia iridis) i mączniaka (Erysiphe urticae).",
+      "zrodlo": [
+        "https://bioinfo.org.uk/html/Urtica.htm",
+        "https://repository.rothamsted.ac.uk/item/8q848/potential-value-of-the-fibre-nettle-urtica-dioica-as-a-resource-for-the-nettle-aphid-microlophium-carnosum-and-its-insect-and-fungal-natural-enemies",
+        "https://www.inaturalist.org/guide_taxa/1916187"
+      ]
+    },
+    "kalendarz": {
+      "wiosna": {
+        "tekst": "Zbiór młodych liści (przed kwitnieniem); po sparzeniu są jadalne.",
+        "zrodlo": [
+          "https://www.medicover.pl/o-zdrowiu/pokrzywa-zwyczajna-wlasciwosci-dzialanie-lecznicze,5022,n,2669",
+          "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm"
+        ]
+      },
+      "lato": {
+        "tekst": "Kwitnie od czerwca do października; ziele i liście można zbierać jako surowiec do końca września.",
+        "zrodlo": [
+          "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm",
+          "https://radiokielce.pl/226668/dobroczynne-wlasciwosci-pokrzywy-dostepne-takze-we-wrzesniu-135918"
+        ]
+      },
+      "jesien": {
+        "tekst": "Wykopywanie korzeni do celów zielarskich.",
+        "zrodlo": [
+          "https://www.medicover.pl/o-zdrowiu/pokrzywa-zwyczajna-wlasciwosci-dzialanie-lecznicze,5022,n,2669",
+          "https://ojs.pum.edu.pl/pomjlifesci/article/download/78/76"
+        ]
+      },
+      "zima": {
+        "tekst": "Stan spoczynku – część nadziemna obumiera, kłącza zimują w glebie.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Urtica_dioica"
+        ]
+      }
+    }
   },
   "Cechy": {
-  "opis_botaniczny": {
-    "pokroj": "Bylina dwupienna o wysokości zwykle 30–150 cm (czasem wyższa), tworząca gęste łany dzięki silnym, rozgałęzionym kłączom.",
-    "lodyga": "Prosta, czterokanciasta, sztywna, pokryta parzącymi włoskami.",
-    "liscie": "Naprzeciwległe, jajowato-sercowate, ostro piłkowane, ciemnozielone.",
-    "kwiaty": "Drobne, zielonkawe, zebrane w wiechowate kwiatostany, roślina dwupienna – osobno kwiaty męskie i żeńskie.",
-    "owoce": "Jednonasienne orzeszki, brunatne, błyszczące.",
-    "korzen": "Silne, długie, pełzające kłącza umożliwiające ekspansywne rozrastanie.",
-    "zrodlo": [
-      "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm"
+    "opis_botaniczny": {
+      "pokroj": {
+        "tekst": "Bylina, zwykle dwupienna, średnio ok. 1 m wysokości (do 2 m); dzięki poziomym kłączom tworzy gęste łany.",
+        "zrodlo": [
+          "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm",
+          "https://peeref.com/works/11609026",
+          "https://lovethegarden.com/pl-pl/problemy-ogrodnicze/pokrzywa"
+        ]
+      },
+      "lodyga": {
+        "tekst": "Prosta, czterokanciasta, pokryta krótkimi zwykłymi i dłuższymi parzącymi włoskami.",
+        "zrodlo": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9253158",
+          "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm"
+        ]
+      },
+      "liscie": {
+        "tekst": "Naprzeciwległe, jajowate do lancetowatych, z sercowatą nasadą, ostro piłkowane, ciemno- lub szarozielone.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Urtica_dioica",
+          "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm"
+        ]
+      },
+      "kwiaty": {
+        "tekst": "Drobne, zielonkawe, wiatropylne; męskie w wzniesionych, luźnych wiechach, żeńskie w krótszych, po przekwitnięciu zwisających kwiatostanach – zwykle na osobnych roślinach.",
+        "zrodlo": [
+          "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm",
+          "https://herbaria.plants.ox.ac.uk/bol/plants400/profiles/UV/Urticadioica"
+        ]
+      },
+      "korzen": {
+        "tekst": "Długie, pełzające, żółtawe kłącza, dzięki którym roślina szybko się rozrasta.",
+        "zrodlo": [
+          "https://www.atlas-roslin.pl/gatunki/Urtica_dioica.htm",
+          "https://en.wikipedia.org/wiki/Urtica_dioica"
+        ]
+      }
+    },
+    "permakultura": {
+      "opis": {
+        "tekst": "Roślina wskaźnikowa gleb bogatych w azot i fosforany. Liście lub całe ziele wykorzystuje się w rolnictwie ekologicznym jako naturalny nawóz, np. w postaci gnojówki.",
+        "zrodlo": [
+          "https://fermanagh.bsbi.org/urtica-dioica-l",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921046",
+          "https://www.uws.edu.pl/images/UPH_2023/pliki/pozostale/eksperci/echo2024-17.pdf_-_1.pdf"
+        ]
+      },
+      "funkcje": [
+        {
+          "tekst": "Surowiec do gnojówki – naturalnego nawozu organicznego.",
+          "zrodlo": [
+            "https://www.uws.edu.pl/images/UPH_2023/pliki/pozostale/eksperci/echo2024-17.pdf_-_1.pdf",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921046"
+          ]
+        },
+        {
+          "tekst": "Roślina żywicielska gąsienic wielu motyli, m.in. rusałki pawika, pokrzywnika i admirała. Sama jest wiatropylna, więc nie wabi zapylaczy.",
+          "zrodlo": [
+            "https://www.wythamwoods.ox.ac.uk/article/nettles-urtica-dioica",
+            "https://en.wikipedia.org/wiki/Urtica_dioica",
+            "https://herbaria.plants.ox.ac.uk/bol/plants400/profiles/UV/Urticadioica"
+          ]
+        }
+      ]
+    },
+    "wlasciwosci_i_skladniki": [
+      {
+        "nazwa": "Witamina C",
+        "dzialanie": "liście zawierają dużo witaminy C, która działa przeciwutleniająco",
+        "sklad": "kwas askorbinowy",
+        "zrodlo": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9253158",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921046"
+        ]
+      },
+      {
+        "nazwa": "Żelazo i chlorofil",
+        "dzialanie": "liście są bogate w chlorofil i sole mineralne, m.in. żelaza; chlorofil z pokrzywy pozyskuje się jako barwnik spożywczy E140",
+        "sklad": "chlorofil a i b, sole żelaza",
+        "zrodlo": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921046",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9253158"
+        ]
+      },
+      {
+        "nazwa": "Histamina, acetylocholina, serotonina, kwas mrówkowy",
+        "dzialanie": "składniki płynu z włosków parzących; kwas mrówkowy występuje w niewielkiej ilości, a za ból odpowiadają też inne związki (np. kwas szczawiowy i winowy)",
+        "sklad": "histamina, acetylocholina, serotonina, kwas mrówkowy",
+        "zrodlo": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7918447",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC2803540",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6100552"
+        ]
+      },
+      {
+        "nazwa": "Krzemionka",
+        "dzialanie": "liście zawierają rozpuszczalną krzemionkę",
+        "sklad": "kwas krzemowy",
+        "zrodlo": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921046",
+          "https://www.medicover.pl/o-zdrowiu/pokrzywa-zwyczajna-wlasciwosci-dzialanie-lecznicze,5022,n,2669"
+        ]
+      },
+      {
+        "nazwa": "Flawonoidy",
+        "dzialanie": "przeciwutleniające i przeciwzapalne",
+        "sklad": "kwercetyna, rutyna, kemferol, izoramnetyna",
+        "zrodlo": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921046",
+          "https://core.ac.uk/download/482239631.pdf"
+        ]
+      }
     ]
   },
-
-  "permakultura": {
-    "opis": "Pokrzywa to roślina wskaźnikowa – obecność świadczy o glebie bogatej w azot. Doskonała do kompostów, gnojówek i jako naturalny aktywator gleby.",
-    "funkcje": [
-      "Stymuluje rozwój mikroorganizmów w glebie.",
-      "Naturalny składnik gnojówek wzbogacających ziemię.",
-      "Wabi motyle i owady zapylające.",
-      "Chroni glebę przed erozją, działa jako roślina pionierska."
-    ],
-    "gildie": [
-      "Dobrze rośnie z chmielem, maliną i drzewami owocowymi.",
-      "Może być wkomponowana w żywopłoty ochronne."
-    ],
-    "zrodlo": [
-      "https://permakultura.edu.pl/pokrzywa-w-ogrodzie/"
-    ]
-  },
-  "wlasciwosci_i_skladniki": [
-    {
-      "nazwa": "Witamina C",
-      "dzialanie": "Wzmacnia odporność, działa antyoksydacyjnie.",
-      "sklad": "Kwas askorbinowy",
-      "zrodlo": ["https://www.sciencedirect.com/science/article/pii/S0308814619309643"]
-    },
-    {
-      "nazwa": "Żelazo i chlorofil",
-      "dzialanie": "Wspierają produkcję czerwonych krwinek, poprawiają dotlenienie organizmu.",
-      "sklad": "Fe2+/Fe3+, kompleksy chlorofilowe",
-      "zrodlo": ["https://pubmed.ncbi.nlm.nih.gov/24852757/"]
-    },
-    {
-      "nazwa": "Kwas mrówkowy, histamina, acetylocholina",
-      "dzialanie": "Odpowiadają za właściwości parzące i miejscowe pobudzenie krążenia.",
-      "sklad": "HCOOH, histamina, acetylocholina",
-      "zrodlo": ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7279575/"]
-    },
-    {
-      "nazwa": "Krzemionka",
-      "dzialanie": "Wzmacnia włosy, skórę, paznokcie, wspiera tkankę łączną.",
-      "sklad": "SiO2 (formy biologicznie dostępne)",
-      "zrodlo": ["https://pubmed.ncbi.nlm.nih.gov/17435951/"]
-    },
-    {
-      "nazwa": "Flawonoidy",
-      "dzialanie": "Antyoksydacyjne, przeciwzapalne, wspomagają układ krążenia.",
-      "sklad": "Kwercetyna, rutyna, izoramnetyna",
-      "zrodlo": ["https://www.sciencedirect.com/science/article/pii/S0308814619309643"]
-    }
-  ],
   "ciekawostki_kulturowe": [
-    "W średniowieczu pokrzywa była używana jako roślina włóknodajna – z jej łodyg wytwarzano tkaniny podobne do lnu.",
-    "Liście stosowano w obrzędach ludowych jako ochrona przed złymi mocami.",
-    "W Skandynawii jadano młode pędy w formie zup i puree.",
-    "W Polsce dawniej uważana za roślinę oczyszczającą ciało i duszę.",
-    "W mitologii nordyckiej pokrzywa była poświęcona Thorowi i miała chronić przed piorunami."
-  ]}
+    {
+      "tekst": "Pokrzywa co najmniej od średniowiecza służyła jako pokarm i roślina włóknodajna; jej włókno przypomina lniane, a tkaniny z pokrzywy znano w Europie już w epoce brązu.",
+      "zrodlo": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9230748",
+        "https://cameo.mfa.org/wiki/Nettle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460533"
+      ]
+    },
+    {
+      "tekst": "W wierzeniach ludowych pokrzywa chroniła przed złem – Słowianie używali jej przeciw burzy, rusałkom i czarownicom, a pęki pokrzyw wieszano w chlewach dla ochrony trzody.",
+      "zrodlo": [
+        "https://www.se.pl/styl-zycia/horoskop-i-magia/zaczarowana-roslina-z-basni-andersena-zrobisz-z-niej-zupe-i-poprawisz-drobne-mankamenty-nieskazitelnej-urody-poznaj-magiczne-wlasciwosci-pokrzywy-aa-Y9G9-xr8v-8ZHd.html",
+        "https://theherbalacademy.com/?p=17073"
+      ]
+    },
+    {
+      "tekst": "W Skandynawii z młodych pokrzyw gotuje się wiosną zupę (szw. nässelsoppa).",
+      "zrodlo": [
+        "https://en.wikipedia.org/wiki/Nettle_soup",
+        "https://www.falstaff.com/en/news/wild-green-gold-the-nordic-love-affair-with-nettle"
+      ]
+    },
+    {
+      "tekst": "W skandynawskim folklorze pokrzywę wiązano z Thorem, bogiem gromu – stąd powiedzenie, że piorun nie uderza w pokrzywy; podczas burzy wrzucano ją do ognia, by chronić dom.",
+      "zrodlo": [
+        "https://en.wikipedia.org/wiki/Urtica_dioica",
+        "https://theherbalacademy.com/?p=17073",
+        "https://www.goodreads.com/author_blog_posts/18422707-the-folklore-of-nettles"
+      ]
+    }
+  ]
 }

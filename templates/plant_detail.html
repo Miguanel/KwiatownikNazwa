@@ -16,7 +16,11 @@
 </script>
 {% endblock %}
 {% macro arch_value(v, depth=0) -%}
-    {%- if v is mapping -%}
+    {%- if v is mapping and v.get('tekst') is string -%}
+        {#- zweryfikowana informacja z archiwum: {"tekst": ..., "zrodlo": [adresy]} -#}
+        {{ v.tekst }}{%- set src = v.get('zrodlo') or [] -%}
+        {%- if src %} <span class="arch-src-inline">{% for u in (src if src is not string else [src]) %}{{ arch_value(u, depth + 1) }}{{ ' · ' if not loop.last }}{% endfor %}</span>{% endif -%}
+    {%- elif v is mapping -%}
         <dl class="arch-dl">
         {%- for k, x in v.items() if x not in (None, '', []) and k not in ('zrodlo', 'źródło', 'zrodla') -%}
             <dt>{{ k | replace('_', ' ') | capitalize }}</dt><dd>{{ arch_value(x, depth + 1) }}</dd>
@@ -429,6 +433,9 @@
                         <div class="subtab-content">{{ arch_value(value) }}</div>
                     </details>
                     {% endfor %}
+                    {% if legacy.weryfikacja %}
+                    <p class="arch-verified"><i class="bi bi-patch-check" aria-hidden="true"></i> {{ legacy.weryfikacja.uwaga }}{% if legacy.weryfikacja.data %} Sprawdzono: {{ legacy.weryfikacja.data }}.{% endif %}</p>
+                    {% endif %}
                     {% if legacy.bibliografia %}
                     <details class="grimmoire-subtab" data-kw-zrodla>
                         <summary><i class="ra ra-quill-ink"></i> Bibliografia</summary>
@@ -713,6 +720,9 @@
     .arch-list { margin: 4px 0; padding-left: 18px; }
     .arch-link, .arch-bib a { color: var(--kw-green); font-size: 0.88em; word-break: break-all; }
     .arch-src { font-size: 0.88em; color: var(--kw-muted); }
+    .arch-src-inline { font-size: 0.85em; color: var(--kw-muted); white-space: normal; }
+    .arch-src-inline .arch-link { font-size: 1em; }
+    .arch-verified { font-size: 0.88em; color: var(--kw-muted); border-left: 3px solid var(--kw-green); padding: 4px 10px; margin: 6px 0 10px; }
 
     /* WIEDZA Z SIECI WMONTOWANA W ROZDZIAŁY (blok "scalone") */
     .merged-text .web-ref { font-size: 0.7em; }
@@ -878,7 +888,7 @@
     (function () {
         const UNIT = 'li, p, dd, .chem-link, .task-item, .guild-item, .part-effects, .part-warning, .part-time';
         const ATOM = '.task-item, .guild-item, .chem-link';
-        const SKIP = '.orig-text, .web-note, .web-parts, .web-summary, .arch-src, .kw-label, summary';
+        const SKIP = '.orig-text, .web-note, .web-parts, .web-summary, .arch-src, .arch-src-inline, .arch-verified, .kw-label, summary';
 
         function odmiana(n, f1, f2, f5) {
             if (n === 1) return f1;
