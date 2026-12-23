@@ -174,7 +174,7 @@
   },
   "ostrzezenia": "Nie stosować wewnętrznie odwarów z kory przy niedokrwistości (garbniki blokują żelazo). Kąpiele dębowe są przeciwwskazane przy nadciśnieniu III stopnia.",
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-02",
+    "zaktualizowano": "2026-12-23",
     "w_url": false,
     "zdjecia": [
       {
@@ -221,30 +221,37 @@
   },
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-02",
-    "uporzadkowano": "2026-11-02",
-    "uklad": "deterministyczny: pominiete informacje: [11, 12, 13]",
+    "zaktualizowano": "2026-12-23",
+    "uporzadkowano": "2026-12-23",
+    "uklad": "deterministyczny",
     "zrodla": [
+      {
+        "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+        "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy",
+        "jezyk": "pl",
+        "typ": "wikipedia",
+        "nr": 1
+      },
       {
         "nazwa": "Wikipedia (en): Quercus petraea",
         "url": "https://en.wikipedia.org/wiki/Quercus_petraea",
         "jezyk": "en",
         "typ": "wikipedia",
-        "nr": 1
+        "nr": 2
       },
       {
         "nazwa": "Wikipedia (ja): フユナラ",
         "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A6%E3%83%8A%E3%83%A9",
         "jezyk": "ja",
         "typ": "wikipedia",
-        "nr": 2
+        "nr": 3
       },
       {
         "nazwa": "Wikipedia (zh): 無梗花櫟",
         "url": "https://zh.wikipedia.org/wiki/%E7%84%A1%E6%A2%97%E8%8A%B1%E6%AB%9F",
         "jezyk": "zh",
         "typ": "wikipedia",
-        "nr": 3
+        "nr": 4
       }
     ],
     "sekcje": [
@@ -255,13 +262,93 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Blaszka liściowa ma zazwyczaj 7–14 cm długości i 4–8 cm szerokości, z pięcioma do sześciu klapami po każdej stronie oraz ogonkiem o długości 1 cm.",
+            "tekst": "Hybrydy płodne z gatunkiem Quercus robur, nazywane Quercus × rosacea, występują wszędzie tam, gdzie występują oba gatunki rodzicielskie, i wykazują cechy wspólne dla obu rodziców lub cechy pośrednie między nimi.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2317"
+            ]
+          },
+          {
+            "tekst": "Kora u młodych drzew jest gładka, z czasem staje się szorstka, podłużnie bruzdowata, szarobrązowa.",
+            "czesc": "kora",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2299"
+            ]
+          },
+          {
+            "tekst": "Kwiaty męskie tworzą zielonkawe, zwisające, luźne kotki długości do 5 cm. Ich pylniki są siarkowożółte.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2302"
+            ]
+          },
+          {
+            "tekst": "Dąb bezszypułkowy jest rośliną jednopienną – na tym samym drzewie występują zarówno kwiaty męskie, jak i żeńskie. Kwiaty żeńskie znajdują się na przylistkach.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2314"
+            ]
+          },
+          {
+            "tekst": "Blaszka liściowa zazwyczaj do 12 cm długości i 7 cm szerokości, z 5–8 zatokowato zaokrąglonymi klapami i zbiegającą nasadą (bez uszek przy ogonku).",
             "czesc": "liście",
             "zrodla": [
               1
             ],
             "fakty": [
+              "s2300"
+            ]
+          },
+          {
+            "tekst": "Młode liście pokryte puszystymi włoskami, które z czasem zanikają, pozostając tylko w kątach żyłek przewodzących na dolnej stronie blaszki.",
+            "czesc": "liście",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2301"
+            ]
+          },
+          {
+            "tekst": "Liście mają długość 7–14 centymetrów (2+3⁄4–5+1⁄2 cala) i szerokość 4–8 cm (1+1⁄2–3 cali) szerokości, równomiernie klapowane, z pięcioma lub sześcioma klapami po każdej stronie oraz ogonkiem o długości 1 cm (1⁄2 cala).",
+            "czesc": "liście",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
               "s2332"
+            ]
+          },
+          {
+            "tekst": "Orzechy zwane żołędziami. Jajowate, o długości zwykle 16–26 mm, średnicy 8–14 mm; najgrubsze blisko środka. Miseczka obejmuje tylko żołądź. [...] Waga 1000 sztuk w granicach 1,5-5 kg.",
+            "czesc": "owoce",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2303"
+            ]
+          },
+          {
+            "tekst": "Do istotnych różnic botanicznych w stosunku do dębu szypułkowego (Q. robur) należą liście na ogonkach oraz bezogonkowe (siedzące) żołędzie, od których pochodzi jedna z jego potocznych nazw. [...] Owocem jest żołądź [...], która dojrzewa w ciągu około sześciu miesięcy.",
+            "czesc": "owoce",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2313"
             ]
           }
         ]
@@ -273,23 +360,51 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "W lasach zachodniej Albanii jest to drzewo bardzo powszechne, rozprzestrzenione na równinach i terenach pagórkowatych.",
+            "tekst": "Jest to drzewo bardzo powszechne od Hiszpanii po Norwegię, a także w lasach zachodniej Albanii; występuje na równinach i terenach pagórkowatych.",
             "czesc": null,
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2324"
             ]
           },
           {
-            "tekst": "Drewno tego dębu wykazuje wysoką odporność na gnicie w wilgotnym środowisku, co czyni je idealnym do budowy łodzi i konstrukcji narażonych na kontakt z wodą.",
+            "tekst": "Drewno wykorzystuje się m.in. do budowy konstrukcji szkieletowych, w przemyśle stoczniowym oraz do produkcji dębowych beczek na wino.",
             "czesc": null,
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2325"
+            ]
+          },
+          {
+            "tekst": "Dąb bezszypułkowy (nazwa naukowa: Quercus petraea), znany również jako dąb skalny, występuje w Europie i Anatolii.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2321"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "czesci_rosliny",
+        "tytul": "Części rośliny i surowce",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Nasiona można mielić na proszek używany jako zagęszczacz lub dodatek do pieczywa, po uprzednim usunięciu garbników poprzez prażenie lub płukanie; wyprażone nasiona służą jako zamiennik kawy.",
+            "czesc": "nasiona",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2322"
             ]
           }
         ]
@@ -301,10 +416,20 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Drewno tego gatunku posiada naturalne właściwości mikrobiobójcze, co tradycyjnie było jedną z przyczyn jego szerokiego użycia w budownictwie.",
+            "tekst": "Roślina lecznicza: Ma podobne własności i zastosowanie jak dąb szypułkowy.",
             "czesc": null,
             "zrodla": [
               1
+            ],
+            "fakty": [
+              "s2309"
+            ]
+          },
+          {
+            "tekst": "Drewno to ma również właściwości przeciwbakteryjne.",
+            "czesc": null,
+            "zrodla": [
+              2
             ],
             "fakty": [
               "s2336"
@@ -314,7 +439,7 @@
             "tekst": "Tradycyjna medycyna wykorzystuje bark dębu bezszypułkowego do przygotowania środków przeciwzapalnych, antybakteryjnych i krwawioczących, szczególnie w leczeniu przewlekłych biegunek i krwawień.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2501"
@@ -329,13 +454,87 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "W chińskiej medycynie dąb bezszypułkowy stosowany jest jako środek przeciwzapalny i antybakteryjny, a także jako agent ściągający do leczenia przewlekłych biegunek.",
+            "tekst": "Wywar z kory tego drzewa służy do leczenia przewlekłej biegunki, czerwonki, gorączki przerywanej i krwawień",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2502"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "historia",
+        "tytul": "Historia i nazwa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Drewno dębu bezszypułkowego, nieco bardziej miękkie i lżejsze niż dębu szypułkowego, jest jednym z najbardziej cenionych gatunków drewna i jest powszechnie wykorzystywane.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2310"
+            ]
+          },
+          {
+            "tekst": "Jego epitet gatunkowy „petraea” oznacza „występujący w miejscach skalistych”.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2315"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "kultura",
+        "tytul": "Wierzenia i tradycje",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Dąb bezszypułkowy jest drzewem narodowym Irlandii oraz nieoficjalnym symbolem Walii i Kornwalii.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2312"
+            ]
+          },
+          {
+            "tekst": "„Fuck Tree” to dąb bezszypułkowy rosnący w Hampstead Heath, w północnym Londynie. Drzewo to znajduje się w znanym miejscu spotkań gejów [...] „Fuck Tree” zyskało uznanie w sztuce i kulturze społeczności LGBTQ+",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2319"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "nazwy_ludowe",
+        "tytul": "Nazwy ludowe",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Dąb bezszypułkowy (nazwa naukowa: Quercus petraea), znany również jako dąb skalny, występuje w Europie i Anatolii.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2320"
             ]
           }
         ]
@@ -347,20 +546,20 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Larwy dębosza ość (Pyrrhidium sanguineum), nazwanego na cześć tego dębu, żywią się tkanką na styku kory i drewna martwych pni.",
+            "tekst": "Nazwa walijskiego chrząszcza długorogiego dębowego (Pyrrhidium sanguineum) pochodzi od drzewa, na którym żyje; larwy żerują na granicy kory i martwego drewna.",
             "czesc": "kora",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2334"
             ]
           },
           {
-            "tekst": "Ziarna dębu bezszypułkowego zawierają taniny, które powodują gorzki smak; dlatego przed spożyciem muszą być prażone lub przepłukane w celu usunięcia toksycznych składników.",
+            "tekst": "W nasionach znajdują się garbniki, które nadają im gorzki smak",
             "czesc": "nasiona",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2500"
@@ -375,10 +574,10 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "W przeciwieństwie do dębu szypułkowego, gatunek ten preferuje tereny o wysokości powyżej 300 m n.p.m., z większym opadem deszczu oraz glebami słabo zasobnymi, kamienistymi i piaszczystymi, o odczynie łącznym do lekko kwaśnego.",
+            "tekst": "Występuje na terenach wyżynnych położonych na wysokości powyżej 300 m (984 ft), charakteryzujących się większą ilością opadów oraz płytkimi, kwaśnymi, piaszczystymi glebami.",
             "czesc": null,
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2335"
@@ -393,20 +592,90 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Wielkość i skład barku dębu bezszypułkowego pozwala na wykorzystanie go jako materiał do produkcji kleju, który po wycięciu z barku może być spożywany w formie jednego z naturalnych klejów roślinnych.",
+            "tekst": "Występuje głównie w środkowej i południowej Europie od Hiszpanii i Irlandii na zachodzie po europejską część Rosji na wschodzie; na północy sięga południowej części Półwyspu Skandynawskiego i krajów bałtyckich; obecny jest w Azji w rejonie Kaukazu, Azji Mniejszej i Iranie.",
             "czesc": null,
             "zrodla": [
-              3
+              1
+            ],
+            "fakty": [
+              "s2304"
+            ]
+          },
+          {
+            "tekst": "W Polsce gatunek jest rozpowszechniony z wyjątkiem północnego wschodu i Karpat.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2305"
+            ]
+          },
+          {
+            "tekst": "Preferuje klimat umiarkowany, łagodny i wilgotny. [...] Najlepiej rośnie na glebach piaszczysto-gliniastych, lekko kwaśnych.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2306"
+            ]
+          },
+          {
+            "tekst": "Najwyżej stwierdzone wystepowanie - Alpy i Pireneje – 1800 m n.p.m., góry Elbrusu w Azji - 2400 m n.p.m. W Polsce na ogół nie przekracza wysokości 550 m n.p.m. Najwyżej odnotowano go w Gorcach – 750 m n.p.m.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2307"
+            ]
+          },
+          {
+            "tekst": "Kwitnie w maju, ok. 2 tygodnie później niż dąb szypułkowy. [...] Drzewo zaczyna owocować w wieku 40–50 lat, a gdy rośnie w zwarciu jeszcze później.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2308"
+            ]
+          },
+          {
+            "tekst": "Szczególnie nadaje się do budownictwa wodnego ze względu na swoją dużą wytrzymałość na gnicie. Wykorzystuje się je także do budowy antałków, w których leżakują cenne alkohole.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2311"
+            ]
+          },
+          {
+            "tekst": "Drewno to ma również właściwości przeciwbakteryjne.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2318"
+            ]
+          },
+          {
+            "tekst": "W korze tego drzewa znajduje się jadalna substancja żelatynowa",
+            "czesc": null,
+            "zrodla": [
+              4
             ],
             "fakty": [
               "s2499"
             ]
           },
           {
-            "tekst": "Liście dębu bezszypułkowego emitują substancje odstraszające ślimaki i larwy gąsienic, co chroni roślinę przed szkodnikami.",
+            "tekst": "Substancja zawarta w liściach dębu bezszypułkowego odstrasza ślimaki i chrząszcze",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2503"
@@ -416,33 +685,56 @@
             "tekst": "Gąsienice rosnące na drzewie tworzą gąsienicowe pęcherze, z których można uzyskać taniny oraz barwniki i atramenty.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2504"
             ]
           },
           {
-            "tekst": "Drzewo dębu bezszypułkowego daje twardą, odporną na gnicie drewnianą masę, która przy procesie termicznego przetwarzania pozwala uzyskać tar, octan, olej i taniny.",
+            "tekst": "Z części drzewnej można uzyskać smołę, kwas octowy, olejek destylowany z drewna oraz garbniki.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2505"
+            ]
+          },
+          {
+            "tekst": "Jesienią, gdy plony żołędzi są obfite (w latach obfitości), zwierzęta tradycyjnie wypasane są pod drzewami w celu ich utuczenia.",
+            "czesc": "owoce",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2316"
             ]
           }
         ]
       }
     ],
     "czesci": {
-      "liście": [
-        "s2332"
-      ],
       "kora": [
+        "s2299",
         "s2334"
       ],
+      "kwiaty": [
+        "s2302",
+        "s2314"
+      ],
+      "liście": [
+        "s2300",
+        "s2301",
+        "s2332"
+      ],
+      "owoce": [
+        "s2303",
+        "s2313",
+        "s2316"
+      ],
       "nasiona": [
+        "s2322",
         "s2500"
       ]
     },
@@ -451,7 +743,7 @@
         "id": "s2324",
         "sekcja": "wystepowanie",
         "czesc": null,
-        "tekst": "W lasach zachodniej Albanii jest to drzewo bardzo powszechne, rozprzestrzenione na równinach i terenach pagórkowatych.",
+        "tekst": "Jest to drzewo bardzo powszechne od Hiszpanii po Norwegię, a także w lasach zachodniej Albanii; występuje na równinach i terenach pagórkowatych.",
         "jezyk": "ja",
         "zrodlo": {
           "nazwa": "Wikipedia (ja): フユナラ",
@@ -463,7 +755,7 @@
         "id": "s2325",
         "sekcja": "wystepowanie",
         "czesc": null,
-        "tekst": "Drewno tego dębu wykazuje wysoką odporność na gnicie w wilgotnym środowisku, co czyni je idealnym do budowy łodzi i konstrukcji narażonych na kontakt z wodą.",
+        "tekst": "Drewno wykorzystuje się m.in. do budowy konstrukcji szkieletowych, w przemyśle stoczniowym oraz do produkcji dębowych beczek na wino.",
         "jezyk": "ja",
         "zrodlo": {
           "nazwa": "Wikipedia (ja): フユナラ",
@@ -475,7 +767,7 @@
         "id": "s2332",
         "sekcja": "opis",
         "czesc": "liście",
-        "tekst": "Blaszka liściowa ma zazwyczaj 7–14 cm długości i 4–8 cm szerokości, z pięcioma do sześciu klapami po każdej stronie oraz ogonkiem o długości 1 cm.",
+        "tekst": "Liście mają długość 7–14 centymetrów (2+3⁄4–5+1⁄2 cala) i szerokość 4–8 cm (1+1⁄2–3 cali) szerokości, równomiernie klapowane, z pięcioma lub sześcioma klapami po każdej stronie oraz ogonkiem o długości 1 cm (1⁄2 cala).",
         "jezyk": "en",
         "zrodlo": {
           "nazwa": "Wikipedia (en): Quercus petraea",
@@ -487,7 +779,7 @@
         "id": "s2334",
         "sekcja": "bezpieczenstwo",
         "czesc": "kora",
-        "tekst": "Larwy dębosza ość (Pyrrhidium sanguineum), nazwanego na cześć tego dębu, żywią się tkanką na styku kory i drewna martwych pni.",
+        "tekst": "Nazwa walijskiego chrząszcza długorogiego dębowego (Pyrrhidium sanguineum) pochodzi od drzewa, na którym żyje; larwy żerują na granicy kory i martwego drewna.",
         "jezyk": "en",
         "zrodlo": {
           "nazwa": "Wikipedia (en): Quercus petraea",
@@ -499,7 +791,7 @@
         "id": "s2335",
         "sekcja": "uprawa",
         "czesc": null,
-        "tekst": "W przeciwieństwie do dębu szypułkowego, gatunek ten preferuje tereny o wysokości powyżej 300 m n.p.m., z większym opadem deszczu oraz glebami słabo zasobnymi, kamienistymi i piaszczystymi, o odczynie łącznym do lekko kwaśnego.",
+        "tekst": "Występuje na terenach wyżynnych położonych na wysokości powyżej 300 m (984 ft), charakteryzujących się większą ilością opadów oraz płytkimi, kwaśnymi, piaszczystymi glebami.",
         "jezyk": "en",
         "zrodlo": {
           "nazwa": "Wikipedia (en): Quercus petraea",
@@ -511,7 +803,7 @@
         "id": "s2336",
         "sekcja": "zastosowanie_lecznicze",
         "czesc": null,
-        "tekst": "Drewno tego gatunku posiada naturalne właściwości mikrobiobójcze, co tradycyjnie było jedną z przyczyn jego szerokiego użycia w budownictwie.",
+        "tekst": "Drewno to ma również właściwości przeciwbakteryjne.",
         "jezyk": "en",
         "zrodlo": {
           "nazwa": "Wikipedia (en): Quercus petraea",
@@ -523,7 +815,7 @@
         "id": "s2499",
         "sekcja": "ciekawostki",
         "czesc": null,
-        "tekst": "Wielkość i skład barku dębu bezszypułkowego pozwala na wykorzystanie go jako materiał do produkcji kleju, który po wycięciu z barku może być spożywany w formie jednego z naturalnych klejów roślinnych.",
+        "tekst": "W korze tego drzewa znajduje się jadalna substancja żelatynowa",
         "jezyk": "zh",
         "zrodlo": {
           "nazwa": "Wikipedia (zh): 無梗花櫟",
@@ -535,7 +827,7 @@
         "id": "s2500",
         "sekcja": "bezpieczenstwo",
         "czesc": "nasiona",
-        "tekst": "Ziarna dębu bezszypułkowego zawierają taniny, które powodują gorzki smak; dlatego przed spożyciem muszą być prażone lub przepłukane w celu usunięcia toksycznych składników.",
+        "tekst": "W nasionach znajdują się garbniki, które nadają im gorzki smak",
         "jezyk": "zh",
         "zrodlo": {
           "nazwa": "Wikipedia (zh): 無梗花櫟",
@@ -559,7 +851,7 @@
         "id": "s2502",
         "sekcja": "medycyna_wschodu",
         "czesc": null,
-        "tekst": "W chińskiej medycynie dąb bezszypułkowy stosowany jest jako środek przeciwzapalny i antybakteryjny, a także jako agent ściągający do leczenia przewlekłych biegunek.",
+        "tekst": "Wywar z kory tego drzewa służy do leczenia przewlekłej biegunki, czerwonki, gorączki przerywanej i krwawień",
         "jezyk": "zh",
         "zrodlo": {
           "nazwa": "Wikipedia (zh): 無梗花櫟",
@@ -571,7 +863,7 @@
         "id": "s2503",
         "sekcja": "ciekawostki",
         "czesc": null,
-        "tekst": "Liście dębu bezszypułkowego emitują substancje odstraszające ślimaki i larwy gąsienic, co chroni roślinę przed szkodnikami.",
+        "tekst": "Substancja zawarta w liściach dębu bezszypułkowego odstrasza ślimaki i chrząszcze",
         "jezyk": "zh",
         "zrodlo": {
           "nazwa": "Wikipedia (zh): 無梗花櫟",
@@ -595,20 +887,383 @@
         "id": "s2505",
         "sekcja": "ciekawostki",
         "czesc": null,
-        "tekst": "Drzewo dębu bezszypułkowego daje twardą, odporną na gnicie drewnianą masę, która przy procesie termicznego przetwarzania pozwala uzyskać tar, octan, olej i taniny.",
+        "tekst": "Z części drzewnej można uzyskać smołę, kwas octowy, olejek destylowany z drewna oraz garbniki.",
         "jezyk": "zh",
         "zrodlo": {
           "nazwa": "Wikipedia (zh): 無梗花櫟",
           "url": "https://zh.wikipedia.org/wiki/%E7%84%A1%E6%A2%97%E8%8A%B1%E6%AB%9F"
         },
         "cytat": "木質部份則可以生產焦油、醋酸、木餾油和鞣質"
+      },
+      {
+        "id": "s2299",
+        "sekcja": "opis",
+        "czesc": "kora",
+        "tekst": "Kora u młodych drzew jest gładka, z czasem staje się szorstka, podłużnie bruzdowata, szarobrązowa.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Kora u młodych drzew jest gładka, z czasem staje się szorstka, podłużnie bruzdowata, szarobrązowa."
+      },
+      {
+        "id": "s2300",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Blaszka liściowa zazwyczaj do 12 cm długości i 7 cm szerokości, z 5–8 zatokowato zaokrąglonymi klapami i zbiegającą nasadą (bez uszek przy ogonku).",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Blaszka liściowa zazwyczaj do 12 cm długości i 7 cm szerokości, z 5–8 zatokowato zaokrąglonymi klapami i zbiegającą nasadą (bez uszek przy ogonku)."
+      },
+      {
+        "id": "s2301",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Młode liście pokryte puszystymi włoskami, które z czasem zanikają, pozostając tylko w kątach żyłek przewodzących na dolnej stronie blaszki.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Młode liście pokryte puszystymi włoskami, które z czasem zanikają, pozostając tylko w kątach żyłek przewodzących na dolnej stronie blaszki."
+      },
+      {
+        "id": "s2302",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Kwiaty męskie tworzą zielonkawe, zwisające, luźne kotki długości do 5 cm. Ich pylniki są siarkowożółte.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Kwiaty męskie tworzą zielonkawe, zwisające, luźne kotki długości do 5 cm. Ich pylniki są siarkowożółte."
+      },
+      {
+        "id": "s2303",
+        "sekcja": "opis",
+        "czesc": "owoce",
+        "tekst": "Orzechy zwane żołędziami. Jajowate, o długości zwykle 16–26 mm, średnicy 8–14 mm; najgrubsze blisko środka. Miseczka obejmuje tylko żołądź. [...] Waga 1000 sztuk w granicach 1,5-5 kg.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Orzechy zwane żołędziami. Jajowate, o długości zwykle 16–26 mm, średnicy 8–14 mm; najgrubsze blisko środka. Miseczka obejmuje tylko żołądź. [...] Waga 1000 sztuk w granicach 1,5-5 kg."
+      },
+      {
+        "id": "s2304",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Występuje głównie w środkowej i południowej Europie od Hiszpanii i Irlandii na zachodzie po europejską część Rosji na wschodzie; na północy sięga południowej części Półwyspu Skandynawskiego i krajów bałtyckich; obecny jest w Azji w rejonie Kaukazu, Azji Mniejszej i Iranie.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Występuje głównie w środkowej i południowej Europie od Hiszpanii i Irlandii na zachodzie po europejską część Rosji na wschodzie; na północy sięga południowej części Półwyspu Skandynawskiego i krajów bałtyckich; obecny jest w Azji w rejonie "
+      },
+      {
+        "id": "s2305",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "W Polsce gatunek jest rozpowszechniony z wyjątkiem północnego wschodu i Karpat.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "W Polsce gatunek jest rozpowszechniony z wyjątkiem północnego wschodu i Karpat."
+      },
+      {
+        "id": "s2306",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Preferuje klimat umiarkowany, łagodny i wilgotny. [...] Najlepiej rośnie na glebach piaszczysto-gliniastych, lekko kwaśnych.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Preferuje klimat umiarkowany, łagodny i wilgotny. [...] Najlepiej rośnie na glebach piaszczysto-gliniastych, lekko kwaśnych."
+      },
+      {
+        "id": "s2307",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Najwyżej stwierdzone wystepowanie - Alpy i Pireneje – 1800 m n.p.m., góry Elbrusu w Azji - 2400 m n.p.m. W Polsce na ogół nie przekracza wysokości 550 m n.p.m. Najwyżej odnotowano go w Gorcach – 750 m n.p.m.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Najwyżej stwierdzone wystepowanie - Alpy i Pireneje – 1800 m n.p.m., góry Elbrusu w Azji - 2400 m n.p.m. W Polsce na ogół nie przekracza wysokości 550 m n.p.m. Najwyżej odnotowano go w Gorcach – 750 m n.p.m."
+      },
+      {
+        "id": "s2308",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Kwitnie w maju, ok. 2 tygodnie później niż dąb szypułkowy. [...] Drzewo zaczyna owocować w wieku 40–50 lat, a gdy rośnie w zwarciu jeszcze później.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Kwitnie w maju, ok. 2 tygodnie później niż dąb szypułkowy. [...] Drzewo zaczyna owocować w wieku 40–50 lat, a gdy rośnie w zwarciu jeszcze później."
+      },
+      {
+        "id": "s2309",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": null,
+        "tekst": "Roślina lecznicza: Ma podobne własności i zastosowanie jak dąb szypułkowy.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Roślina lecznicza: Ma podobne własności i zastosowanie jak dąb szypułkowy."
+      },
+      {
+        "id": "s2310",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Drewno dębu bezszypułkowego, nieco bardziej miękkie i lżejsze niż dębu szypułkowego, jest jednym z najbardziej cenionych gatunków drewna i jest powszechnie wykorzystywane.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Drewno dębu bezszypułkowego, nieco bardziej miękkie i lżejsze niż dębu szypułkowego, jest jednym z najbardziej cenionych gatunków drewna i jest powszechnie wykorzystywane."
+      },
+      {
+        "id": "s2311",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Szczególnie nadaje się do budownictwa wodnego ze względu na swoją dużą wytrzymałość na gnicie. Wykorzystuje się je także do budowy antałków, w których leżakują cenne alkohole.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Dąb bezszypułkowy",
+          "url": "https://pl.wikipedia.org/wiki/D%C4%85b_bezszypu%C5%82kowy"
+        },
+        "cytat": "Szczególnie nadaje się do budownictwa wodnego ze względu na swoją dużą wytrzymałość na gnicie. Wykorzystuje się je także do budowy antałków, w których leżakują cenne alkohole."
+      },
+      {
+        "id": "s2312",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "Dąb bezszypułkowy jest drzewem narodowym Irlandii oraz nieoficjalnym symbolem Walii i Kornwalii.",
+        "jezyk": "en",
+        "zrodlo": {
+          "nazwa": "Wikipedia (en): Quercus petraea",
+          "url": "https://en.wikipedia.org/wiki/Quercus_petraea"
+        },
+        "cytat": "The sessile oak is the national tree of Ireland, and an unofficial emblem in Wales and Cornwall."
+      },
+      {
+        "id": "s2313",
+        "sekcja": "opis",
+        "czesc": "owoce",
+        "tekst": "Do istotnych różnic botanicznych w stosunku do dębu szypułkowego (Q. robur) należą liście na ogonkach oraz bezogonkowe (siedzące) żołędzie, od których pochodzi jedna z jego potocznych nazw. [...] Owocem jest żołądź [...], która dojrzewa w ciągu około sześciu miesięcy.",
+        "jezyk": "en",
+        "zrodlo": {
+          "nazwa": "Wikipedia (en): Quercus petraea",
+          "url": "https://en.wikipedia.org/wiki/Quercus_petraea"
+        },
+        "cytat": "Significant botanical differences from pedunculate oak (Q. robur) include the stalked leaves, and the stalkless (sessile) acorns from which one of its common names is derived. [...] The fruit is an acorn [...] which matures in about six mon"
+      },
+      {
+        "id": "s2314",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Dąb bezszypułkowy jest rośliną jednopienną – na tym samym drzewie występują zarówno kwiaty męskie, jak i żeńskie. Kwiaty żeńskie znajdują się na przylistkach.",
+        "jezyk": "en",
+        "zrodlo": {
+          "nazwa": "Wikipedia (en): Quercus petraea",
+          "url": "https://en.wikipedia.org/wiki/Quercus_petraea"
+        },
+        "cytat": "Sessile oak is monoecious, with both male and female flowers found on the same tree. The female flowers are found on bracts."
+      },
+      {
+        "id": "s2315",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Jego epitet gatunkowy „petraea” oznacza „występujący w miejscach skalistych”.",
+        "jezyk": "en",
+        "zrodlo": {
+          "nazwa": "Wikipedia (en): Quercus petraea",
+          "url": "https://en.wikipedia.org/wiki/Quercus_petraea"
+        },
+        "cytat": "Its specific epithet petraea means \"of rocky places\"."
+      },
+      {
+        "id": "s2316",
+        "sekcja": "ciekawostki",
+        "czesc": "owoce",
+        "tekst": "Jesienią, gdy plony żołędzi są obfite (w latach obfitości), zwierzęta tradycyjnie wypasane są pod drzewami w celu ich utuczenia.",
+        "jezyk": "en",
+        "zrodlo": {
+          "nazwa": "Wikipedia (en): Quercus petraea",
+          "url": "https://en.wikipedia.org/wiki/Quercus_petraea"
+        },
+        "cytat": "During autumns with good acorn crops (the mast years), animals are traditionally grazed under the trees to fatten them."
+      },
+      {
+        "id": "s2317",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Hybrydy płodne z gatunkiem Quercus robur, nazywane Quercus × rosacea, występują wszędzie tam, gdzie występują oba gatunki rodzicielskie, i wykazują cechy wspólne dla obu rodziców lub cechy pośrednie między nimi.",
+        "jezyk": "en",
+        "zrodlo": {
+          "nazwa": "Wikipedia (en): Quercus petraea",
+          "url": "https://en.wikipedia.org/wiki/Quercus_petraea"
+        },
+        "cytat": "Fertile hybrids with Quercus robur named Quercus × rosacea are found wherever the two parent species occur and share or are intermediate in characters between the parents."
+      },
+      {
+        "id": "s2318",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Drewno to ma również właściwości przeciwbakteryjne.",
+        "jezyk": "en",
+        "zrodlo": {
+          "nazwa": "Wikipedia (en): Quercus petraea",
+          "url": "https://en.wikipedia.org/wiki/Quercus_petraea"
+        },
+        "cytat": "The wood also has antimicrobial properties."
+      },
+      {
+        "id": "s2319",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "„Fuck Tree” to dąb bezszypułkowy rosnący w Hampstead Heath, w północnym Londynie. Drzewo to znajduje się w znanym miejscu spotkań gejów [...] „Fuck Tree” zyskało uznanie w sztuce i kulturze społeczności LGBTQ+",
+        "jezyk": "en",
+        "zrodlo": {
+          "nazwa": "Wikipedia (en): Quercus petraea",
+          "url": "https://en.wikipedia.org/wiki/Quercus_petraea"
+        },
+        "cytat": "The Fuck Tree is a sessile oak tree located in Hampstead Heath, north London. The tree is located in an established gay cruising area [...] The Fuck Tree has gained recognition in LGBTQ+ art and culture"
+      },
+      {
+        "id": "s2320",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Dąb bezszypułkowy (nazwa naukowa: Quercus petraea), znany również jako dąb skalny, występuje w Europie i Anatolii.",
+        "jezyk": "zh",
+        "zrodlo": {
+          "nazwa": "Wikipedia (zh): 無梗花櫟",
+          "url": "https://zh.wikipedia.org/wiki/%E7%84%A1%E6%A2%97%E8%8A%B1%E6%AB%9F"
+        },
+        "cytat": "無梗花櫟（學名：Quercus petraea），又稱岩生櫟，分佈於歐洲及安納托利亞。"
+      },
+      {
+        "id": "s2321",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Dąb bezszypułkowy (nazwa naukowa: Quercus petraea), znany również jako dąb skalny, występuje w Europie i Anatolii.",
+        "jezyk": "zh",
+        "zrodlo": {
+          "nazwa": "Wikipedia (zh): 無梗花櫟",
+          "url": "https://zh.wikipedia.org/wiki/%E7%84%A1%E6%A2%97%E8%8A%B1%E6%AB%9F"
+        },
+        "cytat": "無梗花櫟（學名：Quercus petraea），又稱岩生櫟，分佈於歐洲及安納托利亞。"
+      },
+      {
+        "id": "s2322",
+        "sekcja": "czesci_rosliny",
+        "czesc": "nasiona",
+        "tekst": "Nasiona można mielić na proszek używany jako zagęszczacz lub dodatek do pieczywa, po uprzednim usunięciu garbników poprzez prażenie lub płukanie; wyprażone nasiona służą jako zamiennik kawy.",
+        "jezyk": "zh",
+        "zrodlo": {
+          "nazwa": "Wikipedia (zh): 無梗花櫟",
+          "url": "https://zh.wikipedia.org/wiki/%E7%84%A1%E6%A2%97%E8%8A%B1%E6%AB%9F"
+        },
+        "cytat": "無梗花櫟的種子可以食用，例如將其磨成粉末做成增稠劑或者混入穀類麵包中。但是種子中有會產生苦味的鞣質，故需要用火烤或者水洗等方法將之除去。其烘烤過的種子可以做成咖啡代替品。"
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-02",
+    "zaktualizowano": "2026-12-23",
     "pola": {
+      "opis": {
+        "tytul": "Opis - Opis ogólny",
+        "typ": "tekst",
+        "oryginal": "Majestatyczne drzewo liściaste, osiągające do 30-35 m wysokości. W odróżnieniu od swojego brata (dębu szypułkowego), posiada smuklejszą sylwetkę i prosty pień, który częściej zachowuje się aż do wierzchołka korony. Jest gatunkiem bardziej odpornym na suszę i uboższe gleby, często dominującym w lasach wyżynnych i górskich. Długowieczny, dożywający 500-800 lat.",
+        "tresc": [
+          {
+            "tekst": "Majestatyczne drzewo liściaste, osiągające do 30-35 m wysokości.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W odróżnieniu od swojego brata (dębu szypułkowego), posiada smuklejszą sylwetkę i prosty pień, który częściej zachowuje się aż do wierzchołka korony.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jest gatunkiem bardziej odpornym na suszę i uboższe gleby, często dominującym w lasach wyżynnych i górskich.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Długowieczny, dożywający 500-800 lat.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Hybrydy płodne z gatunkiem Quercus robur, nazywane Quercus × rosacea, występują wszędzie tam, gdzie występują oba gatunki rodzicielskie, i wykazują cechy wspólne dla obu rodziców lub cechy pośrednie między nimi.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2317"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "7e0ae5e44e5acf6a"
+      },
+      "czesci_rosliny.kora.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Cortex Quercus: Opis surowca",
+        "typ": "tekst",
+        "oryginal": "Pozyskiwana z młodych, gładkich pni i gałęzi o srebrzystej barwie (tzw. kora lustrzana). Zawiera najwięcej garbników przed wytworzeniem martwicy korkowej.",
+        "tresc": [
+          {
+            "tekst": "Pozyskiwana z młodych, gładkich pni i gałęzi o srebrzystej barwie (tzw. kora lustrzana).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Zawiera najwięcej garbników przed wytworzeniem martwicy korkowej.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kora u młodych drzew jest gładka, z czasem staje się szorstka, podłużnie bruzdowata, szarobrązowa.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2299"
+            ]
+          },
+          {
+            "tekst": "W korze tego drzewa znajduje się jadalna substancja żelatynowa",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2499"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "8b033c1b0be4927f"
+      },
       "identyfikacja.cechy_kluczowe": {
         "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
         "typ": "lista",
@@ -620,32 +1275,147 @@
         ],
         "tresc": [
           {
-            "tekst": "Owoce (żołędzie) są siedzące – wyrastają bezpośrednio na gałązkach i nie posiadają długich szypułek.",
+            "tekst": "Owoce (żołędzie) są 'siedzące' – wyrastają bezpośrednio na gałązkach, bez długich szypułek.",
             "zrodla": [],
             "fakty": []
           },
           {
-            "tekst": "Liście dąbu bezszypułkowego mają blaszki o długości 7–14 cm, szerokości 4–8 cm, z pięcioma do sześciu klapami i długim ogonkiem o długości 1–3 cm, co nadaje koronie miękki wygląd.",
+            "tekst": "Liście mają długie ogonki (1-3 cm), co nadaje koronie bardziej 'miękki' wygląd.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Nasada liścia jest klinowata, bez charakterystycznych 'uszek' (w przeciwieństwie do dębu szypułkowego).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kora jest nieco cieńsza i płyciej spękana niż u dębu szypułkowego.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kwiaty męskie tworzą zielonkawe, zwisające, luźne kotki długości do 5 cm. Ich pylniki są siarkowożółte.",
             "zrodla": [
               1
+            ],
+            "fakty": [
+              "s2302"
+            ]
+          },
+          {
+            "tekst": "Dąb bezszypułkowy jest rośliną jednopienną – na tym samym drzewie występują zarówno kwiaty męskie, jak i żeńskie. Kwiaty żeńskie znajdują się na przylistkach.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2314"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "f210ad7cfc9a0bb3"
+      },
+      "czesci_rosliny.liscie.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Folium Quercus: Opis surowca",
+        "typ": "tekst",
+        "oryginal": "Regularnie klapowane, skórzaste, ciemnozielone, od spodu lekko jaśniejsze. Jesienią przebarwiają się na żółtobrązowo i często pozostają na drzewie przez całą zimę (marcescencja).",
+        "tresc": [
+          {
+            "tekst": "Regularnie klapowane, skórzaste, ciemnozielone, od spodu lekko jaśniejsze.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jesienią przebarwiają się na żółtobrązowo i często pozostają na drzewie przez całą zimę (marcescencja).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Blaszka liściowa zazwyczaj do 12 cm długości i 7 cm szerokości, z 5–8 zatokowato zaokrąglonymi klapami i zbiegającą nasadą (bez uszek przy ogonku).",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2300"
+            ]
+          },
+          {
+            "tekst": "Młode liście pokryte puszystymi włoskami, które z czasem zanikają, pozostając tylko w kątach żyłek przewodzących na dolnej stronie blaszki.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2301"
+            ]
+          },
+          {
+            "tekst": "Liście mają długość 7–14 centymetrów (2+3⁄4–5+1⁄2 cala) i szerokość 4–8 cm (1+1⁄2–3 cali) szerokości, równomiernie klapowane, z pięcioma lub sześcioma klapami po każdej stronie oraz ogonkiem o długości 1 cm (1⁄2 cala).",
+            "zrodla": [
+              2
             ],
             "fakty": [
               "s2332"
             ]
           },
           {
-            "tekst": "Nasada liścia jest klinowata i nie posiada charakterystycznych 'uszek', w przeciwieństwie do dębu szypułkowego.",
+            "tekst": "Substancja zawarta w liściach dębu bezszypułkowego odstrasza ślimaki i chrząszcze",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2503"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "67e09f666bd69a85"
+      },
+      "czesci_rosliny.owoce.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Glandes Quercus (Żołędzie): Opis surowca",
+        "typ": "tekst",
+        "oryginal": "Orzechy osadzone w miseczkach pokrytych płaskimi, gęstymi łuskami. Występują po 2-5 w skupieniu.",
+        "tresc": [
+          {
+            "tekst": "Orzechy osadzone w miseczkach pokrytych płaskimi, gęstymi łuskami.",
             "zrodla": [],
             "fakty": []
           },
           {
-            "tekst": "Kora dębu bezszypułkowego jest nieco cieńsza i bardziej płytko spękana w porównaniu z kora dębu szypułkowego.",
+            "tekst": "Występują po 2-5 w skupieniu.",
             "zrodla": [],
             "fakty": []
+          },
+          {
+            "tekst": "Orzechy zwane żołędziami. Jajowate, o długości zwykle 16–26 mm, średnicy 8–14 mm; najgrubsze blisko środka. Miseczka obejmuje tylko żołądź. [...] Waga 1000 sztuk w granicach 1,5-5 kg.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2303"
+            ]
+          },
+          {
+            "tekst": "Do istotnych różnic botanicznych w stosunku do dębu szypułkowego (Q. robur) należą liście na ogonkach oraz bezogonkowe (siedzące) żołędzie, od których pochodzi jedna z jego potocznych nazw. [...] Owocem jest żołądź [...], która dojrzewa w ciągu około sześciu miesięcy.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2313"
+            ]
+          },
+          {
+            "tekst": "Jesienią, gdy plony żołędzi są obfite (w latach obfitości), zwierzęta tradycyjnie wypasane są pod drzewami w celu ich utuczenia.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2316"
+            ]
           }
         ],
-        "model": "groq/openai/gpt-oss-20b",
-        "wejscie": "f0ccdca4c537b6fe"
+        "model": "bez LLM",
+        "wejscie": "cabc6279ecdf276d"
       },
       "wymagania.stanowisko": {
         "tytul": "Natura i siedlisko - Stanowisko",
@@ -653,31 +1423,36 @@
         "oryginal": "Słoneczne do lekko zacienionego. Jest bardziej światłożądny od dębu szypułkowego w fazie dojrzałej.",
         "tresc": [
           {
-            "tekst": "Dąb bezszypułkowy preferuje nasłonecznienie od słonecznego do lekko zacienionego oraz jest bardziej światłożądny od dębu szypułkowego w fazie dojrzałej.",
+            "tekst": "Słoneczne do lekko zacienionego.",
             "zrodla": [],
             "fakty": []
           },
           {
-            "tekst": "W lasach zachodniej Albanii drzewo to jest bardzo powszechne, rozprzestrzenione na równinach i terenach pagórkowatych.",
+            "tekst": "Jest bardziej światłożądny od dębu szypułkowego w fazie dojrzałej.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jest to drzewo bardzo powszechne od Hiszpanii po Norwegię, a także w lasach zachodniej Albanii; występuje na równinach i terenach pagórkowatych.",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2324"
             ]
           },
           {
-            "tekst": "Preferuje tereny wysokości powyżej 300 m n.p.m., z większym opadami deszczu oraz glebami słabo zasobnymi, kamienistymi i piaszczystymi, o odczynie łącznym do lekko kwaśnego.",
+            "tekst": "Dąb bezszypułkowy (nazwa naukowa: Quercus petraea), znany również jako dąb skalny, występuje w Europie i Anatolii.",
             "zrodla": [
-              1
+              4
             ],
             "fakty": [
-              "s2335"
+              "s2321"
             ]
           }
         ],
-        "model": "groq/openai/gpt-oss-20b",
-        "wejscie": "422a1da3389fbd9a"
+        "model": "bez LLM",
+        "wejscie": "150b7efd445482ff"
       },
       "zastosowanie.rzemieslnicze": {
         "tytul": "Praktyczne zastosowanie - Rzemiosło",
@@ -695,17 +1470,44 @@
             "fakty": []
           },
           {
-            "tekst": "Drewno tego dębu wykazuje wysoką odporność na gnicie w wilgotnym środowisku, co czyni je idealnym do budowy łodzi i konstrukcji narażonych na kontakt z wodą.",
+            "tekst": "Drewno wykorzystuje się m.in. do budowy konstrukcji szkieletowych, w przemyśle stoczniowym oraz do produkcji dębowych beczek na wino.",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2325"
             ]
+          },
+          {
+            "tekst": "Szczególnie nadaje się do budownictwa wodnego ze względu na swoją dużą wytrzymałość na gnicie. Wykorzystuje się je także do budowy antałków, w których leżakują cenne alkohole.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2311"
+            ]
+          },
+          {
+            "tekst": "Drewno to ma również właściwości przeciwbakteryjne.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2318"
+            ]
+          },
+          {
+            "tekst": "Z części drzewnej można uzyskać smołę, kwas octowy, olejek destylowany z drewna oraz garbniki.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2505"
+            ]
           }
         ],
-        "model": "groq/openai/gpt-oss-120b",
-        "wejscie": "be7de6900ebe4ef9"
+        "model": "bez LLM",
+        "wejscie": "d1496615b0c6ab0a"
       },
       "zastosowanie.medyczne": {
         "tytul": "Praktyczne zastosowanie - Medycyna",
@@ -723,55 +1525,44 @@
             "fakty": []
           },
           {
-            "tekst": "Bark dębu bezszypułkowego używany jest do przygotowania środków przeciwzapalnych, antybakteryjnych i krwawioczących, szczególnie w leczeniu przewlekłych biegunek i krwawień.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s2501",
-              "s2502"
-            ]
-          },
-          {
-            "tekst": "Drewno tego gatunku posiada naturalne właściwości mikrobiobójcze, co tradycyjnie było jedną z przyczyn jego szerokiego użycia w budownictwie.",
+            "tekst": "Roślina lecznicza: Ma podobne własności i zastosowanie jak dąb szypułkowy.",
             "zrodla": [
               1
             ],
             "fakty": [
-              "s2336"
+              "s2309"
             ]
-          }
-        ],
-        "model": "groq/openai/gpt-oss-20b",
-        "wejscie": "dd6c919d5408d46f"
-      },
-      "ostrzezenia": {
-        "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
-        "typ": "tekst",
-        "oryginal": "Nie stosować wewnętrznie odwarów z kory przy niedokrwistości (garbniki blokują żelazo). Kąpiele dębowe są przeciwwskazane przy nadciśnieniu III stopnia.",
-        "tresc": [
-          {
-            "tekst": "Nie stosować wewnętrznie odwarów z kory przy niedokrwistości, gdyż garbniki blokują żelazo.",
-            "zrodla": [],
-            "fakty": []
           },
           {
-            "tekst": "Kąpiele dębowe są przeciwwskazane przy nadciśnieniu III stopnia.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Ziarna dębu bezszypułkowego zawierają taniny, które powodują gorzki smak; dlatego przed spożyciem muszą być prażone lub przepłukane, aby usunąć toksyczne składniki.",
+            "tekst": "Drewno to ma również właściwości przeciwbakteryjne.",
             "zrodla": [
-              3
+              2
             ],
             "fakty": [
-              "s2500"
+              "s2336"
+            ]
+          },
+          {
+            "tekst": "Tradycyjna medycyna wykorzystuje bark dębu bezszypułkowego do przygotowania środków przeciwzapalnych, antybakteryjnych i krwawioczących, szczególnie w leczeniu przewlekłych biegunek i krwawień.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2501"
+            ]
+          },
+          {
+            "tekst": "Wywar z kory tego drzewa służy do leczenia przewlekłej biegunki, czerwonki, gorączki przerywanej i krwawień",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2502"
             ]
           }
         ],
-        "model": "groq/openai/gpt-oss-20b",
-        "wejscie": "1199481e83659d4e"
+        "model": "bez LLM",
+        "wejscie": "111fdd55f156b4f5"
       },
       "ciekawostki": {
         "tytul": "Wiedza tajemna - Ciekawostki",
@@ -785,8 +1576,12 @@
         "tresc": [
           {
             "tekst": "Dąb bezszypułkowy jest symbolem narodowym Walii.",
-            "zrodla": [],
-            "fakty": []
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2312"
+            ]
           },
           {
             "tekst": "Jego żołędzie są mniejsze niż u dębu szypułkowego, ale zawierają średnio więcej skrobi.",
@@ -804,47 +1599,171 @@
             "fakty": []
           },
           {
-            "tekst": "Bark dębu bezszypułkowego pozwala na produkcję kleju, który po wycięciu z barku może być spożywany w formie naturalnego kleju roślinnego.",
+            "tekst": "Drewno dębu bezszypułkowego, nieco bardziej miękkie i lżejsze niż dębu szypułkowego, jest jednym z najbardziej cenionych gatunków drewna i jest powszechnie wykorzystywane.",
             "zrodla": [
-              3
+              1
             ],
             "fakty": [
-              "s2499"
+              "s2310"
             ]
           },
           {
-            "tekst": "Liście dębu bezszypułkowego emitują substancje odstraszające ślimaki i larwy gąsienic, chroniąc roślinę przed szkodnikami.",
+            "tekst": "Jego epitet gatunkowy „petraea” oznacza „występujący w miejscach skalistych”.",
             "zrodla": [
-              3
+              2
             ],
             "fakty": [
-              "s2503"
+              "s2315"
             ]
           },
           {
-            "tekst": "Gąsienice rosnące na drzewie tworzą pęcherze, z których można uzyskać taniny oraz barwniki i atramenty.",
+            "tekst": "„Fuck Tree” to dąb bezszypułkowy rosnący w Hampstead Heath, w północnym Londynie. Drzewo to znajduje się w znanym miejscu spotkań gejów [...] „Fuck Tree” zyskało uznanie w sztuce i kulturze społeczności LGBTQ+",
             "zrodla": [
-              3
+              2
             ],
             "fakty": [
-              "s2504"
+              "s2319"
             ]
           },
           {
-            "tekst": "Drzewo dębu bezszypułkowego daje twardą, odporną na gnicie drewnianą masę, która przy termicznym przetwarzaniu pozwala uzyskać tar, octan, olej i taniny.",
+            "tekst": "Dąb bezszypułkowy (nazwa naukowa: Quercus petraea), znany również jako dąb skalny, występuje w Europie i Anatolii.",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
-              "s2505"
+              "s2320"
+            ]
+          },
+          {
+            "tekst": "Występuje głównie w środkowej i południowej Europie od Hiszpanii i Irlandii na zachodzie po europejską część Rosji na wschodzie; na północy sięga południowej części Półwyspu Skandynawskiego i krajów bałtyckich; obecny jest w Azji w rejonie Kaukazu, Azji Mniejszej i Iranie.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2304"
+            ]
+          },
+          {
+            "tekst": "W Polsce gatunek jest rozpowszechniony z wyjątkiem północnego wschodu i Karpat.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2305"
+            ]
+          },
+          {
+            "tekst": "Preferuje klimat umiarkowany, łagodny i wilgotny. [...] Najlepiej rośnie na glebach piaszczysto-gliniastych, lekko kwaśnych.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2306"
+            ]
+          },
+          {
+            "tekst": "Najwyżej stwierdzone wystepowanie - Alpy i Pireneje – 1800 m n.p.m., góry Elbrusu w Azji - 2400 m n.p.m. W Polsce na ogół nie przekracza wysokości 550 m n.p.m. Najwyżej odnotowano go w Gorcach – 750 m n.p.m.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2307"
+            ]
+          },
+          {
+            "tekst": "Kwitnie w maju, ok. 2 tygodnie później niż dąb szypułkowy. [...] Drzewo zaczyna owocować w wieku 40–50 lat, a gdy rośnie w zwarciu jeszcze później.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2308"
             ]
           }
         ],
-        "model": "groq/openai/gpt-oss-20b",
-        "wejscie": "2147432f45d88e41"
+        "model": "bez LLM",
+        "wejscie": "109142afe2d03d0a"
+      },
+      "ostrzezenia": {
+        "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
+        "typ": "tekst",
+        "oryginal": "Nie stosować wewnętrznie odwarów z kory przy niedokrwistości (garbniki blokują żelazo). Kąpiele dębowe są przeciwwskazane przy nadciśnieniu III stopnia.",
+        "tresc": [
+          {
+            "tekst": "Nie stosować wewnętrznie odwarów z kory przy niedokrwistości (garbniki blokują żelazo).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kąpiele dębowe są przeciwwskazane przy nadciśnieniu III stopnia.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W nasionach znajdują się garbniki, które nadają im gorzki smak",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2500"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "1199481e83659d4e"
+      },
+      "wymagania.gleba": {
+        "tytul": "Natura i siedlisko - Gleba",
+        "typ": "tekst",
+        "oryginal": "Lżejsza, piaszczysto-gliniasta, przepuszczalna. Dobrze radzi sobie na glebach kamienistych i uboższych.",
+        "tresc": [
+          {
+            "tekst": "Lżejsza, piaszczysto-gliniasta, przepuszczalna.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Dobrze radzi sobie na glebach kamienistych i uboższych.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Występuje na terenach wyżynnych położonych na wysokości powyżej 300 m (984 ft), charakteryzujących się większą ilością opadów oraz płytkimi, kwaśnymi, piaszczystymi glebami.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2335"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "2deea5a0eaa3b8a3"
       }
     },
     "uzyte_fakty": [
+      "s2299",
+      "s2300",
+      "s2301",
+      "s2302",
+      "s2303",
+      "s2304",
+      "s2305",
+      "s2306",
+      "s2307",
+      "s2308",
+      "s2309",
+      "s2310",
+      "s2311",
+      "s2312",
+      "s2313",
+      "s2314",
+      "s2315",
+      "s2316",
+      "s2317",
+      "s2318",
+      "s2319",
+      "s2320",
+      "s2321",
       "s2324",
       "s2325",
       "s2332",
@@ -855,33 +1774,63 @@
       "s2501",
       "s2502",
       "s2503",
-      "s2504",
       "s2505"
     ]
   },
   "rozmieszczenie": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-02",
-    "jak": "llm:groq/openai/gpt-oss-20b",
-    "wejscie": "2025aca84438b872",
+    "zaktualizowano": "2026-12-23",
+    "jak": "llm:groq/qwen/qwen3.8-27b",
+    "wejscie": "fbb656d66e57bbb9",
     "wstawki": [
       {
-        "miejsce": "bezpieczenstwo/przeciwwskazania",
-        "rozdzial": "Bezpieczeństwo i interakcje",
-        "tytul": "Przeciwwskazania",
-        "ikona": "ra-lightning-bolt",
+        "miejsce": "surowce/czesc:nasiona",
+        "rozdzial": "Surowce i zbiory",
+        "tytul": "Nasiona",
+        "ikona": "ra-potion",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Nasiona można mielić na proszek używany jako zagęszczacz lub dodatek do pieczywa, po uprzednim usunięciu garbników poprzez prażenie lub płukanie; wyprażone nasiona służą jako zamiennik kawy.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2322"
+            ],
+            "sekcja": "czesci_rosliny",
+            "czesc": "nasiona"
+          }
+        ]
+      },
+      {
+        "miejsce": "tajemna/ciekawostki",
+        "rozdzial": "Wiedza tajemna",
+        "tytul": "Ciekawostki",
+        "ikona": "ra-emerald",
         "nowy": false,
         "punkty": [
           {
-            "tekst": "Larwy dębosza ość (Pyrrhidium sanguineum), nazwanego na cześć tego dębu, żywią się tkanką na styku kory i drewna martwych pni.",
+            "tekst": "Nazwa walijskiego chrząszcza długorogiego dębowego (Pyrrhidium sanguineum) pochodzi od drzewa, na którym żyje; larwy żerują na granicy kory i martwego drewna.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2334"
             ],
             "sekcja": "bezpieczenstwo",
             "czesc": "kora"
+          },
+          {
+            "tekst": "Gąsienice rosnące na drzewie tworzą gąsienicowe pęcherze, z których można uzyskać taniny oraz barwniki i atramenty.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2504"
+            ],
+            "sekcja": "ciekawostki",
+            "czesc": null
           }
         ]
       }

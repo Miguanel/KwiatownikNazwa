@@ -146,7 +146,7 @@
     "Kora": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Red_Oak_Quercus_Rubra_Bark_Vertical_High_DoF.JPG/960px-Red_Oak_Quercus_Rubra_Bark_Vertical_High_DoF.JPG"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-05",
+    "zaktualizowano": "2026-12-23",
     "w_url": true,
     "zdjecia": [
       {
@@ -198,8 +198,8 @@
   },
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-05",
-    "uporzadkowano": "2026-11-05",
+    "zaktualizowano": "2026-12-23",
+    "uporzadkowano": "2026-12-23",
     "uklad": "deterministyczny",
     "zrodla": [
       {
@@ -210,18 +210,53 @@
         "nr": 1
       },
       {
+        "nazwa": "Wikipedia (cs): Dub červený",
+        "url": "https://cs.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD",
+        "jezyk": "cs",
+        "typ": "wikipedia",
+        "nr": 2
+      },
+      {
         "nazwa": "Wikipedia (de): Roteiche",
         "url": "https://de.wikipedia.org/wiki/Roteiche",
         "jezyk": "de",
         "typ": "wikipedia",
-        "nr": 2
+        "nr": 3
       },
       {
         "nazwa": "Wikipedia (en): Quercus rubra",
         "url": "https://en.wikipedia.org/wiki/Quercus_rubra",
         "jezyk": "en",
         "typ": "wikipedia",
-        "nr": 3
+        "nr": 4
+      },
+      {
+        "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+        "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique",
+        "jezyk": "fr",
+        "typ": "wikipedia",
+        "nr": 5
+      },
+      {
+        "nazwa": "Wikipedia (ru): Дуб красный",
+        "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9",
+        "jezyk": "ru",
+        "typ": "wikipedia",
+        "nr": 6
+      },
+      {
+        "nazwa": "Wikipedia (sk): Dub červený",
+        "url": "https://sk.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD",
+        "jezyk": "sk",
+        "typ": "wikipedia",
+        "nr": 7
+      },
+      {
+        "nazwa": "Wikipedia (uk): Дуб червоний",
+        "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9",
+        "jezyk": "uk",
+        "typ": "wikipedia",
+        "nr": 8
       }
     ],
     "sekcje": [
@@ -232,23 +267,133 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Wzrost pędów przebiega w dwóch okresach: od połowy maja do początku czerwca oraz od końca lipca do początku sierpnia.",
+            "tekst": "Osiąga wysokość 25–40 m i żyje 300–500 lat.",
             "czesc": null,
             "zrodla": [
               2
+            ],
+            "fakty": [
+              "s3554"
+            ]
+          },
+          {
+            "tekst": "Wzrost pędów przebiega w dwóch okresach: od połowy maja do początku czerwca oraz od końca lipca do początku sierpnia.",
+            "czesc": null,
+            "zrodla": [
+              3
             ],
             "fakty": [
               "s2928"
             ]
           },
           {
-            "tekst": "Świeże pędy liściowe są żółte przez pierwsze trzy tygodnie; później liście stają się zielone. Jesienią przybierają intensywnie jaskrawą czerwień lub pomarańczowy kolor, a u starszych okazów czasami również żółty lub brązowy.",
+            "tekst": "Liście są głęboko wklęsłe, cienkie, błyszczące, o długości do 15–20 cm, z 3–5 spiczastymi końcówkami po każdej stronie liścia; w okresie kwitnienia mają czerwonawy odcień, latem są ciemnozielone, a od spodu jaśniejsze; jesienią, przed opadnięciem, u młodych drzew — czerwonawawe, u starych — brązowawo-brązowe.",
+            "czesc": null,
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3514"
+            ]
+          },
+          {
+            "tekst": "Pień jest gładki i ma srebrzystoszarą barwę do 20–30 roku życia, a następnie pęka; gałęzie są czerwono-brązowe.",
+            "czesc": "kora",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3528"
+            ]
+          },
+          {
+            "tekst": "Kwitnie wiosną (kwiecień–maj) na młodych tegorocznych gałązkach. Kwiaty męskie tworzą dość długie, zwisające kłosy.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3531"
+            ]
+          },
+          {
+            "tekst": "Liście są matowe, z 3–5 klapami, które są oddzielone nacięciami sięgającymi niemal do połowy liścia. Każda klapa kończy się trójką wąskich końcówek.",
             "czesc": "liście",
             "zrodla": [
               2
             ],
             "fakty": [
+              "s3552"
+            ]
+          },
+          {
+            "tekst": "Świeże pędy liściowe są żółte przez pierwsze trzy tygodnie; później liście stają się zielone. Jesienią przybierają intensywnie jaskrawą czerwień lub pomarańczowy kolor, a u starszych okazów czasami również żółty lub brązowy.",
+            "czesc": "liście",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
               "s2929"
+            ]
+          },
+          {
+            "tekst": "Jej duże liście osiągają średnio od 12 do 22 cm i różnią się od liści europejskich dębów liściastych tym, że mają od 4 do 5 kanciastych klap o mniej lub bardziej kolczastych końcach.",
+            "czesc": "liście",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3529"
+            ]
+          },
+          {
+            "tekst": "Jesienią liście przebarwiają się na czerwono i pozostają na drzewie przez znaczną część zimy (marcescencja).",
+            "czesc": "liście",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3530"
+            ]
+          },
+          {
+            "tekst": "Od podobnych dębów o zbliżonej budowie liści dąb bagienny (Quercus palustris), dąb szkarłatny (Quercus coccinea) i dąb aksamitny (Quercus velutina) różnią się przede wszystkim wyraźnie matową powierzchnią liści; pozostałe dęby z tej grupy mają błyszczące liście.",
+            "czesc": "liście",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3561"
+            ]
+          },
+          {
+            "tekst": "U młodych drzew żołądź ma charakterystyczny czerwony kolor, natomiast u starszych drzew jest brązowa.",
+            "czesc": "owoce",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s3553"
+            ]
+          },
+          {
+            "tekst": "Owocami są czerwono-brązowe żołędzie o długości około 2 cm, z cienką, płaską i bardzo łuskowatą osłonką, która pokrywa jedynie podstawę żołędzia, którego ścianka pokryta jest delikatnym meszkiem.",
+            "czesc": "owoce",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3532"
+            ]
+          },
+          {
+            "tekst": "Żołędzie mają kształt kulisto-jajowaty, mierzą 2–3 cm, są błyszczące, czerwono-brązowe i pokryte meszkiem. Gruba łupina otacza żołędzie na 1/3 ich długości.",
+            "czesc": "owoce",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3515"
             ]
           }
         ]
@@ -270,10 +415,20 @@
             ]
           },
           {
+            "tekst": "Ze względu na nadmierną kwasowość opadłych liści dębu czerwonego hamowany jest wzrost innych rodzimych gatunków drzew i roślin.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s3555"
+            ]
+          },
+          {
             "tekst": "Występuje w Ameryce Północnej, we wschodniej i środkowej części Stanów Zjednoczonych oraz w południowo-wschodniej i południowo-środkowej Kanadzie.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2921"
@@ -283,7 +438,7 @@
             "tekst": "Została wprowadzona na niewielkich obszarach w Europie Zachodniej, gdzie często można ją spotkać uprawianą w ogrodach i parkach.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2922"
@@ -293,10 +448,86 @@
             "tekst": "Roślina ta preferuje dobrą glebę o lekko kwaśnym odczynie.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2923"
+            ]
+          },
+          {
+            "tekst": "Dąb czerwony to gatunek drzewa o szybkim wzroście (około 1 m rocznie przez pierwsze dziesięć lat w idealnych warunkach), który dobrze rośnie nawet na glebach krzemionkowych lub na terenach narażonych na silne wiatry.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3525"
+            ]
+          },
+          {
+            "tekst": "Dąb czerwony preferuje gleby lekkie, nawet bardzo kwaśne, i nie znosi gleb płytkich.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3526"
+            ]
+          },
+          {
+            "tekst": "Dobrze rośnie na terenie całej Białorusi, obserwuje się jego samosiew, w związku z czym dąb czerwony uznaje się za gatunek inwazyjny.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3521"
+            ]
+          },
+          {
+            "tekst": "Odporna na mróz, światłolubna, dobrze znosi boczne zacienienie, ale wymaga pełnego nasłonecznienia wierzchołka korony. Odporny na wiatr, niewymagający pod względem żyzności gleby, toleruje gleby kwaśne, ale nie znosi gleb wapiennych i podmokłych.",
+            "czesc": null,
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3516"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "czesci_rosliny",
+        "tytul": "Części rośliny i surowce",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "System korzeniowy dębu czerwonego charakteryzuje się dużym korzeniem palowym i niezbyt rozbudowanym systemem korzeni bocznych, co wyjaśnia trudności w ukorzenieniu się, które czasami się obserwują.",
+            "czesc": "korzeń",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3527"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "sklad",
+        "tytul": "Skład i substancje czynne",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Kora dębu zawiera dużo taniny.",
+            "czesc": "kora",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3519"
             ]
           }
         ]
@@ -311,7 +542,7 @@
             "tekst": "Żołędzie można zbierać jesienią, wyłuskać, zawinąć w ściereczkę i namoczyć w celu usunięcia goryczy. Następnie można je spożywać w całości lub zmielić na mąkę.",
             "czesc": "owoce",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2925"
@@ -326,10 +557,30 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "W Europie Środkowej dąb czerwony jest od początku XVIII wieku – ze względu na atrakcyjny kształt liści i piękne jesienne ubarwienie – często sadzony jako drzewo parkowe i alejowe. Jako datę pierwszego sprowadzenia podaje się rok 1691 lub 1724.",
+            "tekst": "Dąb czerwony jest szeroko stosowany w parkach w całej Europie od lat 20. XVIII wieku. Do ziem czeskich sprowadzono go w latach 90. XIX wieku.",
             "czesc": null,
             "zrodla": [
               2
+            ],
+            "fakty": [
+              "s3551"
+            ]
+          },
+          {
+            "tekst": "W okolicach Jablunkova w Czechach rosną zabytkowe drzewa dębu czerwonego.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s3556"
+            ]
+          },
+          {
+            "tekst": "W Europie Środkowej dąb czerwony jest od początku XVIII wieku – ze względu na atrakcyjny kształt liści i piękne jesienne ubarwienie – często sadzony jako drzewo parkowe i alejowe. Jako datę pierwszego sprowadzenia podaje się rok 1691 lub 1724.",
+            "czesc": null,
+            "zrodla": [
+              3
             ],
             "fakty": [
               "s2927"
@@ -339,10 +590,50 @@
             "tekst": "Dąb czerwony północny jest jednym z najważniejszych gatunków dębu pod względem produkcji drewna w Ameryce Północnej.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2924"
+            ]
+          },
+          {
+            "tekst": "Gatunek ten pojawił się najprawdopodobniej 7 milionów lat temu.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3524"
+            ]
+          },
+          {
+            "tekst": "W Rosji gatunek ten jest znany w uprawie od początku XIX wieku. Najstarsze okazy rosną w Sankt Petersburgu — w Ogrodzie Botanicznym oraz w parku Akademii Leśnej, gdzie obficie owocują, a w tym ostatnim tworzą znaczne samosiewy.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3520"
+            ]
+          },
+          {
+            "tekst": "Został sprowadzony do Europy w XVII wieku.",
+            "czesc": null,
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3518"
+            ]
+          },
+          {
+            "tekst": "Kora od dawna była wykorzystywana do garbowania skór.",
+            "czesc": "kora",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3533"
             ]
           }
         ]
@@ -357,10 +648,28 @@
             "tekst": "Jest to drzewo symboliczne stanu New Jersey oraz prowincji Wyspa Księcia Edwarda.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s2926"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "bezpieczenstwo",
+        "tytul": "Bezpieczeństwo",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Odporna na szkodniki i choroby, w tym na mączniaka prawdziwego. Wyróżnia się silnym działaniem fitoncydowym.",
+            "czesc": null,
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3517"
             ]
           }
         ]
@@ -375,17 +684,67 @@
             "tekst": "Na glebach o wysokiej zawartości wapnia i o zmiennej wilgotności dąb czerwony jest szczególnie narażony na zgniliznę korzeni, która może prowadzić do spowolnienia wzrostu, przerzedzenia korony i pękania korzeni.",
             "czesc": null,
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2931"
             ]
           },
           {
+            "tekst": "W Europie nie jest uznawany za gatunek inwazyjny (badanie CNPF Aura 2023–24)",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3534"
+            ]
+          },
+          {
+            "tekst": "Rozmnaża się obficie i wcześnie: już w wieku 20 lat wytwarza liczne żołędzie.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3535"
+            ]
+          },
+          {
+            "tekst": "Żołędzie nie kiełkują aż do wiosny, dlatego wiewiórki często chowają je na zimę.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3522"
+            ]
+          },
+          {
+            "tekst": "Charakteryzuje się silnym działaniem fitoncydowym.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3523"
+            ]
+          },
+          {
+            "tekst": "Wśród patogenów grzybowych poważnym szkodnikiem jest Bretziella fagacearum (= Ceratocystis fagacearum), który może zabić gospodarza jeszcze w tym samym roku, w którym go zainfekował.",
+            "czesc": null,
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3563"
+            ]
+          },
+          {
             "tekst": "Nie nadaje się jednak na drzewo przydrożne ani do sadzenia na placach, ponieważ na zagęszczonych glebach jego korzenie podnoszą nawierzchnie asfaltowe i płytowe.",
             "czesc": "korzeń",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2930"
@@ -395,27 +754,54 @@
             "tekst": "W ten sposób udało się wykazać, że żołędzie dębu czerwonego w Europie są dziesięciokrotnie rzadziej atakowane przez chrząszcze z rodzaju Curculio niż żołędzie dębu szlachetnego (Quercus petraea) lub żołędzie dębu czerwonego w Ameryce Północnej.",
             "czesc": "nasiona",
             "zrodla": [
-              2
+              3
             ],
             "fakty": [
               "s2932"
+            ]
+          },
+          {
+            "tekst": "W procesie odnowy dębu czerwonego, nawet w latach obfitych w owoce, tylko około 1 procent żołędzi ma znaczenie. Do wyhodowania jednej rocznej sadzonki potrzeba zazwyczaj nawet 500 żołędzi.",
+            "czesc": "nasiona",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3562"
             ]
           }
         ]
       }
     ],
     "czesci": {
+      "kora": [
+        "s3528",
+        "s3519",
+        "s3533"
+      ],
+      "kwiaty": [
+        "s3531"
+      ],
       "liście": [
-        "s2929"
+        "s3552",
+        "s2929",
+        "s3529",
+        "s3530",
+        "s3561"
       ],
       "owoce": [
+        "s3553",
+        "s3532",
+        "s3515",
         "s2925"
       ],
       "korzeń": [
+        "s3527",
         "s2930"
       ],
       "nasiona": [
-        "s2932"
+        "s2932",
+        "s3562"
       ]
     },
     "fakty": [
@@ -574,13 +960,432 @@
           "url": "https://de.wikipedia.org/wiki/Roteiche"
         },
         "cytat": "So konnte gezeigt werden, dass Eicheln der Roteiche in Europa zehnmal weniger von Curculio-Rüsselkäfern befallen werden als Eicheln der Traubeneiche (Quercus petraea) oder Eicheln der Roteiche in Nordamerika."
+      },
+      {
+        "id": "s3514",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Liście są głęboko wklęsłe, cienkie, błyszczące, o długości do 15–20 cm, z 3–5 spiczastymi końcówkami po każdej stronie liścia; w okresie kwitnienia mają czerwonawy odcień, latem są ciemnozielone, a od spodu jaśniejsze; jesienią, przed opadnięciem, u młodych drzew — czerwonawawe, u starych — brązowawo-brązowe.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Дуб червоний",
+          "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9"
+        },
+        "cytat": "Листки глибоковиїмчасті, тонкі, блискучі, до 15–20 см, із 3–5 загостреними кінчиками з кожної сторони листка, при розпусканні червонуваті, влітку темно-зелені, світліші знизу; восени, перед опаданням, у молодих дерев — червонуваті, у старих"
+      },
+      {
+        "id": "s3515",
+        "sekcja": "opis",
+        "czesc": "owoce",
+        "tekst": "Żołędzie mają kształt kulisto-jajowaty, mierzą 2–3 cm, są błyszczące, czerwono-brązowe i pokryte meszkiem. Gruba łupina otacza żołędzie na 1/3 ich długości.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Дуб червоний",
+          "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9"
+        },
+        "cytat": "Жолуді кулясто-яйцеподібної форми, 2–3 см, блискучі, червоно-коричневі, запушені. Груба мисочка оточує жолуді на 1/3 довжини."
+      },
+      {
+        "id": "s3516",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Odporna na mróz, światłolubna, dobrze znosi boczne zacienienie, ale wymaga pełnego nasłonecznienia wierzchołka korony. Odporny na wiatr, niewymagający pod względem żyzności gleby, toleruje gleby kwaśne, ale nie znosi gleb wapiennych i podmokłych.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Дуб червоний",
+          "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9"
+        },
+        "cytat": "Морозостійкий, світлолюбний, легко переносить бокове затінення, але потребує повного освітлення верхівки крони. Вітростійкий, не вибагливий до родючості ґрунту, витримує кислі ґрунти, але не переносить вапнякових та мокрих ґрунтів."
+      },
+      {
+        "id": "s3517",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "Odporna na szkodniki i choroby, w tym na mączniaka prawdziwego. Wyróżnia się silnym działaniem fitoncydowym.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Дуб червоний",
+          "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9"
+        },
+        "cytat": "Стійкий до шкідників та хвороб, у тому числі й до борошнистої роси. Має великі фітонцидні властивості."
+      },
+      {
+        "id": "s3518",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Został sprowadzony do Europy w XVII wieku.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Дуб червоний",
+          "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9"
+        },
+        "cytat": "До Європи завезений у XVII столітті."
+      },
+      {
+        "id": "s3519",
+        "sekcja": "sklad",
+        "czesc": "kora",
+        "tekst": "Kora dębu zawiera dużo taniny.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Дуб червоний",
+          "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9"
+        },
+        "cytat": "Кора дуба містить багато таніну."
+      },
+      {
+        "id": "s3520",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "W Rosji gatunek ten jest znany w uprawie od początku XIX wieku. Najstarsze okazy rosną w Sankt Petersburgu — w Ogrodzie Botanicznym oraz w parku Akademii Leśnej, gdzie obficie owocują, a w tym ostatnim tworzą znaczne samosiewy.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Дуб красный",
+          "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9"
+        },
+        "cytat": "В России в культуре известен с начала XIX века. Наиболее старые особи растут в Санкт-Петербурге — в Ботаническом саду и парке Лесотехнической академии, где обильно плодоносят, а в последнем образуя значительный самосев."
+      },
+      {
+        "id": "s3521",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Dobrze rośnie na terenie całej Białorusi, obserwuje się jego samosiew, w związku z czym dąb czerwony uznaje się za gatunek inwazyjny.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Дуб красный",
+          "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9"
+        },
+        "cytat": "Хорошо растёт по всей Беларуси, наблюдается самосев, в связи с чем красный дуб рассматривается как инвазионный вид."
+      },
+      {
+        "id": "s3522",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Żołędzie nie kiełkują aż do wiosny, dlatego wiewiórki często chowają je na zimę.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Дуб красный",
+          "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9"
+        },
+        "cytat": "Жёлуди не прорастают до весны, поэтому белки нередко прячут их на зиму."
+      },
+      {
+        "id": "s3523",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Charakteryzuje się silnym działaniem fitoncydowym.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Дуб красный",
+          "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B1_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9"
+        },
+        "cytat": "Обладает высокими фитонцидными свойствами."
+      },
+      {
+        "id": "s3524",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Gatunek ten pojawił się najprawdopodobniej 7 milionów lat temu.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "L’espèce est sans doute apparue il y a 7 millions d'années."
+      },
+      {
+        "id": "s3525",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Dąb czerwony to gatunek drzewa o szybkim wzroście (około 1 m rocznie przez pierwsze dziesięć lat w idealnych warunkach), który dobrze rośnie nawet na glebach krzemionkowych lub na terenach narażonych na silne wiatry.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Le chêne rouge est une essence à croissance rapide (environ 1 m par an les dix premières années en conditions idéales) qui pousse bien même sur terrains siliceux ou venteux."
+      },
+      {
+        "id": "s3526",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Dąb czerwony preferuje gleby lekkie, nawet bardzo kwaśne, i nie znosi gleb płytkich.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Le chêne rouge préfère les sols légers, même très acides et craint les sols superficiels."
+      },
+      {
+        "id": "s3527",
+        "sekcja": "czesci_rosliny",
+        "czesc": "korzeń",
+        "tekst": "System korzeniowy dębu czerwonego charakteryzuje się dużym korzeniem palowym i niezbyt rozbudowanym systemem korzeni bocznych, co wyjaśnia trudności w ukorzenieniu się, które czasami się obserwują.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Le système racinaire du chêne rouge se caractérise par un grand pivot et un chevelu racinaire peu abondant, ce qui explique les difficultés de reprise parfois constatées."
+      },
+      {
+        "id": "s3528",
+        "sekcja": "opis",
+        "czesc": "kora",
+        "tekst": "Pień jest gładki i ma srebrzystoszarą barwę do 20–30 roku życia, a następnie pęka; gałęzie są czerwono-brązowe.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Le tronc est lisse et gris argenté jusqu’à 20-30 ans puis se fissure, les rameaux sont brun rougeâtre."
+      },
+      {
+        "id": "s3529",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Jej duże liście osiągają średnio od 12 do 22 cm i różnią się od liści europejskich dębów liściastych tym, że mają od 4 do 5 kanciastych klap o mniej lub bardziej kolczastych końcach.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Ses grandes feuilles atteignent de 12 à 22 cm en moyenne, se distinguant de celles des chênes caducs européens par leurs 4 à 5 lobes anguleux à extrémité plus ou moins épineuse."
+      },
+      {
+        "id": "s3530",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Jesienią liście przebarwiają się na czerwono i pozostają na drzewie przez znaczną część zimy (marcescencja).",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "En automne, les feuilles virent au rouge, et se maintiennent sur l'arbre une bonne partie de l'hiver (marcescence)."
+      },
+      {
+        "id": "s3531",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Kwitnie wiosną (kwiecień–maj) na młodych tegorocznych gałązkach. Kwiaty męskie tworzą dość długie, zwisające kłosy.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Il fleurit au printemps (avril-mai) sur les jeunes rameaux de l'année. Les fleurs mâles forment d'assez longs chatons pendants."
+      },
+      {
+        "id": "s3532",
+        "sekcja": "opis",
+        "czesc": "owoce",
+        "tekst": "Owocami są czerwono-brązowe żołędzie o długości około 2 cm, z cienką, płaską i bardzo łuskowatą osłonką, która pokrywa jedynie podstawę żołędzia, którego ścianka pokryta jest delikatnym meszkiem.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Les fruits sont des glands brun-rouge d'environ 2 cm à cupule mince et plate très écailleuse ne recouvrant que la base du gland dont la paroi est recouverte d'un fin duvet."
+      },
+      {
+        "id": "s3533",
+        "sekcja": "historia",
+        "czesc": "kora",
+        "tekst": "Kora od dawna była wykorzystywana do garbowania skór.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "L'écorce a longtemps servi au tannage des cuirs."
+      },
+      {
+        "id": "s3534",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "W Europie nie jest uznawany za gatunek inwazyjny (badanie CNPF Aura 2023–24)",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Il n'est pas considéré comme envahissant en Europe (Etude CNPF Aura 2023-24 )"
+      },
+      {
+        "id": "s3535",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Rozmnaża się obficie i wcześnie: już w wieku 20 lat wytwarza liczne żołędzie.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Chêne rouge d'Amérique",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_rouge_d%27Am%C3%A9rique"
+        },
+        "cytat": "Sa reproduction est abondante et précoce : il produit de nombreux glands dès l'âge de 20 ans."
+      },
+      {
+        "id": "s3551",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Dąb czerwony jest szeroko stosowany w parkach w całej Europie od lat 20. XVIII wieku. Do ziem czeskich sprowadzono go w latach 90. XIX wieku.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Dub červený",
+          "url": "https://cs.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "Dub červený je hojně využíván v parcích celé Evropy od 20. let 18. století. Do českých zemí byl zaveden v 90. letech 19. století."
+      },
+      {
+        "id": "s3552",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Liście są matowe, z 3–5 klapami, które są oddzielone nacięciami sięgającymi niemal do połowy liścia. Każda klapa kończy się trójką wąskich końcówek.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Dub červený",
+          "url": "https://cs.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "Listy jsou matné s 3-5 laloky, které jsou odděleny zářezy sahajícími skoro až do poloviny listu. Každý lalok je zakončen trojicí úzkých špiček."
+      },
+      {
+        "id": "s3553",
+        "sekcja": "opis",
+        "czesc": "owoce",
+        "tekst": "U młodych drzew żołądź ma charakterystyczny czerwony kolor, natomiast u starszych drzew jest brązowa.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Dub červený",
+          "url": "https://cs.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "U mladých stromů je žalud charakteristicky červený, u starších stromů je zbarvení do hněda."
+      },
+      {
+        "id": "s3554",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Osiąga wysokość 25–40 m i żyje 300–500 lat.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Dub červený",
+          "url": "https://cs.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "Dorůstá výšky 25–40 m a dožívá se 300–500 let."
+      },
+      {
+        "id": "s3555",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Ze względu na nadmierną kwasowość opadłych liści dębu czerwonego hamowany jest wzrost innych rodzimych gatunków drzew i roślin.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Dub červený",
+          "url": "https://cs.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "Vzhledem k nadměrné kyselosti spadaných listů dubu červeného dochází k zamezení růstu ostatních domácích dřevin a rostlin."
+      },
+      {
+        "id": "s3556",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "W okolicach Jablunkova w Czechach rosną zabytkowe drzewa dębu czerwonego.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Dub červený",
+          "url": "https://cs.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "V oblasti Jablunkova v České republice se nacházejí památné stromy dubu červeného."
+      },
+      {
+        "id": "s3561",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Od podobnych dębów o zbliżonej budowie liści dąb bagienny (Quercus palustris), dąb szkarłatny (Quercus coccinea) i dąb aksamitny (Quercus velutina) różnią się przede wszystkim wyraźnie matową powierzchnią liści; pozostałe dęby z tej grupy mają błyszczące liście.",
+        "jezyk": "sk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sk): Dub červený",
+          "url": "https://sk.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "Od podobných dubov s podobnou stavbou listov dub močiarny (Quercus palustris), dub šarlátový (Quercus coccinea) a dub farbiarsky (Quercus velutina) sa líši predovšetkým ich nápadne matným povrchom; ostatné duby tejto skupiny majú lesklé lis"
+      },
+      {
+        "id": "s3562",
+        "sekcja": "ciekawostki",
+        "czesc": "nasiona",
+        "tekst": "W procesie odnowy dębu czerwonego, nawet w latach obfitych w owoce, tylko około 1 procent żołędzi ma znaczenie. Do wyhodowania jednej rocznej sadzonki potrzeba zazwyczaj nawet 500 żołędzi.",
+        "jezyk": "sk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sk): Dub červený",
+          "url": "https://sk.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "Na regenerácii duba červeného sa aj v dobrých plodných rokoch podieľa len asi 1 percento žaluďov. Na produkciu jednej jednoročnej sadenice býva potrebných až 500 žaluďov."
+      },
+      {
+        "id": "s3563",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Wśród patogenów grzybowych poważnym szkodnikiem jest Bretziella fagacearum (= Ceratocystis fagacearum), który może zabić gospodarza jeszcze w tym samym roku, w którym go zainfekował.",
+        "jezyk": "sk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sk): Dub červený",
+          "url": "https://sk.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD"
+        },
+        "cytat": "Z hubových patogénov je závažným škodcom Bretziella fagacearum (= Ceratocystis fagacearum), ktorý dokáže zabiť hostiteľa v tom istom roku, v ktorom ho infikoval."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-05",
+    "zaktualizowano": "2026-12-23",
     "pola": {
+      "opis": {
+        "tytul": "Opis - Opis ogólny",
+        "typ": "tekst",
+        "oryginal": "Potężne, szybko rosnące drzewo pochodzące z Ameryki Północnej. W Europie uznawany za gatunek inwazyjny, ponieważ dzięki swojej odporności i tempu wzrostu potrafi wypierać rodzime dęby. Jego nazwa pochodzi od spektakularnego, krwistoczerwonego przebarwienia liści jesienią. Posiada charakterystyczną, gładką przez wiele lat korę i liście o ostro zakończonych klapach.",
+        "tresc": [
+          {
+            "tekst": "Potężne, szybko rosnące drzewo pochodzące z Ameryki Północnej.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W Europie uznawany za gatunek inwazyjny, ponieważ dzięki swojej odporności i tempu wzrostu potrafi wypierać rodzime dęby.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jego nazwa pochodzi od spektakularnego, krwistoczerwonego przebarwienia liści jesienią.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Posiada charakterystyczną, gładką przez wiele lat korę i liście o ostro zakończonych klapach.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Osiąga wysokość 25–40 m i żyje 300–500 lat.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s3554"
+            ]
+          },
+          {
+            "tekst": "Wzrost pędów przebiega w dwóch okresach: od połowy maja do początku czerwca oraz od końca lipca do początku sierpnia.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s2928"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "dff974c567cdc848"
+      },
       "identyfikacja.cechy_kluczowe": {
         "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
         "typ": "lista",
@@ -612,226 +1417,145 @@
             "fakty": []
           },
           {
-            "tekst": "Świeże pędy liściowe są żółte przez pierwsze trzy tygodnie; później liście stają się zielone. Jesienią przybierają intensywnie jaskrawą czerwień lub pomarańczowy kolor, a u starszych okazów czasami również żółty lub brązowy.",
+            "tekst": "Liście są głęboko wklęsłe, cienkie, błyszczące, o długości do 15–20 cm, z 3–5 spiczastymi końcówkami po każdej stronie liścia; w okresie kwitnienia mają czerwonawy odcień, latem są ciemnozielone, a od spodu jaśniejsze; jesienią, przed opadnięciem, u młodych drzew — czerwonawawe, u starych — brązowawo-brązowe.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3514"
+            ]
+          },
+          {
+            "tekst": "Kwitnie wiosną (kwiecień–maj) na młodych tegorocznych gałązkach. Kwiaty męskie tworzą dość długie, zwisające kłosy.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3531"
+            ]
+          },
+          {
+            "tekst": "Liście są matowe, z 3–5 klapami, które są oddzielone nacięciami sięgającymi niemal do połowy liścia. Każda klapa kończy się trójką wąskich końcówek.",
             "zrodla": [
               2
+            ],
+            "fakty": [
+              "s3552"
+            ]
+          },
+          {
+            "tekst": "Świeże pędy liściowe są żółte przez pierwsze trzy tygodnie; później liście stają się zielone. Jesienią przybierają intensywnie jaskrawą czerwień lub pomarańczowy kolor, a u starszych okazów czasami również żółty lub brązowy.",
+            "zrodla": [
+              3
             ],
             "fakty": [
               "s2929"
             ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "eb56618fa7c68636"
-      },
-      "opis": {
-        "tytul": "Opis - Opis ogólny",
-        "typ": "tekst",
-        "oryginal": "Potężne, szybko rosnące drzewo pochodzące z Ameryki Północnej. W Europie uznawany za gatunek inwazyjny, ponieważ dzięki swojej odporności i tempu wzrostu potrafi wypierać rodzime dęby. Jego nazwa pochodzi od spektakularnego, krwistoczerwonego przebarwienia liści jesienią. Posiada charakterystyczną, gładką przez wiele lat korę i liście o ostro zakończonych klapach.",
-        "tresc": [
-          {
-            "tekst": "Potężne, szybko rosnące drzewo pochodzące z Ameryki Północnej.",
-            "zrodla": [],
-            "fakty": []
           },
           {
-            "tekst": "W Europie uznawany za gatunek inwazyjny, ponieważ dzięki swojej odporności i tempu wzrostu potrafi wypierać rodzime dęby.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Jego nazwa pochodzi od spektakularnego, krwistoczerwonego przebarwienia liści jesienią.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Posiada charakterystyczną, gładką przez wiele lat korę i liście o ostro zakończonych klapach.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Pochodzi ze wschodniej części Ameryki Północnej, w której jest najpospolitszym gatunkiem dębu.",
+            "tekst": "Jej duże liście osiągają średnio od 12 do 22 cm i różnią się od liści europejskich dębów liściastych tym, że mają od 4 do 5 kanciastych klap o mniej lub bardziej kolczastych końcach.",
             "zrodla": [
-              1
+              5
             ],
             "fakty": [
-              "s2920"
+              "s3529"
             ]
           },
           {
-            "tekst": "Występuje w Ameryce Północnej, we wschodniej i środkowej części Stanów Zjednoczonych oraz w południowo-wschodniej i południowo-środkowej Kanadzie.",
+            "tekst": "Jesienią liście przebarwiają się na czerwono i pozostają na drzewie przez znaczną część zimy (marcescencja).",
             "zrodla": [
-              3
+              5
             ],
             "fakty": [
-              "s2921"
+              "s3530"
+            ]
+          },
+          {
+            "tekst": "Od podobnych dębów o zbliżonej budowie liści dąb bagienny (Quercus palustris), dąb szkarłatny (Quercus coccinea) i dąb aksamitny (Quercus velutina) różnią się przede wszystkim wyraźnie matową powierzchnią liści; pozostałe dęby z tej grupy mają błyszczące liście.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3561"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "042b7463c468a933"
+        "wejscie": "7de0e9ae12ff50f4"
       },
-      "zastosowanie.ogrodowe": {
-        "tytul": "Praktyczne zastosowanie - Ogród",
+      "czesci_rosliny.kora.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Cortex Quercus rubrae: Opis surowca",
         "typ": "tekst",
-        "oryginal": "Jedno z najpopularniejszych drzew ozdobnych w miastach ze względu na odporność na spaliny i piękne kolory jesienią.",
+        "oryginal": "Gładka kora z młodych pni i gałęzi. Jest cieńsza niż u dębów rodzimych, ale bardzo bogata w garbniki.",
         "tresc": [
           {
-            "tekst": "Jedno z najpopularniejszych drzew ozdobnych w miastach ze względu na odporność na spaliny i piękne kolory jesienią.",
+            "tekst": "Gładka kora z młodych pni i gałęzi.",
             "zrodla": [],
             "fakty": []
           },
           {
-            "tekst": "Została wprowadzona na niewielkich obszarach w Europie Zachodniej, gdzie często można ją spotkać uprawianą w ogrodach i parkach.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s2922"
-            ]
+            "tekst": "Jest cieńsza niż u dębów rodzimych, ale bardzo bogata w garbniki.",
+            "zrodla": [],
+            "fakty": []
           },
           {
-            "tekst": "Nie nadaje się jednak na drzewo przydrożne ani do sadzenia na placach, ponieważ na zagęszczonych glebach jego korzenie podnoszą nawierzchnie asfaltowe i płytowe.",
+            "tekst": "Pień jest gładki i ma srebrzystoszarą barwę do 20–30 roku życia, a następnie pęka; gałęzie są czerwono-brązowe.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3528"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "775035d920f556c2"
+      },
+      "czesci_rosliny.owoce.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Glandes Quercus rubrae (Żołędzie czerwone): Opis surowca",
+        "typ": "tekst",
+        "oryginal": "Szerokie, jajowate orzechy. Dojrzewają w drugim roku (u dębów rodzimych w pierwszym).",
+        "tresc": [
+          {
+            "tekst": "Szerokie, jajowate orzechy.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Dojrzewają w drugim roku (u dębów rodzimych w pierwszym).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "U młodych drzew żołądź ma charakterystyczny czerwony kolor, natomiast u starszych drzew jest brązowa.",
             "zrodla": [
               2
             ],
             "fakty": [
-              "s2930"
+              "s3553"
+            ]
+          },
+          {
+            "tekst": "Owocami są czerwono-brązowe żołędzie o długości około 2 cm, z cienką, płaską i bardzo łuskowatą osłonką, która pokrywa jedynie podstawę żołędzia, którego ścianka pokryta jest delikatnym meszkiem.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3532"
+            ]
+          },
+          {
+            "tekst": "Żołędzie mają kształt kulisto-jajowaty, mierzą 2–3 cm, są błyszczące, czerwono-brązowe i pokryte meszkiem. Gruba łupina otacza żołędzie na 1/3 ich długości.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3515"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "99503224c1bad178"
-      },
-      "wymagania.ph_gleby": {
-        "tytul": "Natura i siedlisko - pH gleby",
-        "typ": "tekst",
-        "oryginal": "4.5 - 6.0 (Wybitnie kwasolubny; na glebach wapiennych choruje na chlorozę).",
-        "tresc": [
-          {
-            "tekst": "4.5 - 6.0 (Wybitnie kwasolubny; na glebach wapiennych choruje na chlorozę).",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Roślina ta preferuje dobrą glebę o lekko kwaśnym odczynie.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s2923"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "c8a08fe035592d39"
-      },
-      "czesci_rosliny.owoce.czas_zbioru": {
-        "tytul": "Surowce i zbiory - Glandes Quercus rubrae (Żołędzie czerwone): Zbiór",
-        "typ": "tekst",
-        "oryginal": "Wrzesień - Październik.",
-        "tresc": [
-          {
-            "tekst": "Wrzesień - Październik.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Żołędzie można zbierać jesienią, wyłuskać, zawinąć w ściereczkę i namoczyć w celu usunięcia goryczy. Następnie można je spożywać w całości lub zmielić na mąkę.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s2925"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "45868a70653a2741"
-      },
-      "ciekawostki": {
-        "tytul": "Wiedza tajemna - Ciekawostki",
-        "typ": "lista",
-        "oryginal": [
-          "Drewno dębu czerwonego jest tak porowate, że można przez krótki kawałek deseczki wydmuchać bąbelki powietrza w wodzie.",
-          "W Ameryce Północnej rdzenni mieszkańcy używali kory dębu czerwonego do leczenia biegunki i czerwonki.",
-          "Dąb czerwony rośnie o około 30-50% szybciej niż dąb szypułkowy w tych samych warunkach.",
-          "Jesienny kolor zależy od pH gleby – na kwaśnych jest krwistoczerwony, na bardziej zasadowych brązowieje."
-        ],
-        "tresc": [
-          {
-            "tekst": "Drewno dębu czerwonego jest tak porowate, że można przez krótki kawałek deseczki wydmuchać bąbelki powietrza w wodzie.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "W Ameryce Północnej rdzenni mieszkańcy używali kory dębu czerwonego do leczenia biegunki i czerwonki.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Dąb czerwony rośnie o około 30-50% szybciej niż dąb szypułkowy w tych samych warunkach.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Jesienny kolor zależy od pH gleby – na kwaśnych jest krwistoczerwony, na bardziej zasadowych brązowieje.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "W Europie Środkowej dąb czerwony jest od początku XVIII wieku – ze względu na atrakcyjny kształt liści i piękne jesienne ubarwienie – często sadzony jako drzewo parkowe i alejowe. Jako datę pierwszego sprowadzenia podaje się rok 1691 lub 1724.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s2927"
-            ]
-          },
-          {
-            "tekst": "Jest to drzewo symboliczne stanu New Jersey oraz prowincji Wyspa Księcia Edwarda.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s2926"
-            ]
-          },
-          {
-            "tekst": "W ten sposób udało się wykazać, że żołędzie dębu czerwonego w Europie są dziesięciokrotnie rzadziej atakowane przez chrząszcze z rodzaju Curculio niż żołędzie dębu szlachetnego (Quercus petraea) lub żołędzie dębu czerwonego w Ameryce Północnej.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s2932"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "ccb31e8978887887"
-      },
-      "zastosowanie.rzemieslnicze": {
-        "tytul": "Praktyczne zastosowanie - Rzemiosło",
-        "typ": "tekst",
-        "oryginal": "Drewno dębu czerwonego jest cenione w meblarstwie i na parkiety, ale UWAGA: ma otwarte naczynia (jest porowate), przez co NIE nadaje się na beczki do wina i alkoholi (przecieka).",
-        "tresc": [
-          {
-            "tekst": "Drewno dębu czerwonego jest cenione w meblarstwie i na parkiety, ale UWAGA: ma otwarte naczynia (jest porowate), przez co NIE nadaje się na beczki do wina i alkoholi (przecieka).",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Dąb czerwony północny jest jednym z najważniejszych gatunków dębu pod względem produkcji drewna w Ameryce Północnej.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s2924"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "eae7c7886fd7c88d"
+        "wejscie": "438b2e139c09c6c2"
       },
       "permakultura.funkcje": {
         "tytul": "Cykl życia i ekosystem - Permakultura - funkcje",
@@ -864,56 +1588,532 @@
             "fakty": []
           },
           {
-            "tekst": "Na glebach o wysokiej zawartości wapnia i o zmiennej wilgotności dąb czerwony jest szczególnie narażony na zgniliznę korzeni, która może prowadzić do spowolnienia wzrostu, przerzedzenia korony i pękania korzeni.",
+            "tekst": "Ze względu na nadmierną kwasowość opadłych liści dębu czerwonego hamowany jest wzrost innych rodzimych gatunków drzew i roślin.",
             "zrodla": [
               2
             ],
             "fakty": [
-              "s2931"
+              "s3555"
+            ]
+          },
+          {
+            "tekst": "Dobrze rośnie na terenie całej Białorusi, obserwuje się jego samosiew, w związku z czym dąb czerwony uznaje się za gatunek inwazyjny.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3521"
+            ]
+          },
+          {
+            "tekst": "Odporna na szkodniki i choroby, w tym na mączniaka prawdziwego. Wyróżnia się silnym działaniem fitoncydowym.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3517"
+            ]
+          },
+          {
+            "tekst": "Charakteryzuje się silnym działaniem fitoncydowym.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3523"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "e82808f6e378ea31"
+        "wejscie": "b2017a18be88c44d"
+      },
+      "wymagania.ph_gleby": {
+        "tytul": "Natura i siedlisko - pH gleby",
+        "typ": "tekst",
+        "oryginal": "4.5 - 6.0 (Wybitnie kwasolubny; na glebach wapiennych choruje na chlorozę).",
+        "tresc": [
+          {
+            "tekst": "4.5 - 6.0 (Wybitnie kwasolubny; na glebach wapiennych choruje na chlorozę).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Roślina ta preferuje dobrą glebę o lekko kwaśnym odczynie.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2923"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "c8a08fe035592d39"
+      },
+      "wymagania.gleba": {
+        "tytul": "Natura i siedlisko - Gleba",
+        "typ": "tekst",
+        "oryginal": "Mało wymagający; rośnie nawet na suchych, piaszczystych glebach, choć preferuje podłoża świeże i głębokie.",
+        "tresc": [
+          {
+            "tekst": "Mało wymagający; rośnie nawet na suchych, piaszczystych glebach, choć preferuje podłoża świeże i głębokie.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Dąb czerwony to gatunek drzewa o szybkim wzroście (około 1 m rocznie przez pierwsze dziesięć lat w idealnych warunkach), który dobrze rośnie nawet na glebach krzemionkowych lub na terenach narażonych na silne wiatry.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3525"
+            ]
+          },
+          {
+            "tekst": "Dąb czerwony preferuje gleby lekkie, nawet bardzo kwaśne, i nie znosi gleb płytkich.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3526"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "61a810f8cb23fc85"
+      },
+      "wymagania.mrozoodpornosc": {
+        "tytul": "Natura i siedlisko - Mrozoodporność",
+        "typ": "tekst",
+        "oryginal": "Strefa 4 (Bardzo wysoka; odporniejszy na mrozy od gatunków rodzimych).",
+        "tresc": [
+          {
+            "tekst": "Strefa 4 (Bardzo wysoka; odporniejszy na mrozy od gatunków rodzimych).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Odporna na mróz, światłolubna, dobrze znosi boczne zacienienie, ale wymaga pełnego nasłonecznienia wierzchołka korony. Odporny na wiatr, niewymagający pod względem żyzności gleby, toleruje gleby kwaśne, ale nie znosi gleb wapiennych i podmokłych.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3516"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "2359c48f826c3a5a"
+      },
+      "czesci_rosliny.kora.skladniki_aktywne": {
+        "tytul": "Surowce i zbiory - Cortex Quercus rubrae: Substancje czynne",
+        "typ": "lista",
+        "oryginal": [
+          "Garbniki skondensowane (nawet do 25%)",
+          "Kwasy fenolowe",
+          "Flawonoidy",
+          "Sole mineralne"
+        ],
+        "tresc": [
+          {
+            "tekst": "Garbniki skondensowane (nawet do 25%)",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kwasy fenolowe",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Flawonoidy",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Sole mineralne",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kora dębu zawiera dużo taniny.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3519"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "0cf966c7119feb56"
+      },
+      "czesci_rosliny.owoce.wlasciwości": {
+        "tytul": "Surowce i zbiory - Glandes Quercus rubrae (Żołędzie czerwone): Działanie",
+        "typ": "tekst",
+        "oryginal": "Odżywcze, ale wymagają wielokrotnego ługowania (płukania), by usunąć gorycz.",
+        "tresc": [
+          {
+            "tekst": "Odżywcze, ale wymagają wielokrotnego ługowania (płukania), by usunąć gorycz.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Żołędzie można zbierać jesienią, wyłuskać, zawinąć w ściereczkę i namoczyć w celu usunięcia goryczy. Następnie można je spożywać w całości lub zmielić na mąkę.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2925"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "c0ee315e24c37ce1"
+      },
+      "ciekawostki": {
+        "tytul": "Wiedza tajemna - Ciekawostki",
+        "typ": "lista",
+        "oryginal": [
+          "Drewno dębu czerwonego jest tak porowate, że można przez krótki kawałek deseczki wydmuchać bąbelki powietrza w wodzie.",
+          "W Ameryce Północnej rdzenni mieszkańcy używali kory dębu czerwonego do leczenia biegunki i czerwonki.",
+          "Dąb czerwony rośnie o około 30-50% szybciej niż dąb szypułkowy w tych samych warunkach.",
+          "Jesienny kolor zależy od pH gleby – na kwaśnych jest krwistoczerwony, na bardziej zasadowych brązowieje."
+        ],
+        "tresc": [
+          {
+            "tekst": "Drewno dębu czerwonego jest tak porowate, że można przez krótki kawałek deseczki wydmuchać bąbelki powietrza w wodzie.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W Ameryce Północnej rdzenni mieszkańcy używali kory dębu czerwonego do leczenia biegunki i czerwonki.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Dąb czerwony rośnie o około 30-50% szybciej niż dąb szypułkowy w tych samych warunkach.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jesienny kolor zależy od pH gleby – na kwaśnych jest krwistoczerwony, na bardziej zasadowych brązowieje.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Dąb czerwony jest szeroko stosowany w parkach w całej Europie od lat 20. XVIII wieku. Do ziem czeskich sprowadzono go w latach 90. XIX wieku.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s3551"
+            ]
+          },
+          {
+            "tekst": "W okolicach Jablunkova w Czechach rosną zabytkowe drzewa dębu czerwonego.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s3556"
+            ]
+          },
+          {
+            "tekst": "W Europie Środkowej dąb czerwony jest od początku XVIII wieku – ze względu na atrakcyjny kształt liści i piękne jesienne ubarwienie – często sadzony jako drzewo parkowe i alejowe. Jako datę pierwszego sprowadzenia podaje się rok 1691 lub 1724.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s2927"
+            ]
+          },
+          {
+            "tekst": "Dąb czerwony północny jest jednym z najważniejszych gatunków dębu pod względem produkcji drewna w Ameryce Północnej.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2924"
+            ]
+          },
+          {
+            "tekst": "Gatunek ten pojawił się najprawdopodobniej 7 milionów lat temu.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3524"
+            ]
+          },
+          {
+            "tekst": "W Rosji gatunek ten jest znany w uprawie od początku XIX wieku. Najstarsze okazy rosną w Sankt Petersburgu — w Ogrodzie Botanicznym oraz w parku Akademii Leśnej, gdzie obficie owocują, a w tym ostatnim tworzą znaczne samosiewy.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3520"
+            ]
+          },
+          {
+            "tekst": "Został sprowadzony do Europy w XVII wieku.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3518"
+            ]
+          },
+          {
+            "tekst": "Jest to drzewo symboliczne stanu New Jersey oraz prowincji Wyspa Księcia Edwarda.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2926"
+            ]
+          },
+          {
+            "tekst": "W Europie nie jest uznawany za gatunek inwazyjny (badanie CNPF Aura 2023–24)",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3534"
+            ]
+          },
+          {
+            "tekst": "Rozmnaża się obficie i wcześnie: już w wieku 20 lat wytwarza liczne żołędzie.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3535"
+            ]
+          },
+          {
+            "tekst": "Żołędzie nie kiełkują aż do wiosny, dlatego wiewiórki często chowają je na zimę.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3522"
+            ]
+          },
+          {
+            "tekst": "W ten sposób udało się wykazać, że żołędzie dębu czerwonego w Europie są dziesięciokrotnie rzadziej atakowane przez chrząszcze z rodzaju Curculio niż żołędzie dębu szlachetnego (Quercus petraea) lub żołędzie dębu czerwonego w Ameryce Północnej.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s2932"
+            ]
+          },
+          {
+            "tekst": "W procesie odnowy dębu czerwonego, nawet w latach obfitych w owoce, tylko około 1 procent żołędzi ma znaczenie. Do wyhodowania jednej rocznej sadzonki potrzeba zazwyczaj nawet 500 żołędzi.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3562"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "880b434a04b86dcd"
+      },
+      "zastosowanie.rzemieslnicze": {
+        "tytul": "Praktyczne zastosowanie - Rzemiosło",
+        "typ": "tekst",
+        "oryginal": "Drewno dębu czerwonego jest cenione w meblarstwie i na parkiety, ale UWAGA: ma otwarte naczynia (jest porowate), przez co NIE nadaje się na beczki do wina i alkoholi (przecieka).",
+        "tresc": [
+          {
+            "tekst": "Drewno dębu czerwonego jest cenione w meblarstwie i na parkiety, ale UWAGA: ma otwarte naczynia (jest porowate), przez co NIE nadaje się na beczki do wina i alkoholi (przecieka).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kora od dawna była wykorzystywana do garbowania skór.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3533"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "1f8d319756b1a58e"
+      },
+      "zastosowanie.ogrodowe": {
+        "tytul": "Praktyczne zastosowanie - Ogród",
+        "typ": "tekst",
+        "oryginal": "Jedno z najpopularniejszych drzew ozdobnych w miastach ze względu na odporność na spaliny i piękne kolory jesienią.",
+        "tresc": [
+          {
+            "tekst": "Jedno z najpopularniejszych drzew ozdobnych w miastach ze względu na odporność na spaliny i piękne kolory jesienią.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Nie nadaje się jednak na drzewo przydrożne ani do sadzenia na placach, ponieważ na zagęszczonych glebach jego korzenie podnoszą nawierzchnie asfaltowe i płytowe.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s2930"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "dbcbbe1ba25bf8c8"
       }
     },
     "uzyte_fakty": [
-      "s2920",
-      "s2921",
-      "s2922",
       "s2923",
       "s2924",
       "s2925",
       "s2926",
       "s2927",
+      "s2928",
       "s2929",
       "s2930",
-      "s2931",
-      "s2932"
+      "s2932",
+      "s3514",
+      "s3515",
+      "s3516",
+      "s3517",
+      "s3518",
+      "s3519",
+      "s3520",
+      "s3521",
+      "s3522",
+      "s3523",
+      "s3524",
+      "s3525",
+      "s3526",
+      "s3528",
+      "s3529",
+      "s3530",
+      "s3531",
+      "s3532",
+      "s3533",
+      "s3534",
+      "s3535",
+      "s3551",
+      "s3552",
+      "s3553",
+      "s3554",
+      "s3555",
+      "s3556",
+      "s3561",
+      "s3562"
     ]
   },
   "rozmieszczenie": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-05",
-    "jak": "reguly",
-    "wejscie": "c87c122109ea8977",
+    "zaktualizowano": "2026-12-23",
+    "jak": "llm:groq/qwen/qwen3.8-27b",
+    "wejscie": "6c511ff99822d12a",
     "wstawki": [
       {
-        "miejsce": "rozpoznawanie/budowa",
-        "rozdzial": "Rozpoznawanie w terenie",
-        "tytul": "Budowa: kwiaty, owoce i nasiona",
-        "ikona": "ra-flower",
+        "miejsce": "natura/wymagania",
+        "rozdzial": "Natura i siedlisko",
+        "tytul": "Wymagania siedliskowe",
+        "ikona": "ra-compass",
+        "nowy": false,
+        "punkty": [
+          {
+            "tekst": "Na glebach o wysokiej zawartości wapnia i o zmiennej wilgotności dąb czerwony jest szczególnie narażony na zgniliznę korzeni, która może prowadzić do spowolnienia wzrostu, przerzedzenia korony i pękania korzeni.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s2931"
+            ],
+            "sekcja": "ciekawostki",
+            "czesc": null
+          }
+        ]
+      },
+      {
+        "miejsce": "natura/wystepowanie",
+        "rozdzial": "Natura i siedlisko",
+        "tytul": "Występowanie i zasięg",
+        "ikona": "ra-compass",
         "nowy": true,
         "punkty": [
           {
-            "tekst": "Wzrost pędów przebiega w dwóch okresach: od połowy maja do początku czerwca oraz od końca lipca do początku sierpnia.",
+            "tekst": "Pochodzi ze wschodniej części Ameryki Północnej, w której jest najpospolitszym gatunkiem dębu.",
             "zrodla": [
-              2
+              1
             ],
             "fakty": [
-              "s2928"
+              "s2920"
             ],
-            "sekcja": "opis",
+            "sekcja": "wystepowanie",
+            "czesc": null
+          },
+          {
+            "tekst": "Występuje w Ameryce Północnej, we wschodniej i środkowej części Stanów Zjednoczonych oraz w południowo-wschodniej i południowo-środkowej Kanadzie.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2921"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          },
+          {
+            "tekst": "Została wprowadzona na niewielkich obszarach w Europie Zachodniej, gdzie często można ją spotkać uprawianą w ogrodach i parkach.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2922"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          }
+        ]
+      },
+      {
+        "miejsce": "surowce/czesc:korzeń",
+        "rozdzial": "Surowce i zbiory",
+        "tytul": "Korzeń",
+        "ikona": "ra-potion",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "System korzeniowy dębu czerwonego charakteryzuje się dużym korzeniem palowym i niezbyt rozbudowanym systemem korzeni bocznych, co wyjaśnia trudności w ukorzenieniu się, które czasami się obserwują.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3527"
+            ],
+            "sekcja": "czesci_rosliny",
+            "czesc": "korzeń"
+          }
+        ]
+      },
+      {
+        "miejsce": "tajemna/ciekawostki",
+        "rozdzial": "Wiedza tajemna",
+        "tytul": "Ciekawostki",
+        "ikona": "ra-emerald",
+        "nowy": false,
+        "punkty": [
+          {
+            "tekst": "Wśród patogenów grzybowych poważnym szkodnikiem jest Bretziella fagacearum (= Ceratocystis fagacearum), który może zabić gospodarza jeszcze w tym samym roku, w którym go zainfekował.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3563"
+            ],
+            "sekcja": "ciekawostki",
             "czesc": null
           }
         ]

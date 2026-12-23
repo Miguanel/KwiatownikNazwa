@@ -9,6 +9,7 @@
     <header style="text-align: center; margin-bottom: 30px; margin-top: 20px;">
         <h1 style="font-family: 'Playfair Display', serif; color: #3e4a3d; font-weight: bold;">Przepiśnik Zielarza</h1>
         <p style="font-style: italic; color: #666;">Receptury zielarskie: napary, nalewki, maści, kosmetyki i barwniki – z dawnych ksiąg i ze świata, ze źródłami.</p>
+        <p style="max-width: 760px; margin: 12px auto 0; padding: 10px 14px; text-align: left; background: #fdf3e3; border-left: 4px solid #9b4b4b; color: #5c1d1d;">Przepisy lecznicze nie zastępują porady lekarza ani farmaceuty. Te, które napisał model AI i których nikt nie sprawdził, są w zakładce „Nieprzetestowane”. Nie stosuj ich, zwłaszcza u dzieci.</p>
     </header>
 
     <div class="search-container">
@@ -35,11 +36,12 @@
         <button type="button" class="btn btn-sm btn-outline-secondary" onclick="setOriginFilter('book', this)">📜 Z ksiąg ({{ book_count or 0 }})</button>
         <button type="button" class="btn btn-sm btn-outline-secondary" onclick="setOriginFilter('web', this)" title="Przepisy zebrane z internetu i przetłumaczone przez Siedzibę Kwiatownika">🌐 Z sieci ({{ web_count or 0 }})</button>
         {% if lead_count %}<button type="button" class="btn btn-sm btn-outline-secondary" onclick="setOriginFilter('lead', this)" title="Przepisy, o których piszą strony, ale bez pełnego wykonania – Siedziba Kwiatownika szuka ich składników i kroków">🔎 Wzmianki ({{ lead_count }})</button>{% endif %}
+        {% if test_count %}<button type="button" class="btn btn-sm btn-outline-secondary" onclick="setOriginFilter('test', this)" title="Przepisy lecznicze napisane przez AI, których nikt jeszcze nie sprawdził">🧪 Nieprzetestowane ({{ test_count }})</button>{% endif %}
     </div>
 
     {# Kategorie = stemple kart (Apteka, Farbiarnia, Toaletka, Rzemiosło) - filtrowane w static/js/recipes.js #}
     {% set nk = namespace(apteka=0, farbiarnia=0, toaletka=0, rzemioslo=0) %}
-    {% for recipe in results %}{% set t0 = recipe.get('typ') or '' %}
+    {% for recipe in results if not recipe.get('_nieprzetestowany') %}{% set t0 = recipe.get('typ') or '' %}
         {% if 'medyczn' in t0 %}{% set nk.apteka = nk.apteka + 1 %}{% elif t0.startswith('barwiersk') %}{% set nk.farbiarnia = nk.farbiarnia + 1 %}{% elif t0.startswith('kosmetyczn') %}{% set nk.toaletka = nk.toaletka + 1 %}{% else %}{% set nk.rzemioslo = nk.rzemioslo + 1 %}{% endif %}
     {% endfor %}
     <div class="kat-filter d-flex justify-content-center gap-2 mb-4 flex-wrap" role="group" aria-label="Kategoria przepisu">
@@ -49,6 +51,12 @@
         <button type="button" class="btn btn-sm btn-outline-secondary" data-kat="rzemioslo">♨ Rzemiosło ({{ nk.rzemioslo }})</button>
         {% if nk.farbiarnia %}<button type="button" class="btn btn-sm btn-outline-secondary" data-kat="farbiarnia">🎨 Farbiarnia ({{ nk.farbiarnia }})</button>{% endif %}
         <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('plants.farbiarnia') }}" title="Barwienie wełny i tkanin roślinami – kalkulator zapraw i kolorów">🎨 Barwienie tkanin →</a>
+    </div>
+
+    <div id="testNotice" class="lead-notice test-notice" hidden>
+        <p class="lead-notice-title">🧪 Nieprzetestowane przepisy lecznicze</p>
+        <p>Napisał je model AI. Nie mają źródła i nikt ich nie sprawdził, dlatego nie pokazujemy dawkowania. <strong>Nie próbuj ich na sobie ani na bliskich, żeby je sprawdzić.</strong></p>
+        <p>Znasz taki przepis z domu, z praktyki albo z książki? Otwórz go, potwierdź i zostaw komentarz. Przepis wróci do Przepiśnika dopiero po decyzji farmaceuty, lekarza albo zielarza.</p>
     </div>
 
     <div id="noResultsMessage" class="text-center py-5" style="display: none;">
@@ -63,7 +71,7 @@
         {% if results %}{% filter kw_squash %}
             {% for recipe in results %}
             {% set t1 = recipe.get('typ') or '' %}
-            <div class="col-12 col-md-6 col-lg-4 d-flex align-items-stretch recipe-wrapper" data-origin="{{ 'lead' if recipe.get('_wzmianka') else ('web' if recipe.get('_z_sieci') else 'book') }}" data-kat="{{ 'apteka' if 'medyczn' in t1 else ('farbiarnia' if t1.startswith('barwiersk') else ('toaletka' if t1.startswith('kosmetyczn') else 'rzemioslo')) }}" data-nr="{{ recipe._nr }}">
+            <div class="col-12 col-md-6 col-lg-4 d-flex align-items-stretch recipe-wrapper{% if recipe.get('_nieprzetestowany') %} d-none{% endif %}" data-origin="{{ 'test' if recipe.get('_nieprzetestowany') else 'lead' if recipe.get('_wzmianka') else ('web' if recipe.get('_z_sieci') else 'book') }}" data-kat="{{ 'apteka' if 'medyczn' in t1 else ('farbiarnia' if t1.startswith('barwiersk') else ('toaletka' if t1.startswith('kosmetyczn') else 'rzemioslo')) }}" data-nr="{{ recipe._nr }}">
                 <div class="recipe-card w-100{% if recipe.get('_wzmianka') %} recipe-card-lead{% endif %}">
                     <div style="display: flex; justify-content: space-between; align-items: start;">
                         {% set typ = recipe.get('typ') or '' %}
@@ -88,12 +96,14 @@
                     <p class="recipe-source">
                         {% if zr and zr.url %}<i class="bi bi-link-45deg" aria-hidden="true"></i> {{ 'Wzmianka:' if recipe.get('_wzmianka') else 'Źródło:' }}
                             <a href="{{ zr.url }}" target="_blank" rel="noopener nofollow" data-kw-src="{{ zr.domena }}" title="{{ zr.nazwa }} – otwiera stronę, z której pochodzi przepis">{{ zr.domena }} ↗</a>{% if zr.wiecej %} <span class="recipe-source-more" title="Ten sam przepis jest też na innych stronach – lista w grymuarze">+{{ zr.wiecej }}</span>{% endif %}
+                        {% elif recipe.get('wygenerowano_ai') %}<strong style="color: #9b4b4b;"><i class="bi bi-robot" aria-hidden="true"></i> Napisane przez AI, {{ 'sprawdzone przez fachowca' if recipe.get('_sprawdzony') else 'bez źródła' }}</strong>
                         {% elif zr %}<i class="bi bi-book" aria-hidden="true"></i> Źródło: {{ zr.nazwa }}{% if zr.wiecej %} <span class="recipe-source-more">+{{ zr.wiecej }}</span>{% endif %}
                         {% else %}<i class="bi bi-book" aria-hidden="true"></i> Źródło: księga Kwiatownika{% endif %}
                     </p>
 
                     <p style="font-size: 0.95rem; color: #555; margin-bottom: 20px; font-family: 'Crimson Text', serif; flex-grow: 1;">
-                        {% if recipe.get('opis') %}
+                        {% if recipe.get('_nieprzetestowany') %}Otwórz, jeśli znasz ten przepis z praktyki, i zostaw komentarz.
+                        {% elif recipe.get('opis') %}
                             {{ recipe.get('opis')[:110] }}{% if recipe.get('opis') | length > 110 %}...{% endif %}
                         {% elif recipe.get('klasyfikacja_dzialania') and recipe.get('klasyfikacja_dzialania').get('skalowanie_toksykologiczne') %}
                             <strong>Moc:</strong> {{ recipe.get('klasyfikacja_dzialania').get('skalowanie_toksykologiczne')[:80] }}...
@@ -187,6 +197,8 @@
                     </div>
 
                     <div id="modalSourcesContainer" class="mt-3"></div>
+
+                    <div id="modalTestContainer"></div>
 
                 </div>
             </div>

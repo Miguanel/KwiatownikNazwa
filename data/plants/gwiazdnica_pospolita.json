@@ -12,8 +12,8 @@
   "_siedziba_nowa": true,
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-03",
-    "uporzadkowano": "2026-11-03",
+    "zaktualizowano": "2026-12-23",
+    "uporzadkowano": "2026-12-23",
     "uklad": "deterministyczny",
     "zrodla": [
       {
@@ -38,46 +38,67 @@
         "nr": 3
       },
       {
+        "nazwa": "Wikipedia (fr): Stellaria media",
+        "url": "https://fr.wikipedia.org/wiki/Stellaria_media",
+        "jezyk": "fr",
+        "typ": "wikipedia",
+        "nr": 4
+      },
+      {
         "nazwa": "Wikipedia (ja): コハコベ",
         "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%8F%E3%82%B3%E3%83%99",
         "jezyk": "ja",
         "typ": "wikipedia",
-        "nr": 4
+        "nr": 5
+      },
+      {
+        "nazwa": "Wikipedia (ru): Звездчатка средняя",
+        "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F",
+        "jezyk": "ru",
+        "typ": "wikipedia",
+        "nr": 6
+      },
+      {
+        "nazwa": "Wikipedia (uk): Зірочник середній",
+        "url": "https://uk.wikipedia.org/wiki/%D0%97%D1%96%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9",
+        "jezyk": "uk",
+        "typ": "wikipedia",
+        "nr": 7
       },
       {
         "nazwa": "Wikipedia (zh): 繁缕",
         "url": "https://zh.wikipedia.org/wiki/%E7%B9%81%E7%BC%95",
         "jezyk": "zh",
         "typ": "wikipedia",
-        "nr": 5
+        "nr": 8
       },
       {
         "nazwa": "agroexp.com.ua",
         "url": "https://agroexp.com.ua/zvezdochnik-sredniy-ili-mokrec",
         "jezyk": "ru",
         "typ": "strona",
-        "nr": 6
+        "nr": 9
       },
       {
         "nazwa": "pflanzjahr.de",
         "url": "https://pflanzjahr.de/biodiverser-garten/",
         "jezyk": "de",
         "typ": "strona",
-        "nr": 7
+        "nr": 10
       },
       {
         "nazwa": "www.botanical-online.com",
         "url": "https://www.botanical-online.com/botanica/pamplina-caracteristicas",
         "jezyk": "es",
         "typ": "strona",
-        "nr": 8
+        "nr": 11
       },
       {
         "nazwa": "www.lektrava.ru",
         "url": "https://www.lektrava.ru/encyclopedia/zvezdchatka-srednyaya/",
         "jezyk": "ru",
         "typ": "strona",
-        "nr": 9
+        "nr": 12
       }
     ],
     "sekcje": [
@@ -141,17 +162,27 @@
             "tekst": "Łodyga jest purpurowobrązowa, rozgałęzia się u podstawy i na jednej stronie pokryta jest jedną miękką linią włosów.",
             "czesc": null,
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s1896"
             ]
           },
           {
+            "tekst": "Roślina jednoroczna lub dwuletnia, lekko owłosiona, o pokładających się lub wznoszących, bardzo rozgałęzionych łodygach o wysokości 5–30 cm; nierzadko tworzy rzadkie kępy. Liście są przeciwległe, jajowate, o długości 1–2 cm, nagie lub rzęskowate (u podstawy).",
+            "czesc": null,
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3278"
+            ]
+          },
+          {
             "tekst": "Łodyga jest delikatna, cylindryczna, z podłużnymi żebrami, z jednej strony pokryta krótkimi, miękkimi włoskami, a z pozostałych stron całkowicie bezowłosiona; rozciąga się po ziemi i rozgałęzia się w kształcie widelca.",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s2417"
@@ -161,7 +192,7 @@
             "tekst": "Jednoroczna roślina zielna o charakterze samosiewnym, o intensywnie zielonym kolorze, która często porasta nawożone i spulchnione tereny, a nawet ogrody.",
             "czesc": null,
             "zrodla": [
-              8
+              11
             ],
             "fakty": [
               "s2648"
@@ -221,7 +252,7 @@
             "tekst": "Kwiaty osiągają około 6-7 mm średnicy, mają pięć białych, głęboko rozciętych płatków, które wyglądają jak dziesięć, oraz od jednego do siedmiu pręcików z żółtymi pylnikami.",
             "czesc": "kwiaty",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s538"
@@ -231,7 +262,7 @@
             "tekst": "Drobne kwiaty o średnicy 6-7 mm mają białe płatki podzielone głęboko niemal do nasady, przez co wyglądają jak dziesięć osobnych płatków.",
             "czesc": "kwiaty",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s641"
@@ -241,7 +272,7 @@
             "tekst": "Kwiaty mają pięć białych płatków, każdy głęboko dwudzielny, co sprawia wrażenie dziesięciu płatków; średnica kwiatów 6‑7 mm.",
             "czesc": "kwiaty",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s1898"
@@ -251,7 +282,7 @@
             "tekst": "Kwiatostan baldaszkowaty, osadzony na końcach gałęzi lub w kątach liści; szypułki kwiatowe smukłe; 5 działek kielicha; 5 płatków, głęboko dwukrotnie rozciętych; trzy słupki.",
             "czesc": "kwiaty",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s635"
@@ -261,7 +292,7 @@
             "tekst": "5 działek kielicha; 5 płatków, głęboko dwukrotnie rozciętych; trzy słupki",
             "czesc": "kwiaty",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s2419"
@@ -311,7 +342,7 @@
             "tekst": "Liście jajowate, małe, przeciwległe, z ostro zakończonymi wierzchołkami, kruche i łatwo łamliwe",
             "czesc": "liście",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s636"
@@ -321,7 +352,7 @@
             "tekst": "Liście jajowate, małe, przeciwległe, z ostro zakończonymi wierzchołkami, kruche i łatwo łamliwe",
             "czesc": "liście",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s2418"
@@ -381,7 +412,7 @@
             "tekst": "Po przekwitzeniu szypułki kwiatowe kierują się ku dołowi, by po wykształceniu jajowatych torebek nasiennych znów unieść się ku górze i pęknąć na sześć części w celu rozprzestrzenienia nasion.",
             "czesc": "owoce",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s539"
@@ -401,7 +432,7 @@
             "tekst": "Łodygi rośliny mają czerwonawofioletowy odcień, rozgałęziają się od nasady i płożą się, a zimą zachowują zielone liście rozłożone na ziemi.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s537"
@@ -476,10 +507,20 @@
             ]
           },
           {
+            "tekst": "Rośnie w pobliżu zabudowań, na ogródkach przydomowych, na nieuprawianych terenach, a czasem na wilgotnych leśnych drogach i polanach.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3283"
+            ]
+          },
+          {
             "tekst": "Roślina występuje na całym świecie, w tym w Chinach, na polach uprawnych, nieużytkach i przydrożach.",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s499"
@@ -497,7 +538,7 @@
             "tekst": "Cała roślina wysuszona na słońcu stanowi surowiec leczniczy zwany „hanrou”, choć czasami stosuje się również świeżą roślinę.",
             "czesc": null,
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s587"
@@ -507,7 +548,7 @@
             "tekst": "Cała roślina wysuszona na słońcu stanowi surowiec leczniczy zwany hanrou,",
             "czesc": null,
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s1893"
@@ -527,7 +568,7 @@
             "tekst": "Wczesnym latem suszy się na słońcu całą roślinę, z której uzyskuje się surowiec zielarski o nazwie hanrō.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s534"
@@ -537,7 +578,7 @@
             "tekst": "Wczesnym latem całą roślinę suszy się na słońcu, uzyskując surowiec zielarski znany jako hanrō, choć czasem stosuje się również świeże ziele.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s637"
@@ -559,6 +600,26 @@
             ],
             "fakty": [
               "s486"
+            ]
+          },
+          {
+            "tekst": "W nadziemnej części gwiazdnicy średniej znajduje się dużo karotenu i kwasu askorbinowego.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3285"
+            ]
+          },
+          {
+            "tekst": "W kwitnącej części nadziemnej znajduje się 114 mg% kwasu askorbinowego oraz do 24 mg% karotenu; w popiele rośliny występuje dużo chloru i soli potasowej.",
+            "czesc": null,
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3280"
             ]
           },
           {
@@ -640,10 +701,20 @@
             ]
           },
           {
+            "tekst": "Jako roślinę leczniczą stosuje się ją w homeopatii i medycynie ludowej.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3287"
+            ]
+          },
+          {
             "tekst": "Gwiazdnica średnia wykazuje umiarkowane działanie przeciwzapalne, przeciwbakteryjne, żółciopędne, przeciwszkorbutowe, rozszerzające naczynia wieńcowe oraz hipotensyjne.",
             "czesc": null,
             "zrodla": [
-              9
+              12
             ],
             "fakty": [
               "s589"
@@ -653,7 +724,7 @@
             "tekst": "Homeopaci przygotowują leczniczą esencję na bazie świeżo zebranej gwiazdnicy średniej.",
             "czesc": null,
             "zrodla": [
-              9
+              12
             ],
             "fakty": [
               "s590"
@@ -663,7 +734,7 @@
             "tekst": "Nalewka z gwiazdnicy średniej jest pomocna w przypadku obrzęków pochodzenia sercowego i nerkowego, nerwicach, padaczce, napadach nerwowych, drgawkach, chorobach zakaźno-zapalnych i układu oddechowego, niedoborach witamin, niedoborach odpornościowych, szkorbutie i niedokrwistości.",
             "czesc": null,
             "zrodla": [
-              9
+              12
             ],
             "fakty": [
               "s591"
@@ -673,7 +744,7 @@
             "tekst": "Mokryca jest również pomocna w przypadku chorób przewodu pokarmowego, na przykład w przypadku zapalenia żołądka, zapalenia jelit, zapalenia okrężnicy, zapalenia jelit i okrężnicy, biegunki oraz kolki.",
             "czesc": null,
             "zrodla": [
-              9
+              12
             ],
             "fakty": [
               "s592"
@@ -683,7 +754,7 @@
             "tekst": "Okłady z mokrycy można stosować w przypadku chorób stawów, skręceń więzadeł, zapalenia mięśni, zapalenia stawów, reumatyzmu, rwy kulszowej, mastopatii oraz obrzęków nóg.",
             "czesc": null,
             "zrodla": [
-              9
+              12
             ],
             "fakty": [
               "s593"
@@ -693,10 +764,20 @@
             "tekst": "Może być również stosowana w celu pobudzenia laktacji oraz w leczeniu niedoborów witamin.",
             "czesc": null,
             "zrodla": [
-              9
+              12
             ],
             "fakty": [
               "s595"
+            ]
+          },
+          {
+            "tekst": "W nadziemnej części gwiazdnicy średniej znajduje się dużo karotenu i kwasu askorbinowego. W związku z tym nadziemną, zieloną część rośliny wykorzystuje się w kuchni do przygotowywania sałatek — na surowo, a po ugotowaniu — zamiast szpinaku w winegretach, barszczach oraz jako dodatek do dań głównych.",
+            "czesc": "liście",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3288"
             ]
           },
           {
@@ -873,7 +954,7 @@
             "tekst": "W medycynie ludowej suszone lub świeże ziele tradycyjnie stosowano jako środek moczopędny, oczyszczający krew oraz pobudzający laktację.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s535"
@@ -883,7 +964,7 @@
             "tekst": "W tradycyjnej japońskiej praktyce ludowej ziela gotuje się w ilości 10‑20 g na 200 ml wody, przyjmując trzy porcje, co ma wspomagać laktację, działa moczopędnie i oczyszcza krew; w klasycznej medycynie chińskiej nie jest używane.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s588"
@@ -893,7 +974,7 @@
             "tekst": "W tradycyjnej medycynie ludowej napar z 10‑20 g ziela w 200 ml wody spożywano trzy razy dziennie, uważa się że wspomaga wydzielanie mleka, działa moczopędnie i oczyszcza krew.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s1894"
@@ -949,7 +1030,7 @@
             "tekst": "W dawnych czasach z suszonego ziela utartego na proszek z dodatkiem soli przygotowywano tradycyjny preparat o nazwie hako-be-jio, który służył do higieny zębów.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s536"
@@ -959,7 +1040,7 @@
             "tekst": "Dawniej proszek z wysuszonego ziela mieszano z solą kuchenną w proporcji trzy do jednego, otrzymując tzw. sól habokeri, która była tradycyjnie używana do czyszczenia zębów.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s639"
@@ -984,10 +1065,40 @@
             ]
           },
           {
+            "tekst": "W okresach niedoboru żywności lub głodu stanowiła na wsi pokarm uzupełniający, pozwalający przetrwać trudności i zagrożenia związane z niedoborem żywności (jest to jedno z możliwych wyjaśnień wyrażenia „se faire du mouron”), jednak spożywana w zbyt dużych ilościach powodowała biegunkę.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3293"
+            ]
+          },
+          {
+            "tekst": "Nazwa „Morgeline” pochodzi od łacińskiego terminu „Morsus gallinæ” („ugryzienie kur”), ponieważ drób hodowany na podwórkach chętnie zjada tę roślinę.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3295"
+            ]
+          },
+          {
+            "tekst": "Nazwa naukowa rodzaju pochodzi od łacińskiego słowa „stella”, co w tłumaczeniu oznacza „gwiazda” (białe kwiaty tej rośliny przypominają małe gwiazdki). Nazwa gatunkowa „media” oznacza w tłumaczeniu „średnia”. Ukraińska nazwa tej rośliny jest dosłownym przełożeniem z łaciny.",
+            "czesc": null,
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3275"
+            ]
+          },
+          {
             "tekst": "Przedrostek „media” oznacza „pośrodku”.",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s633"
@@ -1012,6 +1123,16 @@
             ]
           },
           {
+            "tekst": "Zgodnie z ludową przesądem, jeśli gwiazdnica nie otwiera swoich kwiatków rano i trzyma je zamknięte przez cały dzień — spodziewaj się deszczu.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3286"
+            ]
+          },
+          {
             "tekst": "W Japonii często na wiosnę z gwiazdnicy z ryżem robi się zupę ryżową zwaną hakobe. Liście gwiazdnicy są jednym z siedmiu ziół (haru no nanakusa) spożywanych w siódmym dniu Nowego Roku",
             "czesc": "liście",
             "zrodla": [
@@ -1030,6 +1151,16 @@
             "fakty": [
               "s471"
             ]
+          },
+          {
+            "tekst": "Ten wszechobecny i bardzo pospolity gatunek, spotykany o każdej porze roku, był niegdyś uprawiany, a we Francji aż do początku XX wieku istniało cechowe stowarzyszenie handlarzy białym gwiazdnicą. Było to jedno z najczęściej słyszanych haseł na ulicach Paryża.",
+            "czesc": "nasiona",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3291"
+            ]
           }
         ]
       },
@@ -1040,10 +1171,30 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "Nazwa rodzaju pochodzi od łacińskiego słowa „Stella”, oznaczającego gwiazdę. Odnosi się ona do pięciu wyciętych płatków, które nadają koronie wygląd dziesięcioramiennej gwiazdy.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3292"
+            ]
+          },
+          {
+            "tekst": "Znana jest również pod nazwami: mokryca, trawa kanaryjska, mokrycznik, grzyżnik, trawa sercowa, mokrec. Roślina cieniolubna.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3282"
+            ]
+          },
+          {
             "tekst": "W Chinach roślina znana jest pod nazwą „ge cháng cai”, a w innych regionach nosi nazwy takie jak „ge er xin jin”, „ji er cháng” i „ge er cháng”.",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s498"
@@ -1053,7 +1204,7 @@
             "tekst": "Gęsie ucho (Badong, prowincja Hubei)",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s586"
@@ -1063,7 +1214,7 @@
             "tekst": "„Gęsie jelita” (Ben Cao Gang Mu) „Gęsie ucho rozciągające ścięgna” (Badong, prowincja Hubei) „Kurze jelita” (Jiangsu) „Gęsie jelita” (Syczuan)",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s634"
@@ -1073,10 +1224,20 @@
             "tekst": "„Gęsie jelita” (Ben Cao Gang Mu) „Gęsie ucho rozciągające ścięgna” (Badong, prowincja Hubei) „Kurze jelita” (Jiangsu) „Gęsie jelita” (Syczuan)",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s2420"
+            ]
+          },
+          {
+            "tekst": "Ta roślina, wyjątkowa pod względem biologicznym, stanowi cenne pożywienie dla indyków, kurcząt i ptaków domowych, dlatego też czasami nazywana jest „ptasim sałatem”.",
+            "czesc": "ziele",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3276"
             ]
           }
         ]
@@ -1128,10 +1289,20 @@
             ]
           },
           {
-            "tekst": "Jednak na polach uprawnych jest traktowany jako chwast utrudniający wzrost innych zbóż i uważa się, że może spowodować spadek plonów jęczmienia nawet o 80%.",
+            "tekst": "Spełnia ona na przykład niemal wszystkie kryteria hiperakumulatora kadmu, który jest zanieczyszczeniem występującym w niektórych nawozach i gnojowicach. Fakt ten pozwoliłby na wykorzystanie jej w bioremediacji, nawet zimą, do odkażania niektórych gleb.",
             "czesc": null,
             "zrodla": [
               4
+            ],
+            "fakty": [
+              "s3294"
+            ]
+          },
+          {
+            "tekst": "Jednak na polach uprawnych jest traktowany jako chwast utrudniający wzrost innych zbóż i uważa się, że może spowodować spadek plonów jęczmienia nawet o 80%.",
+            "czesc": null,
+            "zrodla": [
+              5
             ],
             "fakty": [
               "s540"
@@ -1141,17 +1312,37 @@
             "tekst": "Na polach uprawnych jest traktowany jako chwast utrudniający wzrost innych zbóż i uważa się, że może spowodować spadek plonów jęczmienia nawet o 80%.",
             "czesc": null,
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s642"
             ]
           },
           {
+            "tekst": "Dane dotyczące spożywalności tej rośliny przez zwierzęta hodowlane są sprzeczne. Niektórzy autorzy zaliczają gwiazdnicę do roślin trujących, powodujących zatrucia i śmierć zwierząt.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3289"
+            ]
+          },
+          {
+            "tekst": "Po spożyciu pokarmu poważne zaburzenia trawienia występują u owiec, jagniąt, a także bydła.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3290"
+            ]
+          },
+          {
             "tekst": "Gwiazdnica średnia jest przeciwwskazana dla kobiet w ciąży i dzieci, osób z niedociśnieniem, a także osób podatnych na reakcje alergiczne.",
             "czesc": null,
             "zrodla": [
-              9
+              12
             ],
             "fakty": [
               "s594"
@@ -1249,7 +1440,7 @@
             "tekst": "✔️ Rozmnażanie – nasionami, które są zdolne do kiełkowania już w temperaturze +2…+4°C i zachowują żywotność do 5 lat.",
             "czesc": "nasiona",
             "zrodla": [
-              6
+              9
             ],
             "fakty": [
               "s643"
@@ -1384,10 +1575,40 @@
             ]
           },
           {
-            "tekst": "Gwiazdnica średnia (Stellaria media) | tak, rośnie aż do zapełnienia grządki | jadalna (sałata polna), roślina wskaźnikowa dla gleby bogatej w azot",
+            "tekst": "Jedna roślina daje średnio 15 000 nasion.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3284"
+            ]
+          },
+          {
+            "tekst": "Na łodygach rośliny z jednej strony znajdują się włoski, po których woda deszczowa i rosa spływają do gleby. Najwyraźniej dzięki temu gwiazdnica może rosnąć w suchych miejscach.",
             "czesc": null,
             "zrodla": [
               7
+            ],
+            "fakty": [
+              "s3277"
+            ]
+          },
+          {
+            "tekst": "Mokryca to roślina efemeryczna: żyje zaledwie trzy–cztery tygodnie. Jednak nasiona mokrycy, spadając na ziemię, wkrótce kiełkują i pojawiają się nowe roślinki.",
+            "czesc": null,
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3279"
+            ]
+          },
+          {
+            "tekst": "Gwiazdnica średnia (Stellaria media) | tak, rośnie aż do zapełnienia grządki | jadalna (sałata polna), roślina wskaźnikowa dla gleby bogatej w azot",
+            "czesc": null,
+            "zrodla": [
+              10
             ],
             "fakty": [
               "s541"
@@ -1421,6 +1642,16 @@
             ],
             "fakty": [
               "s583"
+            ]
+          },
+          {
+            "tekst": "Na podstawie kwiatów tej rośliny można przewidzieć pogodę: jeśli do dziewiątej rano korona kwiatu nie uniesie się i nie otworzy, to w ciągu dnia będzie padać deszcz. Z tego „barometru” można korzystać przez całe lato, ponieważ mokryca kwitnie od kwietnia do późnej jesieni.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3281"
             ]
           },
           {
@@ -1472,7 +1703,8 @@
         "s635",
         "s2419",
         "s528",
-        "s583"
+        "s583",
+        "s3281"
       ],
       "liście": [
         "s379",
@@ -1481,12 +1713,14 @@
         "s630",
         "s636",
         "s2418",
+        "s3288",
         "s365"
       ],
       "nasiona": [
         "s525",
         "s582",
         "s471",
+        "s3291",
         "s643",
         "s584"
       ],
@@ -1530,6 +1764,7 @@
         "s472",
         "s536",
         "s639",
+        "s3276",
         "s380"
       ]
     },
@@ -3056,12 +3291,264 @@
           "url": "https://www.botanical-online.com/botanica/pamplina-caracteristicas"
         },
         "cytat": "Planta herbácea anual de carácter adventicio, de color verde intenso, que suele tapizar terrenos abonados y removidos e incluso jardines."
+      },
+      {
+        "id": "s3275",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Nazwa naukowa rodzaju pochodzi od łacińskiego słowa „stella”, co w tłumaczeniu oznacza „gwiazda” (białe kwiaty tej rośliny przypominają małe gwiazdki). Nazwa gatunkowa „media” oznacza w tłumaczeniu „średnia”. Ukraińska nazwa tej rośliny jest dosłownym przełożeniem z łaciny.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Зірочник середній",
+          "url": "https://uk.wikipedia.org/wiki/%D0%97%D1%96%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9"
+        },
+        "cytat": "Наукова назва роду походить від латинського слова stella, що в перекладі означає «зірка» (білі квітки рослини схожі на маленькі зірочки). Видова назва media в перекладі означає «середня». Українська назва рослини є калькою з латинської."
+      },
+      {
+        "id": "s3276",
+        "sekcja": "nazwy_ludowe",
+        "czesc": "ziele",
+        "tekst": "Ta roślina, wyjątkowa pod względem biologicznym, stanowi cenne pożywienie dla indyków, kurcząt i ptaków domowych, dlatego też czasami nazywana jest „ptasim sałatem”.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Зірочник середній",
+          "url": "https://uk.wikipedia.org/wiki/%D0%97%D1%96%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9"
+        },
+        "cytat": "Це своєрідна за своєю біологією рослина є цінною поживою для індиків, курчат та кімнатних птахів, через що іноді її називають «пташиним салатом»."
+      },
+      {
+        "id": "s3277",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Na łodygach rośliny z jednej strony znajdują się włoski, po których woda deszczowa i rosa spływają do gleby. Najwyraźniej dzięki temu gwiazdnica może rosnąć w suchych miejscach.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Зірочник середній",
+          "url": "https://uk.wikipedia.org/wiki/%D0%97%D1%96%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9"
+        },
+        "cytat": "На стеблах рослини з одного боку є волоски, по яких стікає дощова вода і роса в ґрунт. Очевидно, це дає можливість зірочнику рости в сухих місцях."
+      },
+      {
+        "id": "s3278",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Roślina jednoroczna lub dwuletnia, lekko owłosiona, o pokładających się lub wznoszących, bardzo rozgałęzionych łodygach o wysokości 5–30 cm; nierzadko tworzy rzadkie kępy. Liście są przeciwległe, jajowate, o długości 1–2 cm, nagie lub rzęskowate (u podstawy).",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Зірочник середній",
+          "url": "https://uk.wikipedia.org/wiki/%D0%97%D1%96%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9"
+        },
+        "cytat": "Однорічна або дворічна дрібно-запушена рослина з лежачими або висхідними, дуже розгалуженими стеблами висотою 5—30 см; нерідко утворює нещільні дернини. Листки супротивні, яйцеподібні, довжиною 1—2 см, голі або війчасті (біля основи)."
+      },
+      {
+        "id": "s3279",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Mokryca to roślina efemeryczna: żyje zaledwie trzy–cztery tygodnie. Jednak nasiona mokrycy, spadając na ziemię, wkrótce kiełkują i pojawiają się nowe roślinki.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Зірочник середній",
+          "url": "https://uk.wikipedia.org/wiki/%D0%97%D1%96%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9"
+        },
+        "cytat": "Мокриця — рослина-ефемер: вона живе лише три-чотири тижні. Але насіння мокриці, падаючи на землю, незабаром проростає, і з'являються нові рослинки."
+      },
+      {
+        "id": "s3280",
+        "sekcja": "sklad",
+        "czesc": null,
+        "tekst": "W kwitnącej części nadziemnej znajduje się 114 mg% kwasu askorbinowego oraz do 24 mg% karotenu; w popiele rośliny występuje dużo chloru i soli potasowej.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Зірочник середній",
+          "url": "https://uk.wikipedia.org/wiki/%D0%97%D1%96%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9"
+        },
+        "cytat": "У квітучій надземній частині міститься 114 мг% аскорбінової кислоти, до 24 мг% каротину; в золі рослини багато хлору та калієвої солі."
+      },
+      {
+        "id": "s3281",
+        "sekcja": "ciekawostki",
+        "czesc": "kwiaty",
+        "tekst": "Na podstawie kwiatów tej rośliny można przewidzieć pogodę: jeśli do dziewiątej rano korona kwiatu nie uniesie się i nie otworzy, to w ciągu dnia będzie padać deszcz. Z tego „barometru” można korzystać przez całe lato, ponieważ mokryca kwitnie od kwietnia do późnej jesieni.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Зірочник середній",
+          "url": "https://uk.wikipedia.org/wiki/%D0%97%D1%96%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%96%D0%B9"
+        },
+        "cytat": "За квіточками рослини можна передбачати погоду: якщо до дев'ятої години ранку віночок квітки не підніметься й не розкриється, то вдень буде дощ. Цим «барометром» можна користуватися все літо, тому що мокриця цвіте з квітня до пізньої осені."
+      },
+      {
+        "id": "s3282",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Znana jest również pod nazwami: mokryca, trawa kanaryjska, mokrycznik, grzyżnik, trawa sercowa, mokrec. Roślina cieniolubna.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "Известно также под названиями мокрица, канареечная трава, мокричник, грыжник, сердечная трава, мокрец. Теневыносливое растение."
+      },
+      {
+        "id": "s3283",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Rośnie w pobliżu zabudowań, na ogródkach przydomowych, na nieuprawianych terenach, a czasem na wilgotnych leśnych drogach i polanach.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "Растёт близ жилья, на огородах, сорных местах, иногда по сырым лесным дорогам и полянам."
+      },
+      {
+        "id": "s3284",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Jedna roślina daje średnio 15 000 nasion.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "Одно растение даёт в среднем 15 000 семян."
+      },
+      {
+        "id": "s3285",
+        "sekcja": "sklad",
+        "czesc": null,
+        "tekst": "W nadziemnej części gwiazdnicy średniej znajduje się dużo karotenu i kwasu askorbinowego.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "В надземной части звездчатки средней содержится много каротина и аскорбиновой кислоты."
+      },
+      {
+        "id": "s3286",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "Zgodnie z ludową przesądem, jeśli gwiazdnica nie otwiera swoich kwiatków rano i trzyma je zamknięte przez cały dzień — spodziewaj się deszczu.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "По народной примете, если звездчатка не раскрывает свои цветочки утром и держит их закрытыми целый день — ожидай дождь."
+      },
+      {
+        "id": "s3287",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": null,
+        "tekst": "Jako roślinę leczniczą stosuje się ją w homeopatii i medycynie ludowej.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "Как лекарственное растение используют в гомеопатии и народной медицине."
+      },
+      {
+        "id": "s3288",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "liście",
+        "tekst": "W nadziemnej części gwiazdnicy średniej znajduje się dużo karotenu i kwasu askorbinowego. W związku z tym nadziemną, zieloną część rośliny wykorzystuje się w kuchni do przygotowywania sałatek — na surowo, a po ugotowaniu — zamiast szpinaku w winegretach, barszczach oraz jako dodatek do dań głównych.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "В надземной части звездчатки средней содержится много каротина и аскорбиновой кислоты. В связи с этим надземную, зелёную часть растения используют в пищу при приготовлении салатов — в сыром виде, а отваренными — вместо шпината в винегреты, "
+      },
+      {
+        "id": "s3289",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "Dane dotyczące spożywalności tej rośliny przez zwierzęta hodowlane są sprzeczne. Niektórzy autorzy zaliczają gwiazdnicę do roślin trujących, powodujących zatrucia i śmierć zwierząt.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "Данные о поедаемости сельскохозяйственными животными противоречивы. Некоторые авторы относят звездчатку к ядовитым растениям, вызывающим отравление и гибель животных."
+      },
+      {
+        "id": "s3290",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "Po spożyciu pokarmu poważne zaburzenia trawienia występują u owiec, jagniąt, a także bydła.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Звездчатка средняя",
+          "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F"
+        },
+        "cytat": "При поедании сильное расстройство пищеварения получают овцы, ягнята, а также крупный рогатый скот."
+      },
+      {
+        "id": "s3291",
+        "sekcja": "kultura",
+        "czesc": "nasiona",
+        "tekst": "Ten wszechobecny i bardzo pospolity gatunek, spotykany o każdej porze roku, był niegdyś uprawiany, a we Francji aż do początku XX wieku istniało cechowe stowarzyszenie handlarzy białym gwiazdnicą. Było to jedno z najczęściej słyszanych haseł na ulicach Paryża.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Stellaria media",
+          "url": "https://fr.wikipedia.org/wiki/Stellaria_media"
+        },
+        "cytat": "Cette espèce ubiquiste et très commune, rencontrée en toute saison, était autrefois cultivée, et il existait jusqu'au début du XXe siècle en France une corporation des marchands de mouron blanc . C'était un des cris de Paris les plus fréque"
+      },
+      {
+        "id": "s3292",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Nazwa rodzaju pochodzi od łacińskiego słowa „Stella”, oznaczającego gwiazdę. Odnosi się ona do pięciu wyciętych płatków, które nadają koronie wygląd dziesięcioramiennej gwiazdy.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Stellaria media",
+          "url": "https://fr.wikipedia.org/wiki/Stellaria_media"
+        },
+        "cytat": "Le nom du genre vient du latin Stella, l'étoile. Il fait référence aux cinq pétales échancrés qui donnent à la corolle l'aspect d'une étoile à dix rayons."
+      },
+      {
+        "id": "s3293",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "W okresach niedoboru żywności lub głodu stanowiła na wsi pokarm uzupełniający, pozwalający przetrwać trudności i zagrożenia związane z niedoborem żywności (jest to jedno z możliwych wyjaśnień wyrażenia „se faire du mouron”), jednak spożywana w zbyt dużych ilościach powodowała biegunkę.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Stellaria media",
+          "url": "https://fr.wikipedia.org/wiki/Stellaria_media"
+        },
+        "cytat": "En période de disette ou de famine, elle constituait dans les campagnes un aliment de complément pour faire face aux difficultés et aux menaces de disette (c'est une des explications possible de l'expression « se faire du mouron »), mais co"
+      },
+      {
+        "id": "s3294",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "Spełnia ona na przykład niemal wszystkie kryteria hiperakumulatora kadmu, który jest zanieczyszczeniem występującym w niektórych nawozach i gnojowicach. Fakt ten pozwoliłby na wykorzystanie jej w bioremediacji, nawet zimą, do odkażania niektórych gleb.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Stellaria media",
+          "url": "https://fr.wikipedia.org/wiki/Stellaria_media"
+        },
+        "cytat": "Elle remplit par exemple presque les critères d'hyperaccumulateur de cadmium, qui est un contaminant de certains engrais et lisiers. Ce fait permettrait de l'utiliser en bioremédiation, même en hiver pour décontaminer certains sols."
+      },
+      {
+        "id": "s3295",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Nazwa „Morgeline” pochodzi od łacińskiego terminu „Morsus gallinæ” („ugryzienie kur”), ponieważ drób hodowany na podwórkach chętnie zjada tę roślinę.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Stellaria media",
+          "url": "https://fr.wikipedia.org/wiki/Stellaria_media"
+        },
+        "cytat": "Celui de Morgeline est une syncope du latin Morsus gallinæ (« morsure des poules »), la volaille des cours de ferme étant avide de cette plante."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-03",
+    "zaktualizowano": "2026-12-23",
     "pola": {
       "identyfikacja.cechy_kluczowe": {
         "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
@@ -3078,34 +3565,6 @@
             ]
           },
           {
-            "tekst": "Starożytną łacińską nazwą jest Morsus gallinae („ukąszenie kurczaka”). ... Ptaki chętnie zjadają wszystkie części tej rośliny, do czego nawiązuje również jej niemiecka nazwa potoczna.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s484"
-            ]
-          },
-          {
-            "tekst": "Nazwa „jelito” wywodzi się od pełzających, okrągłych i poskręcanych łodyg lub od tego, że po rozciągnięciu łodygi jej wewnętrzna część wygląda jak białe jelito.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s485"
-            ]
-          },
-          {
-            "tekst": "Liście mają kształt jajowaty i spiczasty wierzchołek. Liście rosnące w dolnej części łodygi mają zazwyczaj krótkie ogonki, natomiast liście górne są osadzone bezpośrednio na łodydze.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s522",
-              "s579"
-            ]
-          },
-          {
             "tekst": "Łodygi są cylindryczne i nagie, o luźnym i rozłożystym pokroju, osiągają długość do 40 cm (16 cali) i średnicę 1 milimetra (1⁄16 cala); wzdłuż całej długości biegnie wzdłużna linia (bardzo rzadko dwie linie) włosków, które w węzłach przechodzą na drugą stronę.",
             "zrodla": [
               3
@@ -3117,7 +3576,7 @@
           {
             "tekst": "Łodyga jest purpurowobrązowa, rozgałęzia się u podstawy i na jednej stronie pokryta jest jedną miękką linią włosów.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s1896"
@@ -3126,19 +3585,10 @@
           {
             "tekst": "Łodyga jest delikatna, cylindryczna, z podłużnymi żebrami, z jednej strony pokryta krótkimi, miękkimi włoskami, a z pozostałych stron całkowicie bezowłosiona; rozciąga się po ziemi i rozgałęzia się w kształcie widelca.",
             "zrodla": [
-              5
-            ],
-            "fakty": [
-              "s2417"
-            ]
-          },
-          {
-            "tekst": "Jednoroczna roślina zielna o charakterze samosiewnym, o intensywnie zielonym kolorze, która często porasta nawożone i spulchnione tereny, a nawet ogrody.",
-            "zrodla": [
               8
             ],
             "fakty": [
-              "s2648"
+              "s2417"
             ]
           },
           {
@@ -3189,7 +3639,7 @@
           {
             "tekst": "Kwiaty osiągają około 6-7 mm średnicy, mają pięć białych, głęboko rozciętych płatków, które wyglądają jak dziesięć, oraz od jednego do siedmiu pręcików z żółtymi pylnikami.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s538"
@@ -3198,7 +3648,7 @@
           {
             "tekst": "Drobne kwiaty o średnicy 6-7 mm mają białe płatki podzielone głęboko niemal do nasady, przez co wyglądają jak dziesięć osobnych płatków.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s641"
@@ -3207,7 +3657,7 @@
           {
             "tekst": "Kwiaty mają pięć białych płatków, każdy głęboko dwudzielny, co sprawia wrażenie dziesięciu płatków; średnica kwiatów 6‑7 mm.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s1898"
@@ -3216,11 +3666,356 @@
           {
             "tekst": "Kwiatostan baldaszkowaty, osadzony na końcach gałęzi lub w kątach liści; szypułki kwiatowe smukłe; 5 działek kielicha; 5 płatków, głęboko dwukrotnie rozciętych; trzy słupki.",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s635",
               "s2419"
+            ]
+          },
+          {
+            "tekst": "Podługowata torebka dłuższa od kielicha. Pęka 6 ząbkami niemal do połowy długości.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s501"
+            ]
+          },
+          {
+            "tekst": "Owoc w postaci kapsułki z pięcioma lub sześcioma klapami ma około 3–5 mm długości i zwisa, wygięty w dół, na szypułce.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s524",
+              "s581"
+            ]
+          },
+          {
+            "tekst": "Po przekwitzeniu szypułki kwiatowe kierują się ku dołowi, by po wykształceniu jajowatych torebek nasiennych znów unieść się ku górze i pęknąć na sześć części w celu rozprzestrzenienia nasion.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s539"
+            ]
+          },
+          {
+            "tekst": "Łodygi rośliny mają czerwonawofioletowy odcień, rozgałęziają się od nasady i płożą się, a zimą zachowują zielone liście rozłożone na ziemi.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s537"
+            ]
+          },
+          {
+            "tekst": "Linia włosków na łodydze, będąca charakterystyczną cechą rozpoznawczą, wspomaga roślinę w zaopatrzeniu w wodę. Krople rosy spływają wzdłuż tej linii do najbliższej pary liści, gdzie w razie potrzeby pobierana jest niewielka ilość wody.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s491"
+            ]
+          },
+          {
+            "tekst": "Na łodygach rośliny z jednej strony znajdują się włoski, po których woda deszczowa i rosa spływają do gleby. Najwyraźniej dzięki temu gwiazdnica może rosnąć w suchych miejscach.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3277"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "71be2b4fcc241887"
+      },
+      "ciekawostki": {
+        "tytul": "Wiedza tajemna - Ciekawostki",
+        "typ": "lista",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Starożytną łacińską nazwą jest Morsus gallinae („ukąszenie kurczaka”). ... Ptaki chętnie zjadają wszystkie części tej rośliny, do czego nawiązuje również jej niemiecka nazwa potoczna.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s484"
+            ]
+          },
+          {
+            "tekst": "Nazwa „jelito” wywodzi się od pełzających, okrągłych i poskręcanych łodyg lub od tego, że po rozciągnięciu łodygi jej wewnętrzna część wygląda jak białe jelito.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s485"
+            ]
+          },
+          {
+            "tekst": "Roślina używana była dawniej jako dobra pasza dla kurcząt i indyków.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2415"
+            ]
+          },
+          {
+            "tekst": "W okresach niedoboru żywności lub głodu stanowiła na wsi pokarm uzupełniający, pozwalający przetrwać trudności i zagrożenia związane z niedoborem żywności (jest to jedno z możliwych wyjaśnień wyrażenia „se faire du mouron”), jednak spożywana w zbyt dużych ilościach powodowała biegunkę.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3293"
+            ]
+          },
+          {
+            "tekst": "Nazwa „Morgeline” pochodzi od łacińskiego terminu „Morsus gallinæ” („ugryzienie kur”), ponieważ drób hodowany na podwórkach chętnie zjada tę roślinę.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3295"
+            ]
+          },
+          {
+            "tekst": "Nazwa naukowa rodzaju pochodzi od łacińskiego słowa „stella”, co w tłumaczeniu oznacza „gwiazda” (białe kwiaty tej rośliny przypominają małe gwiazdki). Nazwa gatunkowa „media” oznacza w tłumaczeniu „średnia”. Ukraińska nazwa tej rośliny jest dosłownym przełożeniem z łaciny.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3275"
+            ]
+          },
+          {
+            "tekst": "Przedrostek „media” oznacza „pośrodku”.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s633"
+            ]
+          },
+          {
+            "tekst": "Zgodnie z ludową przesądem, jeśli gwiazdnica nie otwiera swoich kwiatków rano i trzyma je zamknięte przez cały dzień — spodziewaj się deszczu.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3286"
+            ]
+          },
+          {
+            "tekst": "Ten wszechobecny i bardzo pospolity gatunek, spotykany o każdej porze roku, był niegdyś uprawiany, a we Francji aż do początku XX wieku istniało cechowe stowarzyszenie handlarzy białym gwiazdnicą. Było to jedno z najczęściej słyszanych haseł na ulicach Paryża.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3291"
+            ]
+          },
+          {
+            "tekst": "Nazwa rodzaju pochodzi od łacińskiego słowa „Stella”, oznaczającego gwiazdę. Odnosi się ona do pięciu wyciętych płatków, które nadają koronie wygląd dziesięcioramiennej gwiazdy.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3292"
+            ]
+          },
+          {
+            "tekst": "Znana jest również pod nazwami: mokryca, trawa kanaryjska, mokrycznik, grzyżnik, trawa sercowa, mokrec. Roślina cieniolubna.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3282"
+            ]
+          },
+          {
+            "tekst": "W Chinach roślina znana jest pod nazwą „ge cháng cai”, a w innych regionach nosi nazwy takie jak „ge er xin jin”, „ji er cháng” i „ge er cháng”.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s498"
+            ]
+          },
+          {
+            "tekst": "Gęsie ucho (Badong, prowincja Hubei)",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s586"
+            ]
+          },
+          {
+            "tekst": "„Gęsie jelita” (Ben Cao Gang Mu) „Gęsie ucho rozciągające ścięgna” (Badong, prowincja Hubei) „Kurze jelita” (Jiangsu) „Gęsie jelita” (Syczuan)",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s634",
+              "s2420"
+            ]
+          },
+          {
+            "tekst": "Ta roślina, wyjątkowa pod względem biologicznym, stanowi cenne pożywienie dla indyków, kurcząt i ptaków domowych, dlatego też czasami nazywana jest „ptasim sałatem”.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3276"
+            ]
+          },
+          {
+            "tekst": "Zachowują zdolność kiełkowania od 6 do 68 lat. Rozsiewane są przez wiatr, ale także przez zwierzęta – bez utraty zdolności kiełkowania przechodzą bowiem przez ich przewód pokarmowy (endochoria).",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s366"
+            ]
+          },
+          {
+            "tekst": "Liście gwiazdnicy są jednym z siedmiu ziół (haru no nanakusa) spożywanych w siódmym dniu Nowego Roku (dawniej w chińskim kalendarzu księżycowym był to siódmy dzień pierwszego miesiąca).",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2414"
+            ]
+          },
+          {
+            "tekst": "Mrówki roznoszą nasiona z brodawkami po ich rozsypaniu.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s529"
+            ]
+          },
+          {
+            "tekst": "Larwy następujących gatunków motyli żywią się gwiazdnicą: ćma z rodziny geometerów (Haematopis grataria), żółtka (Camptogramma bilineata)...",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s373"
+            ]
+          },
+          {
+            "tekst": "Jedna roślina daje średnio 15 000 nasion.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3284"
+            ]
+          },
+          {
+            "tekst": "Mokryca to roślina efemeryczna: żyje zaledwie trzy–cztery tygodnie. Jednak nasiona mokrycy, spadając na ziemię, wkrótce kiełkują i pojawiają się nowe roślinki.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3279"
+            ]
+          },
+          {
+            "tekst": "Gwiazdnica średnia (Stellaria media) | tak, rośnie aż do zapełnienia grządki | jadalna (sałata polna), roślina wskaźnikowa dla gleby bogatej w azot",
+            "zrodla": [
+              10
+            ],
+            "fakty": [
+              "s541"
+            ]
+          },
+          {
+            "tekst": "Możliwe jest również rozmnażanie wegetatywne poprzez odłamane fragmenty łodyg, które się ukorzeniają.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s632"
+            ]
+          },
+          {
+            "tekst": "Nektar wydzielany jest u podstawy pręcików, i to wyłącznie przy słonecznej pogodzie. Odwiedziny owadów są rzadkie. Jako zapylacze występują błonkówki, dwuskrzydłe i frędzlowoskrzydłe (Thysanoptera).",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s528"
+            ]
+          },
+          {
+            "tekst": "Nektar jest wydzielany u podstawy pręcików, i to wyłącznie przy słonecznej pogodzie... Ponieważ kwiaty są obupłciowe, zazwyczaj dochodzi do samozapylenia",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s583"
+            ]
+          },
+          {
+            "tekst": "Na podstawie kwiatów tej rośliny można przewidzieć pogodę: jeśli do dziewiątej rano korona kwiatu nie uniesie się i nie otworzy, to w ciągu dnia będzie padać deszcz. Z tego „barometru” można korzystać przez całe lato, ponieważ mokryca kwitnie od kwietnia do późnej jesieni.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3281"
+            ]
+          },
+          {
+            "tekst": "Owoce są to dmuchawki, które rozrzucają nasiona w sposób samorozsiewczy. Mrówki roznoszą te brodawkowate nasiona po ich rozrzuceniu.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s584"
+            ]
+          },
+          {
+            "tekst": "szarobrunatne lub popielate, kuliste lub nerkowate, matowe nasiona. Mają pomarszczoną powierzchnię z 4 rzędami brodawek.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s502"
+            ]
+          },
+          {
+            "tekst": "Pojedynczy egzemplarz rośliny może wyprodukować do 15 000 nasion, a w ciągu roku mogą rozwinąć się dwie lub trzy pokolenia.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s380"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "2ef737b92c3d93e9"
+      },
+      "czesci_rosliny.liście.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Opis surowca",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Liście mają kształt jajowaty i spiczasty wierzchołek. Liście rosnące w dolnej części łodygi mają zazwyczaj krótkie ogonki, natomiast liście górne są osadzone bezpośrednio na łodydze.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s522",
+              "s579"
             ]
           },
           {
@@ -3253,13 +4048,90 @@
           {
             "tekst": "Liście jajowate, małe, przeciwległe, z ostro zakończonymi wierzchołkami, kruche i łatwo łamliwe",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s636",
               "s2418"
             ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "439ccfa6644c63f7"
+      },
+      "opis": {
+        "tytul": "Opis - Opis ogólny",
+        "typ": "tekst",
+        "oryginal": "Gwiazdnica pospolita to drobna i delikatna roślina tworząca łany, z rozesłanymi lub wzniesionymi łodygami o długości od 3 do 40 cm.",
+        "tresc": [
+          {
+            "tekst": "Gwiazdnica pospolita to drobna i delikatna roślina tworząca łany, z rozesłanymi lub wzniesionymi łodygami o długości od 3 do 40 cm.",
+            "zrodla": [],
+            "fakty": []
           },
+          {
+            "tekst": "Roślina jednoroczna lub dwuletnia, lekko owłosiona, o pokładających się lub wznoszących, bardzo rozgałęzionych łodygach o wysokości 5–30 cm; nierzadko tworzy rzadkie kępy. Liście są przeciwległe, jajowate, o długości 1–2 cm, nagie lub rzęskowate (u podstawy).",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3278"
+            ]
+          },
+          {
+            "tekst": "Jednoroczna roślina zielna o charakterze samosiewnym, o intensywnie zielonym kolorze, która często porasta nawożone i spulchnione tereny, a nawet ogrody.",
+            "zrodla": [
+              11
+            ],
+            "fakty": [
+              "s2648"
+            ]
+          },
+          {
+            "tekst": "Gatunek kosmopolityczny występujący na całym świecie. Na półkuli południowej sięga po wyspy wokół Antarktydy, na półkuli północnej po archipelag Svalbard (około 78° szerokości geograficznej).",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s359"
+            ]
+          },
+          {
+            "tekst": "Jej pierwotnym obszarem występowania jest Eurazja i północna Afryka.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s527"
+            ]
+          },
+          {
+            "tekst": "Pochodzi z Eurazji i jest naturalizowana na całym świecie, gdzie występuje jako chwast na nieużytkach, polach uprawnych i w ogrodach.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s521"
+            ]
+          },
+          {
+            "tekst": "Roślina występuje na całym świecie, w tym w Chinach, na polach uprawnych, nieużytkach i przydrożach.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s499"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "9aa7379385cfdfb4"
+      },
+      "czesci_rosliny.nasiona.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Nasiona (nowa część z sieci): Opis surowca",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
           {
             "tekst": "Czerwono-brązowe nasiona mają średnicę od 0,9 do 1,3 mm i płaskie, tępe guzki.",
             "zrodla": [
@@ -3271,33 +4143,23 @@
             ]
           },
           {
-            "tekst": "Podługowata torebka dłuższa od kielicha. Pęka 6 ząbkami niemal do połowy długości.",
+            "tekst": "✔️ Rozmnażanie – nasionami, które są zdolne do kiełkowania już w temperaturze +2…+4°C i zachowują żywotność do 5 lat.",
             "zrodla": [
-              1
+              9
             ],
             "fakty": [
-              "s501"
+              "s643"
             ]
-          },
-          {
-            "tekst": "Owoc w postaci kapsułki z pięcioma lub sześcioma klapami ma około 3–5 mm długości i zwisa, wygięty w dół, na szypułce.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s524",
-              "s581"
-            ]
-          },
-          {
-            "tekst": "Po przekwitzeniu szypułki kwiatowe kierują się ku dołowi, by po wykształceniu jajowatych torebek nasiennych znów unieść się ku górze i pęknąć na sześć części w celu rozprzestrzenienia nasion.",
-            "zrodla": [
-              4
-            ],
-            "fakty": [
-              "s539"
-            ]
-          },
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "bd4d49c407dca5a9"
+      },
+      "czesci_rosliny.ziele.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Opis surowca",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
           {
             "tekst": "Gwiazdnica pospolita to jednoroczna roślina zielna… o wrzecionowatym, płaskim korzeniu.",
             "zrodla": [
@@ -3307,24 +4169,6 @@
               "s577"
             ]
           },
-          {
-            "tekst": "Łodygi rośliny mają czerwonawofioletowy odcień, rozgałęziają się od nasady i płożą się, a zimą zachowują zielone liście rozłożone na ziemi.",
-            "zrodla": [
-              4
-            ],
-            "fakty": [
-              "s537"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "1552b25fc2898e67"
-      },
-      "czesci_rosliny.ziele.czas_zbioru": {
-        "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Zbiór",
-        "typ": "tekst",
-        "oryginal": null,
-        "tresc": [
           {
             "tekst": "Surowiec zielarski Ziele Herba Stellariae mediae. [...] Ponieważ rośnie przez cały rok, przeważnie nie ma potrzeby jej suszenia. Zbiera się świeże ziele.",
             "zrodla": [
@@ -3337,7 +4181,7 @@
           {
             "tekst": "Wczesnym latem suszy się na słońcu całą roślinę, z której uzyskuje się surowiec zielarski o nazwie hanrō.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s534",
@@ -3346,7 +4190,207 @@
           }
         ],
         "model": "bez LLM",
-        "wejscie": "84aeedef1a309585"
+        "wejscie": "50c611cef404d43e"
+      },
+      "wymagania.stanowisko": {
+        "tytul": "Natura i siedlisko - Stanowisko",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Występuje od równin aż po góry. W Alpach Allgäu, w części tyrolskiej, na szczycie Jöchelspitze osiąga wysokość 2226 metrów na pastwiskach dla owiec; w kantonie Valais osiąga wysokość 2694 metrów.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s526",
+              "s585"
+            ]
+          },
+          {
+            "tekst": "Rośnie w pobliżu zabudowań, na ogródkach przydomowych, na nieuprawianych terenach, a czasem na wilgotnych leśnych drogach i polanach.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3283"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "f3cc252cb8a84622"
+      },
+      "profil_energetyczny.wilgotnosc": {
+        "tytul": "Natura i siedlisko - Wilgotność",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "W Wielkiej Brytanii wartości w skali Ellenberga wynoszą: L = 7, F = 5, R = 6, N = 7 i S = 0.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s483"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "2bca4b6071c85b00"
+      },
+      "zastosowanie.medyczne": {
+        "tytul": "Praktyczne zastosowanie - Medycyna",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Cała roślina wysuszona na słońcu stanowi surowiec leczniczy zwany „hanrou”, choć czasami stosuje się również świeżą roślinę.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s587",
+              "s1893"
+            ]
+          },
+          {
+            "tekst": "Wyciąg ze świeżej rośliny stosuje się więc w leczeniu reumatyzmu i bólów stawów. W postaci herbaty znajduje zastosowanie zarówno do użytku zewnętrznego, jak i wewnętrznego.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s489"
+            ]
+          },
+          {
+            "tekst": "W XVII wieku ziołoznawca John Gerard zalecał gwiazdnicę jako środek na świerzbiączkę (mange), a współcześni zielarze stosują ją na anemię z niedoboru żelaza, bronchyty i reumatyczne bóle.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s371"
+            ]
+          },
+          {
+            "tekst": "Roślina ta była stosowana przez Ajnów w leczeniu siniaków i bólu kości. Łodygi moczono w gorącej wodzie, a następnie nakładano je zewnętrznie na dotknięte obszary.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s372"
+            ]
+          },
+          {
+            "tekst": "Jako roślinę leczniczą stosuje się ją w homeopatii i medycynie ludowej.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3287"
+            ]
+          },
+          {
+            "tekst": "Gwiazdnica średnia wykazuje umiarkowane działanie przeciwzapalne, przeciwbakteryjne, żółciopędne, przeciwszkorbutowe, rozszerzające naczynia wieńcowe oraz hipotensyjne.",
+            "zrodla": [
+              12
+            ],
+            "fakty": [
+              "s589"
+            ]
+          },
+          {
+            "tekst": "Homeopaci przygotowują leczniczą esencję na bazie świeżo zebranej gwiazdnicy średniej.",
+            "zrodla": [
+              12
+            ],
+            "fakty": [
+              "s590"
+            ]
+          },
+          {
+            "tekst": "Nalewka z gwiazdnicy średniej jest pomocna w przypadku obrzęków pochodzenia sercowego i nerkowego, nerwicach, padaczce, napadach nerwowych, drgawkach, chorobach zakaźno-zapalnych i układu oddechowego, niedoborach witamin, niedoborach odpornościowych, szkorbutie i niedokrwistości.",
+            "zrodla": [
+              12
+            ],
+            "fakty": [
+              "s591"
+            ]
+          },
+          {
+            "tekst": "Mokryca jest również pomocna w przypadku chorób przewodu pokarmowego, na przykład w przypadku zapalenia żołądka, zapalenia jelit, zapalenia okrężnicy, zapalenia jelit i okrężnicy, biegunki oraz kolki.",
+            "zrodla": [
+              12
+            ],
+            "fakty": [
+              "s592"
+            ]
+          },
+          {
+            "tekst": "Okłady z mokrycy można stosować w przypadku chorób stawów, skręceń więzadeł, zapalenia mięśni, zapalenia stawów, reumatyzmu, rwy kulszowej, mastopatii oraz obrzęków nóg.",
+            "zrodla": [
+              12
+            ],
+            "fakty": [
+              "s593"
+            ]
+          },
+          {
+            "tekst": "Może być również stosowana w celu pobudzenia laktacji oraz w leczeniu niedoborów witamin.",
+            "zrodla": [
+              12
+            ],
+            "fakty": [
+              "s595"
+            ]
+          },
+          {
+            "tekst": "Oprócz wcześniej wymienionych, roślina zawiera antrachinony (emodina, parietyna, kwestyna), flawonoid kaempferol-3,7-O-α-L-dirhamnozyd, fitosterole (β-sitosterol, daucosterol) oraz alkohol tłuszczowy 1-hexacosanol.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s479"
+            ]
+          },
+          {
+            "tekst": "Roślina ta zawiera również saponiny triterpenoidowe z grupy hydroksylowanych kwasów oleanolowych.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s481"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "a02cc5d1e2da85dc"
+      },
+      "czesci_rosliny.liście.skladniki_aktywne": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Substancje czynne",
+        "typ": "lista",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "W nadziemnej części gwiazdnicy średniej znajduje się dużo karotenu i kwasu askorbinowego.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3285"
+            ]
+          },
+          {
+            "tekst": "W kwitnącej części nadziemnej znajduje się 114 mg% kwasu askorbinowego oraz do 24 mg% karotenu; w popiele rośliny występuje dużo chloru i soli potasowej.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3280"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "375d7be898619742"
       },
       "czesci_rosliny.ziele.skladniki_aktywne": {
         "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Substancje czynne",
@@ -3376,104 +4420,70 @@
         "model": "bez LLM",
         "wejscie": "855a7ab57abc0480"
       },
-      "zastosowanie.medyczne": {
-        "tytul": "Praktyczne zastosowanie - Medycyna",
+      "zastosowanie.ogrodowe": {
+        "tytul": "Praktyczne zastosowanie - Ogród",
         "typ": "tekst",
         "oryginal": null,
         "tresc": [
-          {
-            "tekst": "Wyciąg ze świeżej rośliny stosuje się więc w leczeniu reumatyzmu i bólów stawów. W postaci herbaty znajduje zastosowanie zarówno do użytku zewnętrznego, jak i wewnętrznego.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s489"
-            ]
-          },
           {
             "tekst": "Możliwe jest również rozmnażanie wegetatywne poprzez odłamane fragmenty łodyg, które się ukorzeniają.",
             "zrodla": [
               2
             ],
             "fakty": [
-              "s492"
+              "s492",
+              "s530"
             ]
           },
           {
-            "tekst": "W XVII wieku ziołoznawca John Gerard zalecał gwiazdnicę jako środek na świerzbiączkę (mange), a współcześni zielarze stosują ją na anemię z niedoboru żelaza, bronchyty i reumatyczne bóle.",
+            "tekst": "Kiełkują już przy temperaturze 2 °C, temperatura optymalna wynosi 13–20 °C.",
             "zrodla": [
-              3
+              1
             ],
             "fakty": [
-              "s371"
+              "s570"
             ]
           },
           {
-            "tekst": "Roślina ta była stosowana przez Ajnów w leczeniu siniaków i bólu kości. Łodygi moczono w gorącej wodzie, a następnie nakładano je zewnętrznie na dotknięte obszary.",
+            "tekst": "Rozmnaża się przez nasiona, ale również wegetatywnie, jej łodygi bowiem łatwo ukorzeniają się w węzłach.",
             "zrodla": [
-              3
+              1
             ],
             "fakty": [
-              "s372"
+              "s571",
+              "s2416"
             ]
           },
           {
-            "tekst": "Gwiazdnica średnia wykazuje umiarkowane działanie przeciwzapalne, przeciwbakteryjne, żółciopędne, przeciwszkorbutowe, rozszerzające naczynia wieńcowe oraz hipotensyjne.",
+            "tekst": "Można je również stosować jako dodatek do świeżej karmy dla ptaków ozdobnych i gryzoni.",
             "zrodla": [
-              9
+              2
             ],
             "fakty": [
-              "s589"
-            ]
-          },
-          {
-            "tekst": "Homeopaci przygotowują leczniczą esencję na bazie świeżo zebranej gwiazdnicy średniej.",
-            "zrodla": [
-              9
-            ],
-            "fakty": [
-              "s590"
-            ]
-          },
-          {
-            "tekst": "Nalewka z gwiazdnicy średniej jest pomocna w przypadku obrzęków pochodzenia sercowego i nerkowego, nerwicach, padaczce, napadach nerwowych, drgawkach, chorobach zakaźno-zapalnych i układu oddechowego, niedoborach witamin, niedoborach odpornościowych, szkorbutie i niedokrwistości.",
-            "zrodla": [
-              9
-            ],
-            "fakty": [
-              "s591"
-            ]
-          },
-          {
-            "tekst": "Mokryca jest również pomocna w przypadku chorób przewodu pokarmowego, na przykład w przypadku zapalenia żołądka, zapalenia jelit, zapalenia okrężnicy, zapalenia jelit i okrężnicy, biegunki oraz kolki.",
-            "zrodla": [
-              9
-            ],
-            "fakty": [
-              "s592"
-            ]
-          },
-          {
-            "tekst": "Okłady z mokrycy można stosować w przypadku chorób stawów, skręceń więzadeł, zapalenia mięśni, zapalenia stawów, reumatyzmu, rwy kulszowej, mastopatii oraz obrzęków nóg.",
-            "zrodla": [
-              9
-            ],
-            "fakty": [
-              "s593"
-            ]
-          },
-          {
-            "tekst": "Może być również stosowana w celu pobudzenia laktacji oraz w leczeniu niedoborów witamin.",
-            "zrodla": [
-              9
-            ],
-            "fakty": [
-              "s595"
+              "s490"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "fb849fef04ec6977"
+        "wejscie": "253783e102d11796"
+      },
+      "czesci_rosliny.liście.wlasciwości": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Działanie",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "W nadziemnej części gwiazdnicy średniej znajduje się dużo karotenu i kwasu askorbinowego. W związku z tym nadziemną, zieloną część rośliny wykorzystuje się w kuchni do przygotowywania sałatek — na surowo, a po ugotowaniu — zamiast szpinaku w winegretach, barszczach oraz jako dodatek do dań głównych.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3288"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "836625441d2dcffe"
       },
       "czesci_rosliny.ziele.wlasciwości": {
         "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Działanie",
@@ -3556,7 +4566,7 @@
           {
             "tekst": "W medycynie ludowej suszone lub świeże ziele tradycyjnie stosowano jako środek moczopędny, oczyszczający krew oraz pobudzający laktację.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s535"
@@ -3565,7 +4575,7 @@
           {
             "tekst": "W tradycyjnej japońskiej praktyce ludowej ziela gotuje się w ilości 10‑20 g na 200 ml wody, przyjmując trzy porcje, co ma wspomagać laktację, działa moczopędnie i oczyszcza krew; w klasycznej medycynie chińskiej nie jest używane.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s588"
@@ -3574,7 +4584,7 @@
           {
             "tekst": "W tradycyjnej medycynie ludowej napar z 10‑20 g ziela w 200 ml wody spożywano trzy razy dziennie, uważa się że wspomaga wydzielanie mleka, działa moczopędnie i oczyszcza krew.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s1894"
@@ -3620,7 +4630,7 @@
           {
             "tekst": "W dawnych czasach z suszonego ziela utartego na proszek z dodatkiem soli przygotowywano tradycyjny preparat o nazwie hako-be-jio, który służył do higieny zębów.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s536"
@@ -3629,7 +4639,7 @@
           {
             "tekst": "Dawniej proszek z wysuszonego ziela mieszano z solą kuchenną w proporcji trzy do jednego, otrzymując tzw. sól habokeri, która była tradycyjnie używana do czyszczenia zębów.",
             "zrodla": [
-              4
+              5
             ],
             "fakty": [
               "s639"
@@ -3639,29 +4649,11 @@
         "model": "bez LLM",
         "wejscie": "2730ddbbda6cfe8d"
       },
-      "ciekawostki": {
-        "tytul": "Wiedza tajemna - Ciekawostki",
-        "typ": "lista",
+      "zastosowanie.kulinarne": {
+        "tytul": "Praktyczne zastosowanie - Kuchnia",
+        "typ": "tekst",
         "oryginal": null,
         "tresc": [
-          {
-            "tekst": "Roślina używana była dawniej jako dobra pasza dla kurcząt i indyków.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s2415"
-            ]
-          },
-          {
-            "tekst": "Przedrostek „media” oznacza „pośrodku”.",
-            "zrodla": [
-              5
-            ],
-            "fakty": [
-              "s633"
-            ]
-          },
           {
             "tekst": "Ich smak przypomina młodą, surową kukurydzę. Już 50 gramów sałatki z gwiazdnicy pokrywa w przybliżeniu dzienne zapotrzebowanie osoby dorosłej na witaminę C.",
             "zrodla": [
@@ -3690,85 +4682,12 @@
             ]
           },
           {
-            "tekst": "W Chinach roślina znana jest pod nazwą „ge cháng cai”, a w innych regionach nosi nazwy takie jak „ge er xin jin”, „ji er cháng” i „ge er cháng”.",
-            "zrodla": [
-              5
-            ],
-            "fakty": [
-              "s498"
-            ]
-          },
-          {
-            "tekst": "Gęsie ucho (Badong, prowincja Hubei)",
-            "zrodla": [
-              5
-            ],
-            "fakty": [
-              "s586"
-            ]
-          },
-          {
-            "tekst": "„Gęsie jelita” (Ben Cao Gang Mu) „Gęsie ucho rozciągające ścięgna” (Badong, prowincja Hubei) „Kurze jelita” (Jiangsu) „Gęsie jelita” (Syczuan)",
-            "zrodla": [
-              5
-            ],
-            "fakty": [
-              "s634",
-              "s2420"
-            ]
-          },
-          {
-            "tekst": "Zachowują zdolność kiełkowania od 6 do 68 lat. Rozsiewane są przez wiatr, ale także przez zwierzęta – bez utraty zdolności kiełkowania przechodzą bowiem przez ich przewód pokarmowy (endochoria).",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s366"
-            ]
-          },
-          {
-            "tekst": "Liście gwiazdnicy są jednym z siedmiu ziół (haru no nanakusa) spożywanych w siódmym dniu Nowego Roku (dawniej w chińskim kalendarzu księżycowym był to siódmy dzień pierwszego miesiąca).",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s2414"
-            ]
-          },
-          {
-            "tekst": "Linia włosków na łodydze, będąca charakterystyczną cechą rozpoznawczą, wspomaga roślinę w zaopatrzeniu w wodę. Krople rosy spływają wzdłuż tej linii do najbliższej pary liści, gdzie w razie potrzeby pobierana jest niewielka ilość wody.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s491"
-            ]
-          },
-          {
-            "tekst": "nie należy jednak lekceważyć ich korzyści, zwłaszcza w takich uprawach jak winnice i ogrody, ponieważ gęste, płaskie i sięgające nawet 40 centymetrów długości rozłogi chronią glebę latem przed wysychaniem, a zimą przed bezpośrednim działaniem mrozu oraz ogólnie ograniczają erozję.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s493"
-            ]
-          },
-          {
-            "tekst": "Mrówki roznoszą nasiona z brodawkami po ich rozsypaniu.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s529"
-            ]
-          },
-          {
-            "tekst": "Larwy następujących gatunków motyli żywią się gwiazdnicą: ćma z rodziny geometerów (Haematopis grataria), żółtka (Camptogramma bilineata)...",
+            "tekst": "Czasami uprawia się ją jako warzywo sałatkowe lub jako pokarm dla drobiu.",
             "zrodla": [
               3
             ],
             "fakty": [
-              "s373"
+              "s475"
             ]
           },
           {
@@ -3788,113 +4707,14 @@
             "fakty": [
               "s478"
             ]
-          },
-          {
-            "tekst": "Oprócz wcześniej wymienionych, roślina zawiera antrachinony (emodina, parietyna, kwestyna), flawonoid kaempferol-3,7-O-α-L-dirhamnozyd, fitosterole (β-sitosterol, daucosterol) oraz alkohol tłuszczowy 1-hexacosanol.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s479"
-            ]
-          },
-          {
-            "tekst": "Proantocyjanidyny występują w osłonce nasion.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s480"
-            ]
-          },
-          {
-            "tekst": "Roślina ta zawiera również saponiny triterpenoidowe z grupy hydroksylowanych kwasów oleanolowych.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s481"
-            ]
-          },
-          {
-            "tekst": "Jest podatna na mączniaka rzekomego wywoływanego przez gatunek oomycety Peronospora alsinearum.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s482"
-            ]
-          },
-          {
-            "tekst": "Gwiazdnica średnia (Stellaria media) | tak, rośnie aż do zapełnienia grządki | jadalna (sałata polna), roślina wskaźnikowa dla gleby bogatej w azot",
-            "zrodla": [
-              7
-            ],
-            "fakty": [
-              "s541"
-            ]
-          },
-          {
-            "tekst": "Możliwe jest również rozmnażanie wegetatywne poprzez odłamane fragmenty łodyg, które się ukorzeniają.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s632"
-            ]
-          },
-          {
-            "tekst": "Nektar wydzielany jest u podstawy pręcików, i to wyłącznie przy słonecznej pogodzie. Odwiedziny owadów są rzadkie. Jako zapylacze występują błonkówki, dwuskrzydłe i frędzlowoskrzydłe (Thysanoptera).",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s528"
-            ]
-          },
-          {
-            "tekst": "Nektar jest wydzielany u podstawy pręcików, i to wyłącznie przy słonecznej pogodzie... Ponieważ kwiaty są obupłciowe, zazwyczaj dochodzi do samozapylenia",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s583"
-            ]
-          },
-          {
-            "tekst": "Owoce są to dmuchawki, które rozrzucają nasiona w sposób samorozsiewczy. Mrówki roznoszą te brodawkowate nasiona po ich rozrzuceniu.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s584"
-            ]
-          },
-          {
-            "tekst": "szarobrunatne lub popielate, kuliste lub nerkowate, matowe nasiona. Mają pomarszczoną powierzchnię z 4 rzędami brodawek.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s502"
-            ]
-          },
-          {
-            "tekst": "Pojedynczy egzemplarz rośliny może wyprodukować do 15 000 nasion, a w ciągu roku mogą rozwinąć się dwie lub trzy pokolenia.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s380"
-            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "5212d9c5689ce1d0"
+        "wejscie": "181069c4bd258067"
       },
-      "ostrzezenia": {
-        "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
-        "typ": "tekst",
+      "permakultura.funkcje": {
+        "tytul": "Cykl życia i ekosystem - Permakultura - funkcje",
+        "typ": "lista",
         "oryginal": null,
         "tresc": [
           {
@@ -3906,6 +4726,43 @@
               "s572"
             ]
           },
+          {
+            "tekst": "Spełnia ona na przykład niemal wszystkie kryteria hiperakumulatora kadmu, który jest zanieczyszczeniem występującym w niektórych nawozach i gnojowicach. Fakt ten pozwoliłby na wykorzystanie jej w bioremediacji, nawet zimą, do odkażania niektórych gleb.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3294"
+            ]
+          },
+          {
+            "tekst": "Jednak na polach uprawnych jest traktowany jako chwast utrudniający wzrost innych zbóż i uważa się, że może spowodować spadek plonów jęczmienia nawet o 80%.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s540",
+              "s642"
+            ]
+          },
+          {
+            "tekst": "nie należy jednak lekceważyć ich korzyści, zwłaszcza w takich uprawach jak winnice i ogrody, ponieważ gęste, płaskie i sięgające nawet 40 centymetrów długości rozłogi chronią glebę latem przed wysychaniem, a zimą przed bezpośrednim działaniem mrozu oraz ogólnie ograniczają erozję.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s493"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "a06bab7bb23b53c4"
+      },
+      "ostrzezenia": {
+        "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
           {
             "tekst": "Ze względu na zawartość saponin nie należy jednak spożywać ich w zbyt dużych ilościach.",
             "zrodla": [
@@ -3934,19 +4791,27 @@
             ]
           },
           {
-            "tekst": "Jednak na polach uprawnych jest traktowany jako chwast utrudniający wzrost innych zbóż i uważa się, że może spowodować spadek plonów jęczmienia nawet o 80%.",
+            "tekst": "Dane dotyczące spożywalności tej rośliny przez zwierzęta hodowlane są sprzeczne. Niektórzy autorzy zaliczają gwiazdnicę do roślin trujących, powodujących zatrucia i śmierć zwierząt.",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
-              "s540",
-              "s642"
+              "s3289"
+            ]
+          },
+          {
+            "tekst": "Po spożyciu pokarmu poważne zaburzenia trawienia występują u owiec, jagniąt, a także bydła.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3290"
             ]
           },
           {
             "tekst": "Gwiazdnica średnia jest przeciwwskazana dla kobiet w ciąży i dzieci, osób z niedociśnieniem, a także osób podatnych na reakcje alergiczne.",
             "zrodla": [
-              9
+              12
             ],
             "fakty": [
               "s594"
@@ -3954,7 +4819,7 @@
           }
         ],
         "model": "bez LLM",
-        "wejscie": "0109a14b3d3f31d1"
+        "wejscie": "6f031834585ee1e7"
       },
       "wymagania.gleba": {
         "tytul": "Natura i siedlisko - Gleba",
@@ -3974,81 +4839,27 @@
         "model": "bez LLM",
         "wejscie": "050d72b22274d0f6"
       },
-      "zastosowanie.ogrodowe": {
-        "tytul": "Praktyczne zastosowanie - Ogród",
-        "typ": "tekst",
+      "czesci_rosliny.nasiona.skladniki_aktywne": {
+        "tytul": "Surowce i zbiory - Nasiona (nowa część z sieci): Substancje czynne",
+        "typ": "lista",
         "oryginal": null,
         "tresc": [
           {
-            "tekst": "Kiełkują już przy temperaturze 2 °C, temperatura optymalna wynosi 13–20 °C.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s570"
-            ]
-          },
-          {
-            "tekst": "Rozmnaża się przez nasiona, ale również wegetatywnie, jej łodygi bowiem łatwo ukorzeniają się w węzłach.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s571",
-              "s2416"
-            ]
-          },
-          {
-            "tekst": "Można je również stosować jako dodatek do świeżej karmy dla ptaków ozdobnych i gryzoni.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s490"
-            ]
-          },
-          {
-            "tekst": "Ze względu na intensywne rozmnażanie się i wczesne tworzenie nasion jest ona jednak często uważana za szczególnie uciążliwy „chwast”. Możliwe jest również rozmnażanie wegetatywne poprzez odłamane fragmenty łodyg, które się ukorzeniają.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s530"
-            ]
-          },
-          {
-            "tekst": "Jest podatna na mączniaka rzekomego wywoływanego przez gatunek oomycety Peronospora alsinearum.",
+            "tekst": "Proantocyjanidyny występują w osłonce nasion.",
             "zrodla": [
               3
             ],
             "fakty": [
-              "s374"
-            ]
-          },
-          {
-            "tekst": "Czasami uprawia się ją jako warzywo sałatkowe lub jako pokarm dla drobiu.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s475"
-            ]
-          },
-          {
-            "tekst": "✔️ Rozmnażanie – nasionami, które są zdolne do kiełkowania już w temperaturze +2…+4°C i zachowują żywotność do 5 lat.",
-            "zrodla": [
-              6
-            ],
-            "fakty": [
-              "s643"
+              "s480"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "d6ffc9c6804a69ed"
+        "wejscie": "85a8be7165ca3ebd"
       }
     },
     "uzyte_fakty": [
+      "s1893",
       "s1894",
       "s1896",
       "s1898",
@@ -4064,7 +4875,29 @@
       "s2419",
       "s2420",
       "s2648",
+      "s3275",
+      "s3276",
+      "s3277",
+      "s3278",
+      "s3279",
+      "s3280",
+      "s3281",
+      "s3282",
+      "s3283",
+      "s3284",
+      "s3285",
+      "s3286",
+      "s3287",
+      "s3288",
+      "s3289",
+      "s3290",
+      "s3291",
+      "s3292",
+      "s3293",
+      "s3294",
+      "s3295",
       "s358",
+      "s359",
       "s360",
       "s361",
       "s362",
@@ -4078,7 +4911,6 @@
       "s371",
       "s372",
       "s373",
-      "s374",
       "s377",
       "s378",
       "s379",
@@ -4095,7 +4927,7 @@
       "s479",
       "s480",
       "s481",
-      "s482",
+      "s483",
       "s484",
       "s485",
       "s487",
@@ -4106,13 +4938,17 @@
       "s492",
       "s493",
       "s498",
+      "s499",
       "s500",
       "s501",
       "s502",
+      "s521",
       "s522",
       "s523",
       "s524",
       "s525",
+      "s526",
+      "s527",
       "s528",
       "s529",
       "s530",
@@ -4140,7 +4976,9 @@
       "s582",
       "s583",
       "s584",
+      "s585",
       "s586",
+      "s587",
       "s588",
       "s589",
       "s590",
@@ -4176,7 +5014,7 @@
     "Rycina": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Stellaria_spp_Sturm5.jpg"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-27",
+    "zaktualizowano": "2026-12-23",
     "w_url": true,
     "zdjecia": [
       {
@@ -4228,86 +5066,10 @@
   },
   "rozmieszczenie": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-03",
-    "jak": "reguly",
-    "wejscie": "6f886f7463c58e9d",
+    "zaktualizowano": "2026-12-23",
+    "jak": "llm:groq/openai/gpt-oss-20b",
+    "wejscie": "c5b0920d0875f32c",
     "wstawki": [
-      {
-        "miejsce": "natura/wystepowanie",
-        "rozdzial": "Natura i siedlisko",
-        "tytul": "Występowanie i zasięg",
-        "ikona": "ra-compass",
-        "nowy": true,
-        "punkty": [
-          {
-            "tekst": "Gatunek kosmopolityczny występujący na całym świecie. Na półkuli południowej sięga po wyspy wokół Antarktydy, na półkuli północnej po archipelag Svalbard (około 78° szerokości geograficznej).",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s359"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          },
-          {
-            "tekst": "Występuje od równin aż po góry. W Alpach Allgäu, w części tyrolskiej, na szczycie Jöchelspitze osiąga wysokość 2226 metrów na pastwiskach dla owiec; w kantonie Valais osiąga wysokość 2694 metrów.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s526",
-              "s585"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          },
-          {
-            "tekst": "Jej pierwotnym obszarem występowania jest Eurazja i północna Afryka.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s527"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          },
-          {
-            "tekst": "W Wielkiej Brytanii wartości w skali Ellenberga wynoszą: L = 7, F = 5, R = 6, N = 7 i S = 0.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s483"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          },
-          {
-            "tekst": "Pochodzi z Eurazji i jest naturalizowana na całym świecie, gdzie występuje jako chwast na nieużytkach, polach uprawnych i w ogrodach.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s521"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          },
-          {
-            "tekst": "Roślina występuje na całym świecie, w tym w Chinach, na polach uprawnych, nieużytkach i przydrożach.",
-            "zrodla": [
-              5
-            ],
-            "fakty": [
-              "s499"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          }
-        ]
-      },
       {
         "miejsce": "surowce/sklad",
         "rozdzial": "Surowce i zbiory",
@@ -4329,22 +5091,41 @@
         ]
       },
       {
-        "miejsce": "surowce/inne",
-        "rozdzial": "Surowce i zbiory",
-        "tytul": "Surowce całej rośliny",
-        "ikona": "ra-potion",
-        "nowy": true,
+        "miejsce": "zastosowanie/ogrod",
+        "rozdzial": "Praktyczne zastosowanie",
+        "tytul": "Ogród",
+        "ikona": "ra-pine-tree",
+        "nowy": false,
         "punkty": [
           {
-            "tekst": "Cała roślina wysuszona na słońcu stanowi surowiec leczniczy zwany „hanrou”, choć czasami stosuje się również świeżą roślinę.",
+            "tekst": "Jest podatna na mączniaka rzekomego wywoływanego przez gatunek oomycety Peronospora alsinearum.",
             "zrodla": [
-              4
+              3
             ],
             "fakty": [
-              "s587",
-              "s1893"
+              "s374"
             ],
-            "sekcja": "czesci_rosliny",
+            "sekcja": "uprawa",
+            "czesc": null
+          }
+        ]
+      },
+      {
+        "miejsce": "tajemna/ciekawostki",
+        "rozdzial": "Wiedza tajemna",
+        "tytul": "Ciekawostki",
+        "ikona": "ra-emerald",
+        "nowy": false,
+        "punkty": [
+          {
+            "tekst": "Jest podatna na mączniaka rzekomego wywoływanego przez gatunek oomycety Peronospora alsinearum.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s482"
+            ],
+            "sekcja": "ciekawostki",
             "czesc": null
           }
         ]

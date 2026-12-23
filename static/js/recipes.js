@@ -208,7 +208,9 @@ function showRecipeModal(recipe) {
                     + (all.length > 1 ? ` <span class="recipe-source-more">+${all.length - 1}</span>` : '');
             } else if (recipe.wygenerowano_ai) {
                 // pierwsze wpisy Kwiatownika: tresc napisana przez model AI, bez zrodla
-                sourceLine.innerHTML = `<i class="bi bi-robot" aria-hidden="true"></i> ${esc(recipe.wygenerowano_ai)}`;
+                sourceLine.innerHTML = `<i class="bi bi-robot" aria-hidden="true"></i> <strong style="color: #9b4b4b;">${recipe._sprawdzony
+                    ? `Napisane przez AI, sprawdzone przez fachowca (${esc(recipe._sprawdzony)}).`
+                    : 'Napisane przez AI, bez źródła i bez sprawdzenia.' + (recipe._nieprzetestowany ? ' Nie stosuj tego przepisu.' : '')}</strong>`;
             } else if (all.length) {
                 sourceLine.innerHTML = `<i class="bi bi-book" aria-hidden="true"></i> Źródło: ${esc(String(all[0].name).slice(0, 90))}`
                     + (all.length > 1 ? ` <span class="recipe-source-more">+${all.length - 1}</span>` : '');
@@ -296,7 +298,10 @@ function showRecipeModal(recipe) {
 
         // --- ZASTOSOWANIE I DAWKOWANIE ---
         const dosageContainer = document.getElementById('modalDosageContainer');
-        if(recipe.stosowanie_i_dawkowanie) {
+        if (recipe._nieprzetestowany) {
+            dosageContainer.innerHTML = `<div class="lead-notice test-notice"><p class="lead-notice-title">🧪 Przepis nieprzetestowany</p>
+                <p>Napisał go model AI i nikt go nie sprawdził. Nie pokazujemy dawkowania ani opisu działania. Nie próbuj go na sobie ani na bliskich.</p></div>`;
+        } else if(recipe.stosowanie_i_dawkowanie) {
             const sd = recipe.stosowanie_i_dawkowanie;
             const rows = [["Kiedy stosować", sd.okolicznosci_stosowania], ["Jak dawkować", sd.dawkowanie_standardowe],
                           ["Dla pacjenta", sd.skalowanie_pacjenta]].filter(r => r[1]);   // bez "undefined" dla brakujacych pol
@@ -510,6 +515,8 @@ function showRecipeModal(recipe) {
             }
         }
 
+        renderTestForm(recipe);
+
         // Pokaż Modal
         if (typeof bootstrap !== 'undefined') {
             bootstrap.Modal.getOrCreateInstance(document.getElementById('dynamicRecipeModal')).show();
@@ -520,6 +527,68 @@ function showRecipeModal(recipe) {
     } catch (e) {
         console.error("Błąd przetwarzania przepisu:", e);
     }
+}
+
+// ==========================================
+// 3a. NIEPRZETESTOWANE: POTWIERDZENIE I KOMENTARZ
+// ==========================================
+// Zgłoszenie idzie do backendu Kwiatownika, a stamtąd do Siedziby. Samo nie zmienia przepisu: decyduje fachowiec.
+const KW_TEST_KEY = 'kwPrzetestowane';
+function testSent() {
+    try { return JSON.parse(localStorage.getItem(KW_TEST_KEY)) || []; } catch (e) { return []; }
+}
+function renderTestForm(recipe) {
+    const box = document.getElementById('modalTestContainer');
+    if (!box) return;
+    if (!recipe._nieprzetestowany || !recipe._odcisk) { box.innerHTML = ''; return; }
+    const thanks = '<p class="test-ok" role="status">Dziękujemy, zgłoszenie dotarło. Przepis wróci do Przepiśnika, gdy zatwierdzi go fachowiec.</p>';
+    if (testSent().includes(recipe._odcisk)) { box.innerHTML = `<div class="test-form">${thanks}</div>`; return; }
+    const backend = window.KwStats && window.KwStats.backend;
+    if (!backend) { box.innerHTML = '<div class="test-form"><p>Potwierdzanie przepisów jest teraz wyłączone.</p></div>'; return; }
+    box.innerHTML = `
+        <form class="test-form">
+            <h4>Znasz ten przepis z praktyki?</h4>
+            <label for="testWynik">Jak się sprawdził?</label>
+            <select id="testWynik" name="wynik" required>
+                <option value="">wybierz</option>
+                <option value="pomogl">Pomógł</option>
+                <option value="bez_efektu">Nie dał efektu</option>
+                <option value="zaszkodzil">Zaszkodził</option>
+            </select>
+            <label for="testKomentarz">Komentarz</label>
+            <textarea id="testKomentarz" name="komentarz" rows="4" maxlength="1500" placeholder="Skąd znasz ten przepis? Co trzeba w nim poprawić?"></textarea>
+            <input type="text" name="www" tabindex="-1" autocomplete="off" aria-hidden="true" class="test-www">
+            <p class="test-info">Komentarz przeczyta opiekun Kwiatownika i fachowiec. Nie pojawi się na stronie. Nie wpisuj nazwisk ani danych kontaktowych.</p>
+            <button type="submit" class="btn-details">✔ Potwierdzam przetestowanie</button>
+            <p class="test-error" role="alert" hidden></p>
+        </form>`;
+    const form = box.querySelector('form');
+    form.addEventListener('submit', async ev => {
+        ev.preventDefault();
+        const btn = form.querySelector('button'), err = form.querySelector('.test-error');
+        btn.disabled = true;
+        btn.textContent = 'Wysyłam…';
+        err.hidden = true;
+        let msg = 'Nie udało się wysłać. Tekst został w formularzu, spróbuj ponownie za chwilę.';
+        try {
+            // text/plain = bez zapytania wstępnego CORS (jak kw_stats.js)
+            const r = await fetch(backend + '/api/przepisy/opinia', {
+                method: 'POST', headers: { 'Content-Type': 'text/plain' },
+                body: JSON.stringify({ odcisk: recipe._odcisk, tytul: String(recipe.tytul || '').slice(0, 200), wynik: form.wynik.value,
+                                       komentarz: form.komentarz.value.trim(), www: form.www.value })
+            });
+            if (r.ok) {
+                try { localStorage.setItem(KW_TEST_KEY, JSON.stringify(testSent().concat([recipe._odcisk]).slice(-500))); } catch (e) { /* tryb prywatny */ }
+                form.outerHTML = `<div class="test-form">${thanks}</div>`;
+                return;
+            }
+            if (r.status === 429) msg = 'Dzisiaj nie przyjmiemy już więcej zgłoszeń z tego urządzenia. Spróbuj jutro.';
+        } catch (e) { /* brak sieci */ }
+        err.textContent = msg;
+        err.hidden = false;
+        btn.disabled = false;
+        btn.textContent = '✔ Potwierdzam przetestowanie';
+    });
 }
 
 // ==========================================
@@ -612,6 +681,7 @@ function loadSearchTexts() {
                 const t = texts[Number(wrapper.dataset.nr)];
                 if (typeof t !== 'string') return;
                 wrapper._kwText += ' ' + normalizeText(t);
+                if (wrapper.dataset.origin === 'test') return;     // bez podpowiedzi z nieprzetestowanych
                 t.split(' ').forEach(w => {
                     // tylko same litery (bez 100g, 50ml), dłuższe niż 2 znaki
                     if (w.length > 2 && /^[a-zżźćńółęąś]+$/.test(w) && !stopWords.includes(w)) kw.add(w);
@@ -636,7 +706,7 @@ window.addEventListener('load', () => {
 
 
 // 4. LOGIKA FILTROWANIA KART
-let currentOrigin = 'all';   // 'all' | 'book' (z ksiąg) | 'web' (z sieci)
+let currentOrigin = 'all';   // 'all' (bez nieprzetestowanych) | 'book' (z ksiąg) | 'web' (z sieci) | 'lead' | 'test' (nieprzetestowane)
 let currentKat = 'all';      // 'all' | 'apteka' | 'toaletka' | 'rzemioslo' | 'farbiarnia'
 const KART_NA_STRONE = 48;   // tyle kart naraz – kolejne po kliknięciu „Pokaż kolejne”
 let limitKart = KART_NA_STRONE;
@@ -672,6 +742,9 @@ window.setOriginFilter = function(origin, btn) {
     currentOrigin = origin;
     limitKart = KART_NA_STRONE;
     document.querySelectorAll('.origin-filter .btn').forEach(b => b.classList.toggle('active', b === btn));
+    const test = origin === 'test', notice = document.getElementById('testNotice'), kat = document.querySelector('.kat-filter');
+    if (notice) notice.hidden = !test;
+    if (kat) kat.classList.toggle('d-none', test);          // wszystkie nieprzetestowane są z Apteki
     filterRecipes(searchInput ? searchInput.value.trim() : '');
 };
 
@@ -683,8 +756,9 @@ function filterRecipes(query) {
         // tekst karty + (gdy już przyszedł) pełny tekst przepisu – oba znormalizowane
         const dataText = wrapper._kwText || "";
 
-        if ((currentOrigin !== 'all' && wrapper.dataset.origin !== currentOrigin) ||
-            (currentKat !== 'all' && wrapper.dataset.kat !== currentKat)) {
+        const origin = wrapper.dataset.origin;
+        if ((currentOrigin === 'all' ? origin === 'test' : origin !== currentOrigin) ||
+            (currentOrigin !== 'test' && currentKat !== 'all' && wrapper.dataset.kat !== currentKat)) {
             wrapper.classList.add('d-none');
         } else if (cleanQuery === "") {
             wrapper.classList.remove('d-none');

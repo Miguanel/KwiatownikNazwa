@@ -59,6 +59,8 @@ SITEMAP_STATIC_PAGES = [
     ('main.index', 'daily', '1.0'),
     ('recipes.przepisy', 'weekly', '0.8'),
     ('plants.porownaj', 'weekly', '0.6'),
+    ('plants.nie_lacz', 'weekly', '0.6'),
+    ('plants.tradycje_strona', 'weekly', '0.5'),
     ('plants.paleta', 'monthly', '0.6'),
     ('plants.farbiarnia', 'monthly', '0.6'),
     ('plants.zielnik', 'monthly', '0.4'),

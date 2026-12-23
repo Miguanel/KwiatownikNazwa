@@ -92,9 +92,9 @@ def kw_squash(html):
 
 def przepisnik_recipes():
     """Wszystkie przepisy Przepisnika z polami do wyswietlenia: _nr (numer pliku /api/przepis/<nr>.json),
-    _z_sieci, _wzmianka i _zrodlo. Kolejnosc = kolejnosc magazynu (get_all_recipes), wiec numery sa stale w jednej budowie."""
+    _z_sieci, _wzmianka i _zrodlo; na koncu nieprzetestowane (_nieprzetestowany). Kolejnosc = kolejnosc magazynu (get_all_recipes), wiec numery sa stale w jednej budowie."""
     out = []
-    for nr, r in enumerate(get_all_recipes()):
+    for nr, r in enumerate(get_all_recipes(nieprzetestowane=True)):
         r['_nr'] = nr
         r['_z_sieci'] = is_from_web(r)
         r['_wzmianka'] = is_lead(r)
@@ -110,7 +110,9 @@ def przepisy():
     query = request.args.get('q', '').lower().strip()
     all_recipes = przepisnik_recipes()
     results = [r for r in all_recipes if query in recipe_search_text(r)] if query else all_recipes
+    test_count = sum(1 for r in all_recipes if r.get('_nieprzetestowany'))
     web_count = sum(1 for r in all_recipes if r['_z_sieci'])
     lead_count = sum(1 for r in all_recipes if r['_wzmianka'])
     return render_template('recipes.html', results=results, query=query, web_count=web_count, lead_count=lead_count,
-                           book_count=len(all_recipes) - web_count - lead_count)
+                           test_count=test_count,
+                           book_count=len(all_recipes) - web_count - lead_count - test_count)

@@ -4,6 +4,7 @@ import json
 import re
 from flask import current_app
 from app.utils.legacy import legacy_as_plant, legacy_only_ids
+from app.utils.nieprzetestowane import podziel
 from app.utils.recipe_store import load_recipes, store_files
 
 
@@ -78,11 +79,15 @@ def _plant_id_aliases(valid):
     return _aliasy['map']
 
 
-def get_all_recipes():
+def get_all_recipes(nieprzetestowane=False):
     """Przepisy z magazynu data/przepisy: najnowszy plik z kazdej serii <seria>_<data>.json (app/utils/recipe_store.py).
     "slug" przepisu wskazuje strone rosliny (/plant/<slug>/) - poprawiany na nazwe pliku rosliny, a gdy takiej
-    rosliny nie ma w Kwiatowniku, usuwany (przepis pokazuje wtedy sama nazwe rosliny, bez martwego linku)."""
-    recipes = load_recipes(recipes_dir())
+    rosliny nie ma w Kwiatowniku, usuwany (przepis pokazuje wtedy sama nazwe rosliny, bez martwego linku).
+    Przepisy lecznicze od AI, ktorych nikt nie sprawdzil, sa tylko z nieprzetestowane=True (na koncu listy) -
+    app/utils/nieprzetestowane.py."""
+    recipes, test = podziel(load_recipes(recipes_dir()), os.path.join(current_app.root_path, '..', 'data'))
+    if nieprzetestowane:
+        recipes = recipes + test
     valid = set(get_all_plants_list())
     aliases = _plant_id_aliases(valid)
     for r in recipes:

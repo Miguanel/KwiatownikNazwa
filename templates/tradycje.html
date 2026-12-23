@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Tradycje: rośliny w zwyczajach i wierzeniach | Kwiatownik{% endblock %}
+{% block meta_description %}Rośliny w noc świętojańską, na Wielkanoc i przy weselu. Zwyczaje i wierzenia z różnych krajów, każde ze źródłem.{% endblock %}
+
+{% macro wpisy(lista) %}<ul class="tr-lista">{% for w in lista %}<li><a href="{{ url_for('plants.plant_detail', plant_id=w.id) }}">{{ w.roslina }}</a>
+    <div>{{ w.tekst }} <a class="tr-zr" href="{{ w.url }}" target="_blank" rel="noopener nofollow">{{ w.zrodlo }}</a></div></li>{% endfor %}</ul>{% endmacro %}
+{% block content %}
+<style>
+    .tr-page { max-width: 860px; margin: 0 auto; font-family: 'Crimson Text', serif; font-size: 1.08rem; color: #3b3a32; }
+    .tr-page h1, .tr-page h2 { font-family: 'Playfair Display', serif; color: #3e4a3d; } .tr-page h2 { font-size: 1.5rem; margin: 32px 0 10px; }
+    .tr-page details { border: 1px solid #d1c7a7; background: #fff; margin-bottom: 10px; }
+    .tr-page summary { padding: 14px 18px; cursor: pointer; font-family: 'Playfair Display', serif; font-size: 1.15rem; color: #3e4a3d; }
+    .tr-page summary span { color: #6d5c3d; font-family: 'Crimson Text', serif; font-size: 1rem; }
+    .tr-lista { list-style: none; margin: 0; padding: 0 18px 10px; } .tr-lista li { padding: 10px 0; border-top: 1px solid #ece5cf; overflow-wrap: anywhere; }
+    .tr-lista a { color: #2d5a27; font-weight: bold; } .tr-lista a.tr-zr { font-weight: normal; font-size: .95rem; }
+</style>
+<div class="container py-4"><div class="tr-page">
+    <h1>Tradycje</h1>
+    <p>Rośliny w zwyczajach i wierzeniach. Każdy wpis ma źródło. To opisy dawnych wierzeń, a nie porady.</p>
+    {% if tradycje.swieta %}<h2>Według świąt</h2>{% for g in tradycje.swieta %}<details{% if loop.first %} open{% endif %}><summary>{{ g.nazwa }} <span>({{ g.wpisy | length }})</span></summary>{{ wpisy(g.wpisy) }}</details>{% endfor %}{% endif %}
+    {% if tradycje.jezyki %}<h2>Według języka źródła</h2>{% for g in tradycje.jezyki %}<details><summary>Źródła {{ g.nazwa }} <span>({{ g.wpisy | length }})</span></summary>{{ wpisy(g.wpisy) }}</details>{% endfor %}{% endif %}
+    {% if not tradycje.swieta and not tradycje.jezyki %}<p>Lista jest w przygotowaniu.</p>{% endif %}
+</div></div>
+{% endblock %}

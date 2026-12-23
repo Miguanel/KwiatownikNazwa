@@ -105,14 +105,22 @@
     "zadania": [
       {
         "czynnosc": "Obserwacja kwitnienia",
-        "miesiace": [3, 4, 5],
+        "miesiace": [
+          3,
+          4,
+          5
+        ],
         "opis": "W łagodne zimy potrafi kwitnąć bez przerwy od lutego, dając znak do rozpoczęcia sezonu.",
         "faza_ksiezyca": "Pełnia",
         "pora_dnia": "W ciągu dnia"
       },
       {
         "czynnosc": "Zbiór ziela",
-        "miesiace": [3, 4, 5],
+        "miesiace": [
+          3,
+          4,
+          5
+        ],
         "opis": "Zbieraj miękkie wierzchołki (5-10 cm) z rozetą kwiatów, gdy roślina ma najwięcej soków.",
         "faza_ksiezyca": "Księżyc przybywający",
         "pora_dnia": "Poranek",
@@ -120,12 +128,1137 @@
       },
       {
         "czynnosc": "Odchwaszczanie (przerzut na kompost)",
-        "miesiace": [5, 6],
+        "miesiace": [
+          5,
+          6
+        ],
         "opis": "Gdy jasnota zaczyna żółknąć, można ją wyrwać i przerzucić na kompost by uwolnić zgromadzone minerały.",
         "faza_ksiezyca": "Księżyc ubywający",
         "pora_dnia": "Po południu"
       }
     ]
   },
-  "ostrzezenia": "Pomimo braku toksyczności, spożycie surowego ziela w wyjątkowo dużych ilościach może spowodować lekkie rozwolnienie z uwagi na wysoką zawartość błonnika i delikatnych saponin. Należy uważać przy wczesnowiosennym zbiorze, by nie pomylić jej z innymi chwastami bez uprzedniego rozpoznania kwadratowej łodygi i zapachu."
+  "ostrzezenia": "Pomimo braku toksyczności, spożycie surowego ziela w wyjątkowo dużych ilościach może spowodować lekkie rozwolnienie z uwagi na wysoką zawartość błonnika i delikatnych saponin. Należy uważać przy wczesnowiosennym zbiorze, by nie pomylić jej z innymi chwastami bez uprzedniego rozpoznania kwadratowej łodygi i zapachu.",
+  "wiedza": {
+    "wersja": 2,
+    "zaktualizowano": "2026-12-23",
+    "uporzadkowano": "2026-12-23",
+    "uklad": "deterministyczny",
+    "zrodla": [
+      {
+        "nazwa": "Wikipedia (pl): Jasnota purpurowa",
+        "url": "https://pl.wikipedia.org/wiki/Jasnota_purpurowa",
+        "jezyk": "pl",
+        "typ": "wikipedia",
+        "nr": 1
+      },
+      {
+        "nazwa": "Wikipedia (de): Purpurrote Taubnessel",
+        "url": "https://de.wikipedia.org/wiki/Purpurrote_Taubnessel",
+        "jezyk": "de",
+        "typ": "wikipedia",
+        "nr": 2
+      },
+      {
+        "nazwa": "hu.wikipedia.org",
+        "url": "https://hu.wikipedia.org/wiki/Piros_%C3%A1rvacsal%C3%A1n",
+        "jezyk": "hu",
+        "typ": "wikipedia",
+        "nr": 3
+      },
+      {
+        "nazwa": "Wikipedia (ja): ヒメオドリコソウ",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%AA%E3%83%89%E3%83%AA%E3%82%B3%E3%82%BD%E3%82%A6",
+        "jezyk": "ja",
+        "typ": "wikipedia",
+        "nr": 4
+      },
+      {
+        "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+        "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0",
+        "jezyk": "uk",
+        "typ": "wikipedia",
+        "nr": 5
+      },
+      {
+        "nazwa": "Weblio (slowniki i encyklopedie JP)",
+        "url": "https://www.weblio.jp/content/%E3%83%92%E3%83%A1%E3%82%AA%E3%83%89%E3%83%AA%E3%82%B3%E3%82%BD%E3%82%A6",
+        "jezyk": "ja",
+        "typ": "strona",
+        "nr": 6
+      }
+    ],
+    "sekcje": [
+      {
+        "klucz": "opis",
+        "tytul": "Opis i wygląd",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Nasiona zachowują zdolność do kiełkowania przez co najmniej 30 lat.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2700"
+            ]
+          },
+          {
+            "tekst": "Lamium purpureum to gatunek należący do rzędu Lamiales, a w jego ramach do rodziny Lamiaceae.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s3897"
+            ]
+          },
+          {
+            "tekst": "Roślina zielna o wysokości 10–45 cm, z rozproszonymi i owłosionymi częściami wegetatywnymi.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3179"
+            ]
+          },
+          {
+            "tekst": "Niektóre gatunki wytwarzają kwiaty zamknięte, które zapylają się samoczynnie, nie kwitnąc.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2706"
+            ]
+          },
+          {
+            "tekst": "Kwiaty są białe lub różowe, osadzone bezpośrednio na łodygach, zebrane w pierścienie.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3181"
+            ]
+          },
+          {
+            "tekst": "Młode liście mają purpurowy odcień, a wraz z dojrzewaniem stają się ciemnozielone.",
+            "czesc": "liście",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2704"
+            ]
+          },
+          {
+            "tekst": "Liście ogonkowe, jajowate, ząbkowane, pomarszczone, w młodym wieku z purpurowym odcieniem; liście osłonowe z krótkimi ogonkami, trójkątno-jajowate.",
+            "czesc": "liście",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3180"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "wystepowanie",
+        "tytul": "Występowanie",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Czerwona pokrzywa jest archeofitem i rośliną towarzyszącą uprawom.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2702"
+            ]
+          },
+          {
+            "tekst": "To wyjaśnia również sporadyczne występowanie tego gatunku na wierzbach głowowych.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2703"
+            ]
+          },
+          {
+            "tekst": "Czerwona pokrzywa jest szeroko rozpowszechniona i powszechna w Europie i Azji. Została również wprowadzona do Ameryki Północnej, gdzie okazała się gatunkiem inwazyjnym. Na Węgrzech jest to roślina pospolita, którą można spotkać niemal wszędzie.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s3898"
+            ]
+          },
+          {
+            "tekst": "Roślina ta występuje w Eurazji — od Portugalii na zachodzie po Koreę i Tajwan na wschodzie.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3182"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "czesci_rosliny",
+        "tytul": "Części rośliny i surowce",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Nasiona mają soczyste wyrostki — elajosomy, które przyciągają mrówki.",
+            "czesc": "nasiona",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3183"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "sklad",
+        "tytul": "Skład i substancje czynne",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Pęd nadziemny zawiera olejek eteryczny, w którego składzie dominują: germakren D (średnio 35,4% udziału), α-pinen i β-pinen (oba razem w liściach mają 35,7% udziału, ale w kwiecie już 75,3%), 1-octen-3-ol i β-elemen.",
+            "czesc": "ziele",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2698"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "zastosowanie_lecznicze",
+        "tytul": "Ziołolecznictwo i medycyna ludowa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Nieco większe znaczenie ma ona w pszczelarstwie: pszczoły zbierają z niej nektar (w przypadku braku lepszych roślin miododajnych) oraz, przede wszystkim, pyłek.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3185"
+            ]
+          },
+          {
+            "tekst": "Wierzchołki pędów i młode liście tej rośliny są czasami wykorzystywane w sałatkach w postaci świeżej lub dodawane do sosów, jednak pokrzywa purpurowa nie należy do powszechnie znanych roślin jadalnych.",
+            "czesc": "liście",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3184"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "historia",
+        "tytul": "Historia i nazwa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Purpurowa pokrzywa (podobnie jak inne gatunki z rodzaju Lamium lub podrodziny Lamioideae, np. prawdopodobnie pokrzywa leśna, nazywana dawniej również „pokrzywą śmierci”, a po łacinie Urtica mortua) była dawniej stosowana m.in. jako środek tamujący krwawienie lub na wrzody.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2701"
+            ]
+          },
+          {
+            "tekst": "Za obszar występowania uznaje się zachodnią Afrykę Północną, Europę, Rosję, Kaukaz, Turcję, Syrię i Arabię Saudyjską. Ponadto gatunek ten został naturalizowany w Ameryce Północnej, Ameryce Południowej, Grenlandii, Azji Wschodniej i Oceanii. W Japonii został naturalizowany w epoce Meiji, a po raz pierwszy odnotował go Ninzo Matsumura w 1893 r. (26. rok ery Meiji) w dzielnicy Komaba w Tokio. Następnie stopniowo rozprzestrzenił się i stał się powszechnie spotykany od Hokkaido po Kiusiu.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2707"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "kultura",
+        "tytul": "Wierzenia i tradycje",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Jej znaczenie w języku kwiatów to „radość”, „urok”, „witalność” oraz „wiosenne szczęście”.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2708"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "nazwy_ludowe",
+        "tytul": "Nazwy ludowe",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "W języku polskim gatunek zwany był „pokrzywą głuchą purpurową”.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2696"
+            ]
+          },
+          {
+            "tekst": "Japońska nazwa „Hime-odorikosō” pochodzi od tego, że roślina ta przypomina odorikosō, ale jest od niej mniejsza.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2705"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "bezpieczenstwo",
+        "tytul": "Bezpieczeństwo",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "W krajach Ameryki Północnej uznaje się ją za gatunek inwazyjny.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3186"
+            ]
+          },
+          {
+            "tekst": "Jasnota plamista L. maculatum jest większa – osiąga do 60 cm wysokości i ma większe kwiaty – od 1,5 do 3 cm długości, ale mniejsze okazy mogą się mylić – różnią się rurką korony zawsze zgiętą i wyraźnie zwężoną u nasady (u jasnoty purpurowej rurka jest jednakowo cienka i prosta na całej długości).",
+            "czesc": "kwiaty",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2699"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "ciekawostki",
+        "tytul": "Ciekawostki",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Nazwa gatunkowa purpureum to łacińskie słowo określające kolor purpurowy, a także nazwa mięczaka morskiego (Purpura haemastoma), z którego uzyskiwano barwnik o tym kolorze.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2697"
+            ]
+          },
+          {
+            "tekst": "Doniesiono, że stanowi to pożywienie preferowane przez różne gatunki ślimaków nagich.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s2709"
+            ]
+          }
+        ]
+      }
+    ],
+    "czesci": {
+      "kwiaty": [
+        "s2706",
+        "s3181",
+        "s3185",
+        "s2708",
+        "s2699"
+      ],
+      "liście": [
+        "s2704",
+        "s3180",
+        "s3184"
+      ],
+      "nasiona": [
+        "s3183"
+      ],
+      "ziele": [
+        "s2698"
+      ]
+    },
+    "fakty": [
+      {
+        "id": "s2696",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "W języku polskim gatunek zwany był „pokrzywą głuchą purpurową”.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Jasnota purpurowa",
+          "url": "https://pl.wikipedia.org/wiki/Jasnota_purpurowa"
+        },
+        "cytat": "W języku polskim gatunek zwany był „pokrzywą głuchą purpurową”."
+      },
+      {
+        "id": "s2697",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Nazwa gatunkowa purpureum to łacińskie słowo określające kolor purpurowy, a także nazwa mięczaka morskiego (Purpura haemastoma), z którego uzyskiwano barwnik o tym kolorze.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Jasnota purpurowa",
+          "url": "https://pl.wikipedia.org/wiki/Jasnota_purpurowa"
+        },
+        "cytat": "Nazwa gatunkowa purpureum to łacińskie słowo określające kolor purpurowy, a także nazwa mięczaka morskiego (Purpura haemastoma), z którego uzyskiwano barwnik o tym kolorze."
+      },
+      {
+        "id": "s2698",
+        "sekcja": "sklad",
+        "czesc": "ziele",
+        "tekst": "Pęd nadziemny zawiera olejek eteryczny, w którego składzie dominują: germakren D (średnio 35,4% udziału), α-pinen i β-pinen (oba razem w liściach mają 35,7% udziału, ale w kwiecie już 75,3%), 1-octen-3-ol i β-elemen.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Jasnota purpurowa",
+          "url": "https://pl.wikipedia.org/wiki/Jasnota_purpurowa"
+        },
+        "cytat": "Pęd nadziemny zawiera olejek eteryczny, w którego składzie dominują: germakren D (średnio 35,4% udziału), α-pinen i β-pinen (oba razem w liściach mają 35,7% udziału, ale w kwiecie już 75,3%), 1-octen-3-ol i β-elemen."
+      },
+      {
+        "id": "s2699",
+        "sekcja": "bezpieczenstwo",
+        "czesc": "kwiaty",
+        "tekst": "Jasnota plamista L. maculatum jest większa – osiąga do 60 cm wysokości i ma większe kwiaty – od 1,5 do 3 cm długości, ale mniejsze okazy mogą się mylić – różnią się rurką korony zawsze zgiętą i wyraźnie zwężoną u nasady (u jasnoty purpurowej rurka jest jednakowo cienka i prosta na całej długości).",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Jasnota purpurowa",
+          "url": "https://pl.wikipedia.org/wiki/Jasnota_purpurowa"
+        },
+        "cytat": "Jasnota plamista L. maculatum jest większa – osiąga do 60 cm wysokości i ma większe kwiaty – od 1,5 do 3 cm długości, ale mniejsze okazy mogą się mylić – różnią się rurką korony zawsze zgiętą i wyraźnie zwężoną u nasady (u jasnoty purpurowe"
+      },
+      {
+        "id": "s2700",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Nasiona zachowują zdolność do kiełkowania przez co najmniej 30 lat.",
+        "jezyk": "pl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pl): Jasnota purpurowa",
+          "url": "https://pl.wikipedia.org/wiki/Jasnota_purpurowa"
+        },
+        "cytat": "Nasiona zachowują zdolność do kiełkowania przez co najmniej 30 lat."
+      },
+      {
+        "id": "s2701",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Purpurowa pokrzywa (podobnie jak inne gatunki z rodzaju Lamium lub podrodziny Lamioideae, np. prawdopodobnie pokrzywa leśna, nazywana dawniej również „pokrzywą śmierci”, a po łacinie Urtica mortua) była dawniej stosowana m.in. jako środek tamujący krwawienie lub na wrzody.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "Wikipedia (de): Purpurrote Taubnessel",
+          "url": "https://de.wikipedia.org/wiki/Purpurrote_Taubnessel"
+        },
+        "cytat": "Die Purpurrote Taubnessel (wie andere Lamium-Arten oder Lamioideae wie möglicherweise der Wald-Ziest früher auch „Todnessel“ und lateinisch Urtica mortua genannt) war früher unter anderen als blutstillendes Mittel oder gegen Geschwüre im Ge"
+      },
+      {
+        "id": "s2702",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Czerwona pokrzywa jest archeofitem i rośliną towarzyszącą uprawom.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "Wikipedia (de): Purpurrote Taubnessel",
+          "url": "https://de.wikipedia.org/wiki/Purpurrote_Taubnessel"
+        },
+        "cytat": "Die Rote Taubnessel ist ein Archäophyt und ein Kulturbegleiter."
+      },
+      {
+        "id": "s2703",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "To wyjaśnia również sporadyczne występowanie tego gatunku na wierzbach głowowych.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "Wikipedia (de): Purpurrote Taubnessel",
+          "url": "https://de.wikipedia.org/wiki/Purpurrote_Taubnessel"
+        },
+        "cytat": "Das erklärt auch das gelegentliche Auftreten der Art auf Kopfweiden."
+      },
+      {
+        "id": "s2704",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Młode liście mają purpurowy odcień, a wraz z dojrzewaniem stają się ciemnozielone.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "Wikipedia (de): Purpurrote Taubnessel",
+          "url": "https://de.wikipedia.org/wiki/Purpurrote_Taubnessel"
+        },
+        "cytat": "Junge Laubblätter sind purpurfarben überhaucht, sie werden mit zunehmender Reife dunkel-grün."
+      },
+      {
+        "id": "s2705",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Japońska nazwa „Hime-odorikosō” pochodzi od tego, że roślina ta przypomina odorikosō, ale jest od niej mniejsza.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ja): ヒメオドリコソウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%AA%E3%83%89%E3%83%AA%E3%82%B3%E3%82%BD%E3%82%A6"
+        },
+        "cytat": "和名の「ヒメオドリコソウ」は、オドリコソウに似ているが小さいことに由来する。"
+      },
+      {
+        "id": "s2706",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Niektóre gatunki wytwarzają kwiaty zamknięte, które zapylają się samoczynnie, nie kwitnąc.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ja): ヒメオドリコソウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%AA%E3%83%89%E3%83%AA%E3%82%B3%E3%82%BD%E3%82%A6"
+        },
+        "cytat": "開花せずに自家受粉する閉鎖花をつけるものもいる。"
+      },
+      {
+        "id": "s2707",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Za obszar występowania uznaje się zachodnią Afrykę Północną, Europę, Rosję, Kaukaz, Turcję, Syrię i Arabię Saudyjską. Ponadto gatunek ten został naturalizowany w Ameryce Północnej, Ameryce Południowej, Grenlandii, Azji Wschodniej i Oceanii. W Japonii został naturalizowany w epoce Meiji, a po raz pierwszy odnotował go Ninzo Matsumura w 1893 r. (26. rok ery Meiji) w dzielnicy Komaba w Tokio. Następnie stopniowo rozprzestrzenił się i stał się powszechnie spotykany od Hokkaido po Kiusiu.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ja): ヒメオドリコソウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%AA%E3%83%89%E3%83%AA%E3%82%B3%E3%82%BD%E3%82%A6"
+        },
+        "cytat": "自生地は北アフリカ西部、ヨーロッパからロシア、コーカサス、トルコ、シリア、サウジアラビアにかけてとされる。また、北米、南米、グリーンランド、東アジア、オセアニアにも帰化している。日本へは明治時代に帰化し、1893年（明治26年）に松村任三によって東京駒場から初めて報告された。その後徐々に広がり、北海道から九州でごくふつうに見られるようになった。"
+      },
+      {
+        "id": "s2708",
+        "sekcja": "kultura",
+        "czesc": "kwiaty",
+        "tekst": "Jej znaczenie w języku kwiatów to „radość”, „urok”, „witalność” oraz „wiosenne szczęście”.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ja): ヒメオドリコソウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%AA%E3%83%89%E3%83%AA%E3%82%B3%E3%82%BD%E3%82%A6"
+        },
+        "cytat": "花言葉は「陽気」、「愛嬌」、「快活」、「春の幸せ」とされる。"
+      },
+      {
+        "id": "s2709",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Doniesiono, że stanowi to pożywienie preferowane przez różne gatunki ślimaków nagich.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "Weblio (slowniki i encyklopedie JP)",
+          "url": "https://www.weblio.jp/content/%E3%83%92%E3%83%A1%E3%82%AA%E3%83%89%E3%83%AA%E3%82%B3%E3%82%BD%E3%82%A6"
+        },
+        "cytat": "さまざまなナメクジにとって好ましい餌であることが報告されている。"
+      },
+      {
+        "id": "s3179",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Roślina zielna o wysokości 10–45 cm, z rozproszonymi i owłosionymi częściami wegetatywnymi.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+          "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0"
+        },
+        "cytat": "Трав'яниста рослина заввишки 10-45 см з розсіяно-запушеними вегетативними частинами."
+      },
+      {
+        "id": "s3180",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Liście ogonkowe, jajowate, ząbkowane, pomarszczone, w młodym wieku z purpurowym odcieniem; liście osłonowe z krótkimi ogonkami, trójkątno-jajowate.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+          "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0"
+        },
+        "cytat": "Листки черешкові, яйцеподібні, зарубчасті, зморшкуваті, в молодому віці з пурпуровим відтінком; покривні листки з короткими черешками, трикутно-яйцеподібні."
+      },
+      {
+        "id": "s3181",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Kwiaty są białe lub różowe, osadzone bezpośrednio na łodygach, zebrane w pierścienie.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+          "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0"
+        },
+        "cytat": "Квітки білі або рожеві, сидячі, зібрані в кільця."
+      },
+      {
+        "id": "s3182",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Roślina ta występuje w Eurazji — od Portugalii na zachodzie po Koreę i Tajwan na wschodzie.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+          "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0"
+        },
+        "cytat": "Рослина поширена в Євразії — від Португалії на заході до Кореї та Тайваню на сході."
+      },
+      {
+        "id": "s3183",
+        "sekcja": "czesci_rosliny",
+        "czesc": "nasiona",
+        "tekst": "Nasiona mają soczyste wyrostki — elajosomy, które przyciągają mrówki.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+          "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0"
+        },
+        "cytat": "Насінини мають соковиті придатки — елайосоми, які приваблюють мурах."
+      },
+      {
+        "id": "s3184",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "liście",
+        "tekst": "Wierzchołki pędów i młode liście tej rośliny są czasami wykorzystywane w sałatkach w postaci świeżej lub dodawane do sosów, jednak pokrzywa purpurowa nie należy do powszechnie znanych roślin jadalnych.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+          "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0"
+        },
+        "cytat": "Верхівки пагонів і молоді листки цієї рослини інколи використовують в салатах у свіжому вигляді або додають в соуси, проте глуха кропива пурпурова не належить до загальновідомих харчових рослин."
+      },
+      {
+        "id": "s3185",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "kwiaty",
+        "tekst": "Nieco większe znaczenie ma ona w pszczelarstwie: pszczoły zbierają z niej nektar (w przypadku braku lepszych roślin miododajnych) oraz, przede wszystkim, pyłek.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+          "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0"
+        },
+        "cytat": "Дещо більше значення вона має у бджільництві: бджоли збирають з неї нектар (за відсутності кращих медодаїв) та, особливо, пилок."
+      },
+      {
+        "id": "s3186",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "W krajach Ameryki Północnej uznaje się ją za gatunek inwazyjny.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Глуха кропива пурпурова",
+          "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%85%D0%B0_%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%B0_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B0"
+        },
+        "cytat": "В країнах Північної Америки її вважають інвазійним видом."
+      },
+      {
+        "id": "s3897",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Lamium purpureum to gatunek należący do rzędu Lamiales, a w jego ramach do rodziny Lamiaceae.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "hu.wikipedia.org",
+          "url": "https://hu.wikipedia.org/wiki/Piros_%C3%A1rvacsal%C3%A1n"
+        },
+        "cytat": "A piros árvacsalán (Lamium purpureum) az ajakosvirágúak (Lamiales) rendjébe, ezen belül az árvacsalánfélék (Lamiaceae) családjába tartozó faj."
+      },
+      {
+        "id": "s3898",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Czerwona pokrzywa jest szeroko rozpowszechniona i powszechna w Europie i Azji. Została również wprowadzona do Ameryki Północnej, gdzie okazała się gatunkiem inwazyjnym. Na Węgrzech jest to roślina pospolita, którą można spotkać niemal wszędzie.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "hu.wikipedia.org",
+          "url": "https://hu.wikipedia.org/wiki/Piros_%C3%A1rvacsal%C3%A1n"
+        },
+        "cytat": "A piros árvacsalán Európában és Ázsiában széles körben elterjedt és gyakori. Észak-Amerikába is betelepítették, de ott inváziós fajnak bizonyult. Magyarországon is közönséges, szinte mindenhol megtalálható növény."
+      }
+    ]
+  },
+  "scalone": {
+    "wersja": 1,
+    "zaktualizowano": "2026-12-23",
+    "pola": {
+      "identyfikacja.cechy_kluczowe": {
+        "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
+        "typ": "lista",
+        "oryginal": [
+          "Kanciasta (czworoboczna) łodyga, typowa dla jasnotowatych.",
+          "Sercowato-trójkątne liście z karbowanym brzegiem, które nie parzą przy dotyku.",
+          "Górne liście (na szczycie pędu) zebrane w rozetę i wyraźnie przebarwione na czerwono-purpurowo.",
+          "Różowe lub jasnopurpurowe grzbieciste kwiaty w kątach górnych liści.",
+          "Ziele po roztarciu wydziela charakterystyczny, ziemisto-grzybowy zapach."
+        ],
+        "tresc": [
+          {
+            "tekst": "Kanciasta (czworoboczna) łodyga, typowa dla jasnotowatych.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Sercowato-trójkątne liście z karbowanym brzegiem, które nie parzą przy dotyku.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Górne liście (na szczycie pędu) zebrane w rozetę i wyraźnie przebarwione na czerwono-purpurowo.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Różowe lub jasnopurpurowe grzbieciste kwiaty w kątach górnych liści.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Ziele po roztarciu wydziela charakterystyczny, ziemisto-grzybowy zapach.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Nasiona zachowują zdolność do kiełkowania przez co najmniej 30 lat.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2700"
+            ]
+          },
+          {
+            "tekst": "Lamium purpureum to gatunek należący do rzędu Lamiales, a w jego ramach do rodziny Lamiaceae.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s3897"
+            ]
+          },
+          {
+            "tekst": "Roślina zielna o wysokości 10–45 cm, z rozproszonymi i owłosionymi częściami wegetatywnymi.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3179"
+            ]
+          },
+          {
+            "tekst": "Niektóre gatunki wytwarzają kwiaty zamknięte, które zapylają się samoczynnie, nie kwitnąc.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2706"
+            ]
+          },
+          {
+            "tekst": "Kwiaty są białe lub różowe, osadzone bezpośrednio na łodygach, zebrane w pierścienie.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3181"
+            ]
+          },
+          {
+            "tekst": "Młode liście mają purpurowy odcień, a wraz z dojrzewaniem stają się ciemnozielone.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2704"
+            ]
+          },
+          {
+            "tekst": "Liście ogonkowe, jajowate, ząbkowane, pomarszczone, w młodym wieku z purpurowym odcieniem; liście osłonowe z krótkimi ogonkami, trójkątno-jajowate.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3180"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "4919c77b5ff60d9d"
+      },
+      "czesci_rosliny.ziele.skladniki_aktywne": {
+        "tytul": "Surowce i zbiory - Herba Lamii purpurei: Substancje czynne",
+        "typ": "lista",
+        "oryginal": [
+          "Irydoidy (laminozyd, kariozyd)",
+          "Flawonoidy (rutyna, kwercetyna)",
+          "Kwasy fenolowe",
+          "Olejek eteryczny",
+          "Żelazo, wapń i witamina C"
+        ],
+        "tresc": [
+          {
+            "tekst": "Irydoidy (laminozyd, kariozyd)",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Flawonoidy (rutyna, kwercetyna)",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kwasy fenolowe",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Olejek eteryczny",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Żelazo, wapń i witamina C",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Pęd nadziemny zawiera olejek eteryczny, w którego składzie dominują: germakren D (średnio 35,4% udziału), α-pinen i β-pinen (oba razem w liściach mają 35,7% udziału, ale w kwiecie już 75,3%), 1-octen-3-ol i β-elemen.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2698"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "bb2cf7cec370651b"
+      },
+      "czesci_rosliny.kwiaty.wlasciwości": {
+        "tytul": "Surowce i zbiory - Kwiaty (nowa część z sieci): Działanie",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Nieco większe znaczenie ma ona w pszczelarstwie: pszczoły zbierają z niej nektar (w przypadku braku lepszych roślin miododajnych) oraz, przede wszystkim, pyłek.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3185"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "f0eb330d2d410e93"
+      },
+      "czesci_rosliny.liście.wlasciwości": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Działanie",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Wierzchołki pędów i młode liście tej rośliny są czasami wykorzystywane w sałatkach w postaci świeżej lub dodawane do sosów, jednak pokrzywa purpurowa nie należy do powszechnie znanych roślin jadalnych.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3184"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "7b80a4fa89642798"
+      },
+      "ciekawostki": {
+        "tytul": "Wiedza tajemna - Ciekawostki",
+        "typ": "lista",
+        "oryginal": [
+          "W tradycji ludowej uważano, że jasnota posadzona blisko domu przynosi domownikom radość i oddala melancholię, dlatego często pozostawiano ją przy płotach.",
+          "Jej nasiona posiadają elajosom (ciałko mrówcze), dzięki czemu współpracuje z mrówkami, które roznoszą nasiona na duże odległości (zjawisko myrmekochorii).",
+          "Purpurowe zabarwienie szczytowych liści (zawartość antocyjanów) chroni roślinę przed wczesnowiosennymi przymrozkami działając jak naturalny 'krem przeciwsłoneczny'.",
+          "Dawniej wierzono, że kwiaty jasnoty zerwane wczesną wiosną i noszone w woreczku na sercu przyciągają miłość i wierność."
+        ],
+        "tresc": [
+          {
+            "tekst": "W tradycji ludowej uważano, że jasnota posadzona blisko domu przynosi domownikom radość i oddala melancholię, dlatego często pozostawiano ją przy płotach.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jej nasiona posiadają elajosom (ciałko mrówcze), dzięki czemu współpracuje z mrówkami, które roznoszą nasiona na duże odległości (zjawisko myrmekochorii).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Purpurowe zabarwienie szczytowych liści (zawartość antocyjanów) chroni roślinę przed wczesnowiosennymi przymrozkami działając jak naturalny 'krem przeciwsłoneczny'.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Dawniej wierzono, że kwiaty jasnoty zerwane wczesną wiosną i noszone w woreczku na sercu przyciągają miłość i wierność.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Purpurowa pokrzywa (podobnie jak inne gatunki z rodzaju Lamium lub podrodziny Lamioideae, np. prawdopodobnie pokrzywa leśna, nazywana dawniej również „pokrzywą śmierci”, a po łacinie Urtica mortua) była dawniej stosowana m.in. jako środek tamujący krwawienie lub na wrzody.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2701"
+            ]
+          },
+          {
+            "tekst": "Za obszar występowania uznaje się zachodnią Afrykę Północną, Europę, Rosję, Kaukaz, Turcję, Syrię i Arabię Saudyjską. Ponadto gatunek ten został naturalizowany w Ameryce Północnej, Ameryce Południowej, Grenlandii, Azji Wschodniej i Oceanii. W Japonii został naturalizowany w epoce Meiji, a po raz pierwszy odnotował go Ninzo Matsumura w 1893 r. (26. rok ery Meiji) w dzielnicy Komaba w Tokio. Następnie stopniowo rozprzestrzenił się i stał się powszechnie spotykany od Hokkaido po Kiusiu.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2707"
+            ]
+          },
+          {
+            "tekst": "Jej znaczenie w języku kwiatów to „radość”, „urok”, „witalność” oraz „wiosenne szczęście”.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2708"
+            ]
+          },
+          {
+            "tekst": "W języku polskim gatunek zwany był „pokrzywą głuchą purpurową”.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2696"
+            ]
+          },
+          {
+            "tekst": "Japońska nazwa „Hime-odorikosō” pochodzi od tego, że roślina ta przypomina odorikosō, ale jest od niej mniejsza.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2705"
+            ]
+          },
+          {
+            "tekst": "Nazwa gatunkowa purpureum to łacińskie słowo określające kolor purpurowy, a także nazwa mięczaka morskiego (Purpura haemastoma), z którego uzyskiwano barwnik o tym kolorze.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2697"
+            ]
+          },
+          {
+            "tekst": "Doniesiono, że stanowi to pożywienie preferowane przez różne gatunki ślimaków nagich.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s2709"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "8f36826865b83bc2"
+      },
+      "ostrzezenia": {
+        "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
+        "typ": "tekst",
+        "oryginal": "Pomimo braku toksyczności, spożycie surowego ziela w wyjątkowo dużych ilościach może spowodować lekkie rozwolnienie z uwagi na wysoką zawartość błonnika i delikatnych saponin. Należy uważać przy wczesnowiosennym zbiorze, by nie pomylić jej z innymi chwastami bez uprzedniego rozpoznania kwadratowej łodygi i zapachu.",
+        "tresc": [
+          {
+            "tekst": "Pomimo braku toksyczności, spożycie surowego ziela w wyjątkowo dużych ilościach może spowodować lekkie rozwolnienie z uwagi na wysoką zawartość błonnika i delikatnych saponin.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Należy uważać przy wczesnowiosennym zbiorze, by nie pomylić jej z innymi chwastami bez uprzedniego rozpoznania kwadratowej łodygi i zapachu.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W krajach Ameryki Północnej uznaje się ją za gatunek inwazyjny.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3186"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "0abc2b889a1a1327"
+      },
+      "czesci_rosliny.kwiaty.ostrzezenia": {
+        "tytul": "Surowce i zbiory - Kwiaty (nowa część z sieci): Ostrzeżenia",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Jasnota plamista L. maculatum jest większa – osiąga do 60 cm wysokości i ma większe kwiaty – od 1,5 do 3 cm długości, ale mniejsze okazy mogą się mylić – różnią się rurką korony zawsze zgiętą i wyraźnie zwężoną u nasady (u jasnoty purpurowej rurka jest jednakowo cienka i prosta na całej długości).",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2699"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "d83842a21b9e03fb"
+      }
+    },
+    "uzyte_fakty": [
+      "s2696",
+      "s2697",
+      "s2698",
+      "s2699",
+      "s2700",
+      "s2701",
+      "s2704",
+      "s2705",
+      "s2706",
+      "s2707",
+      "s2708",
+      "s2709",
+      "s3179",
+      "s3180",
+      "s3181",
+      "s3184",
+      "s3185",
+      "s3186",
+      "s3897"
+    ]
+  },
+  "rozmieszczenie": {
+    "wersja": 1,
+    "zaktualizowano": "2026-12-23",
+    "jak": "reguly",
+    "wejscie": "09af8b7c191d8db6",
+    "wstawki": [
+      {
+        "miejsce": "natura/wystepowanie",
+        "rozdzial": "Natura i siedlisko",
+        "tytul": "Występowanie i zasięg",
+        "ikona": "ra-compass",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Czerwona pokrzywa jest archeofitem i rośliną towarzyszącą uprawom.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2702"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          },
+          {
+            "tekst": "To wyjaśnia również sporadyczne występowanie tego gatunku na wierzbach głowowych.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2703"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          },
+          {
+            "tekst": "Czerwona pokrzywa jest szeroko rozpowszechniona i powszechna w Europie i Azji. Została również wprowadzona do Ameryki Północnej, gdzie okazała się gatunkiem inwazyjnym. Na Węgrzech jest to roślina pospolita, którą można spotkać niemal wszędzie.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s3898"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          },
+          {
+            "tekst": "Roślina ta występuje w Eurazji — od Portugalii na zachodzie po Koreę i Tajwan na wschodzie.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3182"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          }
+        ]
+      },
+      {
+        "miejsce": "surowce/czesc:nasiona",
+        "rozdzial": "Surowce i zbiory",
+        "tytul": "Nasiona",
+        "ikona": "ra-potion",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Nasiona mają soczyste wyrostki — elajosomy, które przyciągają mrówki.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s3183"
+            ],
+            "sekcja": "czesci_rosliny",
+            "czesc": "nasiona"
+          }
+        ]
+      }
+    ],
+    "duplikaty": []
+  }
 }

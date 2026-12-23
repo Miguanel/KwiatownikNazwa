@@ -12,8 +12,8 @@
   "_siedziba_nowa": true,
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-20",
-    "uporzadkowano": "2026-11-20",
+    "zaktualizowano": "2026-12-23",
+    "uporzadkowano": "2026-12-23",
     "uklad": "deterministyczny",
     "zrodla": [
       {
@@ -38,46 +38,81 @@
         "nr": 3
       },
       {
+        "nazwa": "Wikipedia (es): Alliaria petiolata",
+        "url": "https://es.wikipedia.org/wiki/Alliaria_petiolata",
+        "jezyk": "es",
+        "typ": "wikipedia",
+        "nr": 4
+      },
+      {
+        "nazwa": "Wikipedia (et): Salukõdrik",
+        "url": "https://et.wikipedia.org/wiki/Saluk%C3%B5drik",
+        "jezyk": "et",
+        "typ": "wikipedia",
+        "nr": 5
+      },
+      {
         "nazwa": "Wikipedia (fr): Alliaire officinale",
         "url": "https://fr.wikipedia.org/wiki/Alliaire_officinale",
         "jezyk": "fr",
         "typ": "wikipedia",
-        "nr": 4
+        "nr": 6
+      },
+      {
+        "nazwa": "Wikipedia (nl): Look-zonder-look",
+        "url": "https://nl.wikipedia.org/wiki/Look-zonder-look",
+        "jezyk": "nl",
+        "typ": "wikipedia",
+        "nr": 7
+      },
+      {
+        "nazwa": "Wikipedia (pt): Erva-alheira",
+        "url": "https://pt.wikipedia.org/wiki/Erva-alheira",
+        "jezyk": "pt",
+        "typ": "wikipedia",
+        "nr": 8
       },
       {
         "nazwa": "Wikipedia (ru): Чесночница черешчатая",
         "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%81%D0%BD%D0%BE%D1%87%D0%BD%D0%B8%D1%86%D0%B0_%D1%87%D0%B5%D1%80%D0%B5%D1%88%D1%87%D0%B0%D1%82%D0%B0%D1%8F",
         "jezyk": "ru",
         "typ": "wikipedia",
-        "nr": 5
+        "nr": 9
+      },
+      {
+        "nazwa": "Wikipedia (sv): Löktrav",
+        "url": "https://sv.wikipedia.org/wiki/L%C3%B6ktrav",
+        "jezyk": "sv",
+        "typ": "wikipedia",
+        "nr": 10
       },
       {
         "nazwa": "www.danielharper.org",
         "url": "https://www.danielharper.org/yauu/2023/08/natural-dyes-from-invasives/",
         "jezyk": "en-US",
         "typ": "strona",
-        "nr": 6
+        "nr": 11
       },
       {
         "nazwa": "www.kostbarenatur.net",
         "url": "https://www.kostbarenatur.net/anwendungen-und-inhaltsstoffe/knoblauchsrauke/",
         "jezyk": "de",
         "typ": "strona",
-        "nr": 7
+        "nr": 12
       },
       {
         "nazwa": "www.plantura.garden",
         "url": "https://www.plantura.garden/kraeuter/knoblauchsrauke/knoblauchsrauke-pflanzenportrait",
         "jezyk": "de",
         "typ": "strona",
-        "nr": 8
+        "nr": 13
       },
       {
         "nazwa": "www.zelena-planeta.ua",
         "url": "https://www.zelena-planeta.ua/kinskij-chasnik-chereshkovij",
         "jezyk": "uk",
         "typ": "strona",
-        "nr": 9
+        "nr": 14
       }
     ],
     "sekcje": [
@@ -168,6 +203,16 @@
             ]
           },
           {
+            "tekst": "Roślina ma niemal biały korzeń palowy z kilkoma korzeniami bocznymi i dodatkowymi. Okres kwitnienia trwa od kwietnia do czerwca.",
+            "czesc": "korzeń",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3469"
+            ]
+          },
+          {
             "tekst": "Czosnek niedźwiedzi kwitnie od kwietnia do lipca. W końcowym, groniaste kwiatostanie znajduje się wiele kwiatów. Kwiaty obupłciowe mają, jak to jest typowe dla roślin z rodziny krzyżowych, cztery części i osiągają wielkość od 5 do 8 milimetrów. Cztery białe płatki korony",
             "czesc": "kwiaty",
             "zrodla": [
@@ -188,6 +233,26 @@
             ]
           },
           {
+            "tekst": "W przypadku czosnku bez czosnku płatki korony są dwa razy dłuższe niż płatki kielicha.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3468"
+            ]
+          },
+          {
+            "tekst": "Kwiaty, białe i zebrane w kwiatostany, które wydłużają się w miarę więdnięcia najstarszych, mają cztery płatki ułożone na krzyż na końcach łodyg.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3477"
+            ]
+          },
+          {
             "tekst": "Długoogonkowe, nerkowate liście podstawowe mają brzeg ząbkowany w kształcie zatok. Liście łodygowe są ułożone naprzemiennie. Mają one blaszki liściowe w kształcie serca z ząbkowanym brzegiem.",
             "czesc": "liście",
             "zrodla": [
@@ -205,6 +270,16 @@
             ],
             "fakty": [
               "s1873"
+            ]
+          },
+          {
+            "tekst": "Ma liście na ogonkach, trójkątne, grubo ząbkowane, które po zgnieceniu wydzielają silny zapach czosnku.",
+            "czesc": "liście",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3476"
             ]
           },
           {
@@ -231,7 +306,7 @@
             "tekst": "Owoce — nagie, czworokątne strąki, wystające ukośnie do góry, o długości 2–8 cm i średnicy około 2 mm, z nasionami ułożonymi w jednym rzędzie.",
             "czesc": "owoce",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3301"
@@ -357,7 +432,7 @@
             "tekst": "Korzeń zbiera się jednak dopiero w pierwszym roku wzrostu. Później (w drugim roku) korzeń staje się zdrewniały i nie nadaje się do spożycia.",
             "czesc": "korzeń",
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s551"
@@ -392,10 +467,20 @@
             ]
           },
           {
+            "tekst": "Składniki aktywne: Zawiera esencję z siarką, która pod wpływem mirosyny (obecnej również w nasionach) wytwarza siarczan allilu.",
+            "czesc": "nasiona",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3398"
+            ]
+          },
+          {
             "tekst": "Nasiona zawierają 30% oleju tłustego, ale nie wykorzystuje się go.",
             "czesc": "nasiona",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3298"
@@ -415,7 +500,7 @@
             "tekst": "Trawa i korzenie zawierają glikozyd syningrynę (CA10HA16OA9NSA2K), z której powstaje 0,033–0,093 % ostrego olejku allilowego o zapachu czosnku.",
             "czesc": "ziele",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3302"
@@ -473,7 +558,7 @@
             "tekst": "Roślina ta jest tradycyjnie stosowana ze względu na swoje właściwości moczopędne, a także w leczeniu reumatyzmu, astmy i dny moczanowej. Świeżej roślinie przypisuje się również właściwości antyseptyczne, dlatego stosuje się ją w postaci okładów.",
             "czesc": null,
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3304"
@@ -483,17 +568,27 @@
             "tekst": "Roślina miododajna. Kwitnie w kwietniu i maju przez 30 dni.",
             "czesc": null,
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3300"
             ]
           },
           {
+            "tekst": "Roślina ta była dawniej stosowana w medycynie ludowej w leczeniu wielu różnych schorzeń, m.in. w przypadku zatkanego nosa oraz jako środek moczopędny.",
+            "czesc": null,
+            "zrodla": [
+              10
+            ],
+            "fakty": [
+              "s3472"
+            ]
+          },
+          {
             "tekst": "Tradycyjnie czosnek niedźwiedzi stosuje się w przypadku kaszlu, zapalenia oskrzeli, dolegliwości trawiennych oraz w celu gojenia ran. Zawarte w nim glikozydy oleju gorczycznego – przede wszystkim sinigrina – wykazują łagodne działanie przeciwbakteryjne. Saponiny wspomagają rozrzedzanie śluzu w drogach oddechowych",
             "czesc": null,
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s547"
@@ -523,7 +618,7 @@
             "tekst": "Rozgniecione nasiona były stosowane w medycynie ludowej jako miejscowy środek drażniący (zamiast plastrów musztardowych); roślinę tę stosowano również w leczeniu czyraków i oparzeń, w przypadku astmy oskrzelowej, szkorbutu, biegunki oraz jako środek przeciwrobaczy.",
             "czesc": "nasiona",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3299"
@@ -533,10 +628,38 @@
             "tekst": "W medycynie wojennej ubiegłego wieku stosowano ją w postaci roztworu alkoholowego do przemywania, a następnie w postaci okładów w celu dezynfekcji i przyspieszenia gojenia się ropnych owrzodzeń.",
             "czesc": "sok",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3305"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "medycyna_wschodu",
+        "tytul": "Medycyna chińska, kampo, ajurweda",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Został zalecany jako środek przeciwrobaczy przeciwko pasożytom jelitowym.",
+            "czesc": "nasiona",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3397"
+            ]
+          },
+          {
+            "tekst": "Działa moczopędnie, napotnie i zapobiega szkorbutowi.",
+            "czesc": "ziele",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3396"
             ]
           }
         ]
@@ -548,10 +671,20 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "W przeszłości wykorzystywano go do uzyskania żółtego barwnika",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3399"
+            ]
+          },
+          {
             "tekst": "Czosnek dziki (Alliaria petiolata) — podobno z całych roślin można uzyskać żółty barwnik lub bladozielony po zastosowaniu zaprawy żelazowej",
             "czesc": null,
             "zrodla": [
-              6
+              11
             ],
             "fakty": [
               "s544"
@@ -569,7 +702,7 @@
             "tekst": "Liście stosowano zewnętrznie w leczeniu oparzeń, ran ropnych i owrzodzeń — mają one działanie antyseptyczne.",
             "czesc": "liście",
             "zrodla": [
-              9
+              14
             ],
             "fakty": [
               "s2395"
@@ -634,10 +767,30 @@
             ]
           },
           {
+            "tekst": "W starożytności dodawano go do sosów, podobnie jak czosnek.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3400"
+            ]
+          },
+          {
+            "tekst": "Salukõdrik był stosowany jako zioło przyprawowe.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s4325"
+            ]
+          },
+          {
             "tekst": "Odkrycia stanowisk kuchennych sprzed 5000 lat wykazały, że czosnek niedźwiedzi był już wówczas stosowany jako przyprawa, a prawdopodobnie także jako zioło lecznicze. Jeszcze w czasach nowożytnych był cenioną rośliną przyprawową, zwłaszcza wśród ubogiej ludności",
             "czesc": null,
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s545"
@@ -667,7 +820,7 @@
             "tekst": "Nasiona tej rośliny w postaci fitolitów zidentyfikowano w osadach pokarmowych na prehistorycznej ceramice. Jest to pierwszy bezpośredni dowód na stosowanie przyprawy w kuchni europejskiej w okresie od 6 100 do 5 750 lat przed teraźniejszością (cal BP).",
             "czesc": "nasiona",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3303"
@@ -682,10 +835,20 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "W medycynie ludowej uważano ją za wiosenne zioło oczyszczające: miała „oczyszczać krew” – czyli działać moczopędnie – oraz wzmacniać organizm po zimie. Rolnicy podawali ją również zwierzętom hodowlanym, aby uodpornić je na choroby.",
+            "tekst": "Roślina ta stanowi roślinę żywicielską dla gąsienic motyla pomarańczowoskrzydłego i białoskrzydłego.",
             "czesc": null,
             "zrodla": [
               7
+            ],
+            "fakty": [
+              "s3471"
+            ]
+          },
+          {
+            "tekst": "W medycynie ludowej uważano ją za wiosenne zioło oczyszczające: miała „oczyszczać krew” – czyli działać moczopędnie – oraz wzmacniać organizm po zimie. Rolnicy podawali ją również zwierzętom hodowlanym, aby uodpornić je na choroby.",
+            "czesc": null,
+            "zrodla": [
+              12
             ],
             "fakty": [
               "s546"
@@ -738,6 +901,26 @@
             "fakty": [
               "s516"
             ]
+          },
+          {
+            "tekst": "Hiszpański: ajera, aliaria, alliaria, zioło czosnkowe, zioło o zapachu czosnku, liść gañán, zioło czosnkowe, zioło o zapachu czosnku, zioło pachnące czosnkiem, zancaraña​",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3401"
+            ]
+          },
+          {
+            "tekst": "Po potarciu liścia wydziela się zapach, który według niektórych przypomina cebulę, ale przez większość ludzi jest określany jako zapach czosnku.",
+            "czesc": "liście",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3467"
+            ]
           }
         ]
       },
@@ -768,10 +951,20 @@
             ]
           },
           {
+            "tekst": "Jest podobna do trawy głodowej (Cardaria draba).",
+            "czesc": null,
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3478"
+            ]
+          },
+          {
             "tekst": "Zjadają ją kozy i bydło. Konie, owce i świnie jej nie jedzą.",
             "czesc": null,
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3296"
@@ -781,7 +974,7 @@
             "tekst": "Z powodu obecności oleju allilowego w trawie, którą jedzą krowy, mleko nabiera czosnkowego zapachu, czerwono-żółtego koloru oraz ostrego, gryzącego posmaku.",
             "czesc": null,
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3297"
@@ -791,7 +984,7 @@
             "tekst": "W większych ilościach czosnek niedźwiedzi, ze względu na zawarte w nim olejki gorczyczne, może powodować podrażnienia żołądka u osób wrażliwych",
             "czesc": null,
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s548"
@@ -839,7 +1032,7 @@
             "tekst": "Od marca należy utrzymywać glebę stale wilgotną. Podczas długich okresów suszy rośliny należy podlewać.",
             "czesc": null,
             "zrodla": [
-              8
+              13
             ],
             "fakty": [
               "s659"
@@ -904,10 +1097,30 @@
             ]
           },
           {
+            "tekst": "Kwiaty są intensywnie odwiedzane przez pszczoły, mimo to zazwyczaj dochodzi do samozapylenia.",
+            "czesc": null,
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3470"
+            ]
+          },
+          {
+            "tekst": "Tam, gdzie się zadomawia, z łatwością wypiera gatunki rodzime, takie jak Claytonia virginica, Asarum canadense, Sanguinaria canadensis oraz wiele gatunków z rodzajów Trillium i Cardamine, co z kolei ma wpływ na wiele gatunków motyli, ponieważ zanikają ich rośliny żywicielskie.",
+            "czesc": null,
+            "zrodla": [
+              10
+            ],
+            "fakty": [
+              "s3474"
+            ]
+          },
+          {
             "tekst": "Jego korzenie mają smak zbliżony do rzodkiewki i również nadają się do spożycia.",
             "czesc": "korzeń",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3307"
@@ -917,7 +1130,7 @@
             "tekst": "Z jej korzeni wydziela się substancja, dzięki której odstrasza inne rośliny.",
             "czesc": "korzeń",
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s550"
@@ -962,6 +1175,16 @@
             "fakty": [
               "s354"
             ]
+          },
+          {
+            "tekst": "To delikatne zioło można spożywać jako sałatę.",
+            "czesc": "ziele",
+            "zrodla": [
+              10
+            ],
+            "fakty": [
+              "s3473"
+            ]
           }
         ]
       }
@@ -971,6 +1194,7 @@
         "s505",
         "s515",
         "s2391",
+        "s3469",
         "s551",
         "s510",
         "s646",
@@ -980,14 +1204,18 @@
       "kwiaty": [
         "s353",
         "s1874",
+        "s3468",
+        "s3477",
         "s520"
       ],
       "liście": [
         "s352",
         "s1873",
+        "s3476",
         "s2395",
         "s513",
-        "s2393"
+        "s2393",
+        "s3467"
       ],
       "owoce": [
         "s1880",
@@ -997,9 +1225,11 @@
       ],
       "nasiona": [
         "s511",
+        "s3398",
         "s3298",
         "s519",
         "s3299",
+        "s3397",
         "s2392",
         "s3303",
         "s355",
@@ -1008,9 +1238,11 @@
       "ziele": [
         "s342",
         "s3302",
+        "s3396",
         "s344",
         "s644",
-        "s354"
+        "s354",
+        "s3473"
       ],
       "sok": [
         "s3305"
@@ -1952,12 +2184,228 @@
           "url": "https://fr.wikipedia.org/wiki/Alliaire_officinale"
         },
         "cytat": "Ses racines possèdent un goût proche du radis et sont également consommables."
+      },
+      {
+        "id": "s3396",
+        "sekcja": "medycyna_wschodu",
+        "czesc": "ziele",
+        "tekst": "Działa moczopędnie, napotnie i zapobiega szkorbutowi.",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Alliaria petiolata",
+          "url": "https://es.wikipedia.org/wiki/Alliaria_petiolata"
+        },
+        "cytat": "Diurético, sudorífico y contra el escorbuto."
+      },
+      {
+        "id": "s3397",
+        "sekcja": "medycyna_wschodu",
+        "czesc": "nasiona",
+        "tekst": "Został zalecany jako środek przeciwrobaczy przeciwko pasożytom jelitowym.",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Alliaria petiolata",
+          "url": "https://es.wikipedia.org/wiki/Alliaria_petiolata"
+        },
+        "cytat": "Se ha recomendado como vermífugo contra los parásitos intestinales."
+      },
+      {
+        "id": "s3398",
+        "sekcja": "sklad",
+        "czesc": "nasiona",
+        "tekst": "Składniki aktywne: Zawiera esencję z siarką, która pod wpływem mirosyny (obecnej również w nasionach) wytwarza siarczan allilu.",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Alliaria petiolata",
+          "url": "https://es.wikipedia.org/wiki/Alliaria_petiolata"
+        },
+        "cytat": "Principios activos: Contiene esencia con azufre que con la acción de la mirosina (presente también en las semillas), produce sulfato de alila."
+      },
+      {
+        "id": "s3399",
+        "sekcja": "barwienie",
+        "czesc": null,
+        "tekst": "W przeszłości wykorzystywano go do uzyskania żółtego barwnika",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Alliaria petiolata",
+          "url": "https://es.wikipedia.org/wiki/Alliaria_petiolata"
+        },
+        "cytat": "Antiguamente se usó para obtener un tinte amarillo"
+      },
+      {
+        "id": "s3400",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "W starożytności dodawano go do sosów, podobnie jak czosnek.",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Alliaria petiolata",
+          "url": "https://es.wikipedia.org/wiki/Alliaria_petiolata"
+        },
+        "cytat": "En la antigüedad se preparaba en salsas al igual que el ajo."
+      },
+      {
+        "id": "s3401",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Hiszpański: ajera, aliaria, alliaria, zioło czosnkowe, zioło o zapachu czosnku, liść gañán, zioło czosnkowe, zioło o zapachu czosnku, zioło pachnące czosnkiem, zancaraña​",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Alliaria petiolata",
+          "url": "https://es.wikipedia.org/wiki/Alliaria_petiolata"
+        },
+        "cytat": "Castellano: ajera, aliaria, alliaria, hierba ajera, hierba de ajo, hierba del ajo, hoja del gañán, yerba de ajo, yerba del ajo, yerba que huele a ajos, zancaraña​"
+      },
+      {
+        "id": "s3467",
+        "sekcja": "nazwy_ludowe",
+        "czesc": "liście",
+        "tekst": "Po potarciu liścia wydziela się zapach, który według niektórych przypomina cebulę, ale przez większość ludzi jest określany jako zapach czosnku.",
+        "jezyk": "nl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (nl): Look-zonder-look",
+          "url": "https://nl.wikipedia.org/wiki/Look-zonder-look"
+        },
+        "cytat": "Na het wrijven van een blad komt er een geur vrij die volgens sommigen op uien lijkt, maar door de meeste mensen als knoflook wordt aangeduid."
+      },
+      {
+        "id": "s3468",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "W przypadku czosnku bez czosnku płatki korony są dwa razy dłuższe niż płatki kielicha.",
+        "jezyk": "nl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (nl): Look-zonder-look",
+          "url": "https://nl.wikipedia.org/wiki/Look-zonder-look"
+        },
+        "cytat": "Bij look-zonder-look zijn de kroonbladeren tweemaal zo lang als de kelkbladeren."
+      },
+      {
+        "id": "s3469",
+        "sekcja": "opis",
+        "czesc": "korzeń",
+        "tekst": "Roślina ma niemal biały korzeń palowy z kilkoma korzeniami bocznymi i dodatkowymi. Okres kwitnienia trwa od kwietnia do czerwca.",
+        "jezyk": "nl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (nl): Look-zonder-look",
+          "url": "https://nl.wikipedia.org/wiki/Look-zonder-look"
+        },
+        "cytat": "De plant heeft een nagenoeg witte penwortel met enkele zijwortels en nevenwortels.De bloeitijd is van april tot juni."
+      },
+      {
+        "id": "s3470",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Kwiaty są intensywnie odwiedzane przez pszczoły, mimo to zazwyczaj dochodzi do samozapylenia.",
+        "jezyk": "nl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (nl): Look-zonder-look",
+          "url": "https://nl.wikipedia.org/wiki/Look-zonder-look"
+        },
+        "cytat": "De bloemen worden door bijen intensief bezocht, desondanks is er meestal sprake van zelfbestuiving."
+      },
+      {
+        "id": "s3471",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "Roślina ta stanowi roślinę żywicielską dla gąsienic motyla pomarańczowoskrzydłego i białoskrzydłego.",
+        "jezyk": "nl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (nl): Look-zonder-look",
+          "url": "https://nl.wikipedia.org/wiki/Look-zonder-look"
+        },
+        "cytat": "De plant is een waardplant van de rups van het oranjetipje en het klein geaderd witje."
+      },
+      {
+        "id": "s3472",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": null,
+        "tekst": "Roślina ta była dawniej stosowana w medycynie ludowej w leczeniu wielu różnych schorzeń, m.in. w przypadku zatkanego nosa oraz jako środek moczopędny.",
+        "jezyk": "sv",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sv): Löktrav",
+          "url": "https://sv.wikipedia.org/wiki/L%C3%B6ktrav"
+        },
+        "cytat": "Växten användes förr i folkmedicinen för en mängd olika sjukdomar, såsom mot andtäppa och som urindrivande medel."
+      },
+      {
+        "id": "s3473",
+        "sekcja": "ciekawostki",
+        "czesc": "ziele",
+        "tekst": "To delikatne zioło można spożywać jako sałatę.",
+        "jezyk": "sv",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sv): Löktrav",
+          "url": "https://sv.wikipedia.org/wiki/L%C3%B6ktrav"
+        },
+        "cytat": "Den späda örten kan ätas som grönsallat."
+      },
+      {
+        "id": "s3474",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Tam, gdzie się zadomawia, z łatwością wypiera gatunki rodzime, takie jak Claytonia virginica, Asarum canadense, Sanguinaria canadensis oraz wiele gatunków z rodzajów Trillium i Cardamine, co z kolei ma wpływ na wiele gatunków motyli, ponieważ zanikają ich rośliny żywicielskie.",
+        "jezyk": "sv",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sv): Löktrav",
+          "url": "https://sv.wikipedia.org/wiki/L%C3%B6ktrav"
+        },
+        "cytat": "Där den etablerar sig slås inhemska arter som Claytonia virginica, Asarum canadense, Sanguinaria canadensis samt flera Trillium- och Cardamine-arter lätt ut, vilket i sin tur leder till att flera fjärilsarter påverkas då deras värdväxter fö"
+      },
+      {
+        "id": "s3476",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Ma liście na ogonkach, trójkątne, grubo ząbkowane, które po zgnieceniu wydzielają silny zapach czosnku.",
+        "jezyk": "pt",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pt): Erva-alheira",
+          "url": "https://pt.wikipedia.org/wiki/Erva-alheira"
+        },
+        "cytat": "Tem folhas pecioladas, com forma triangular, grosseiramente dentadas e que libertam um cheiro forte a alho quando são esmagadas."
+      },
+      {
+        "id": "s3477",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Kwiaty, białe i zebrane w kwiatostany, które wydłużają się w miarę więdnięcia najstarszych, mają cztery płatki ułożone na krzyż na końcach łodyg.",
+        "jezyk": "pt",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pt): Erva-alheira",
+          "url": "https://pt.wikipedia.org/wiki/Erva-alheira"
+        },
+        "cytat": "As flores, brancas e dispostas em corimbos que se vão alongando à medida que as mais antigas murcham, têm quatro pétalas dispostas em cruz na extremidade dos caules."
+      },
+      {
+        "id": "s3478",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "Jest podobna do trawy głodowej (Cardaria draba).",
+        "jezyk": "pt",
+        "zrodlo": {
+          "nazwa": "Wikipedia (pt): Erva-alheira",
+          "url": "https://pt.wikipedia.org/wiki/Erva-alheira"
+        },
+        "cytat": "É semelhante à erva-fome (Cardaria draba)."
+      },
+      {
+        "id": "s4325",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Salukõdrik był stosowany jako zioło przyprawowe.",
+        "jezyk": "et",
+        "zrodlo": {
+          "nazwa": "Wikipedia (et): Salukõdrik",
+          "url": "https://et.wikipedia.org/wiki/Saluk%C3%B5drik"
+        },
+        "cytat": "Salukõdrikut on kasutatud maitsetaimena."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-20",
+    "zaktualizowano": "2026-12-23",
     "pola": {
       "identyfikacja.cechy_kluczowe": {
         "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
@@ -1973,6 +2421,87 @@
               "s1867"
             ]
           },
+          {
+            "tekst": "Czosnek niedźwiedzi to dwu- lub wieloletnia roślina zielna, osiągająca wysokość od 20 do 100 centymetrów. Posiada długi korzeń palowy. Łodyga jest lekko czworokątna",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s351"
+            ]
+          },
+          {
+            "tekst": "Na ubogich stanowiskach znaleziono jednak owocujące rośliny o wysokości zaledwie 5 centymetrów, co stanowi dobry przykład zakresu adaptacji tego gatunku.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s1879"
+            ]
+          },
+          {
+            "tekst": "Gdy strąk osiągnie pełną dojrzałość, obie klapki owocu stopniowo pękają od dołu do góry, a następnie ostatecznie odpadają. Nasiona nie są jednak jeszcze rozrzucane. Są one przymocowane krótkimi szypułkami do przegrody strąka.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s1880"
+            ]
+          },
+          {
+            "tekst": "Owocem jest wyprostowana, smukła, czworokątna torebka o długości 4–5,5 cm, zwana łupiną, … zawierająca dwa rzędy małych, błyszczących, czarnych nasion, które uwalniają się, gdy łupina pęka.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s350"
+            ]
+          },
+          {
+            "tekst": "Owoce — nagie, czworokątne strąki, wystające ukośnie do góry, o długości 2–8 cm i średnicy około 2 mm, z nasionami ułożonymi w jednym rzędzie.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3301"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "13383d3b921b206f"
+      },
+      "czesci_rosliny.nasiona.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Nasiona (nowa część z sieci): Opis surowca",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Nasiona są silnie pomarszczone, szorstkie, brunatne do czarnych, długości od 2 do 4,5 mm i szerokości ok. 1 mm.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s1868"
+            ]
+          },
+          {
+            "tekst": "Nasiona zawierają 30% oleju tłustego, ale nie wykorzystuje się go.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3298"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "29fb3c59c1030c27"
+      },
+      "czesci_rosliny.liście.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Opis surowca",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
           {
             "tekst": "W pierwszym roku wzrostu rośliny tworzą kępy okrągłych, lekko pomarszczonych liści, które po zgnieceniu pachną czosnkiem.",
             "zrodla": [
@@ -2001,158 +2530,17 @@
             ]
           },
           {
-            "tekst": "Gdy strąk osiągnie pełną dojrzałość, obie klapki owocu stopniowo pękają od dołu do góry, a następnie ostatecznie odpadają. Nasiona nie są jednak jeszcze rozrzucane. Są one przymocowane krótkimi szypułkami do przegrody strąka.",
+            "tekst": "Ma liście na ogonkach, trójkątne, grubo ząbkowane, które po zgnieceniu wydzielają silny zapach czosnku.",
             "zrodla": [
-              2
+              8
             ],
             "fakty": [
-              "s1880"
-            ]
-          },
-          {
-            "tekst": "Owocem jest wyprostowana, smukła, czworokątna torebka o długości 4–5,5 cm, zwana łupiną, … zawierająca dwa rzędy małych, błyszczących, czarnych nasion, które uwalniają się, gdy łupina pęka.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s350"
-            ]
-          },
-          {
-            "tekst": "Owoce — nagie, czworokątne strąki, wystające ukośnie do góry, o długości 2–8 cm i średnicy około 2 mm, z nasionami ułożonymi w jednym rzędzie.",
-            "zrodla": [
-              5
-            ],
-            "fakty": [
-              "s3301"
+              "s3476"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "d08d968bf7cf9942"
-      },
-      "czesci_rosliny.nasiona.opis_botaniczny": {
-        "tytul": "Surowce i zbiory - Nasiona (nowa część z sieci): Opis surowca",
-        "typ": "tekst",
-        "oryginal": null,
-        "tresc": [
-          {
-            "tekst": "Nasiona są silnie pomarszczone, szorstkie, brunatne do czarnych, długości od 2 do 4,5 mm i szerokości ok. 1 mm.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s1868"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "aed47458055b0b81"
-      },
-      "opis": {
-        "tytul": "Opis - Opis ogólny",
-        "typ": "tekst",
-        "oryginal": "Owoc to wydłużona, czterostronna torebka (silika) o długości 4–5,5 cm, w której znajdują się dwa rzędy czarnych nasion uwalnianych po rozpadzie torebki.",
-        "tresc": [
-          {
-            "tekst": "Owoc to wydłużona, czterostronna torebka (silika) o długości 4–5,5 cm, w której znajdują się dwa rzędy czarnych nasion uwalnianych po rozpadzie torebki.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Czosnek niedźwiedzi to dwu- lub wieloletnia roślina zielna, osiągająca wysokość od 20 do 100 centymetrów. Posiada długi korzeń palowy. Łodyga jest lekko czworokątna",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s351"
-            ]
-          },
-          {
-            "tekst": "W Polsce gatunek jest pospolity niemal na całym obszarze, rzadziej spotykany jest tylko w północno-wschodniej części kraju i w łódzkim.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s503"
-            ]
-          },
-          {
-            "tekst": "Występuje naturalnie w Europie, zachodniej i środkowej Azji, północno-zachodniej Afryce, Maroku, na Półwyspie Iberyjskim i na Wyspach Brytyjskich, na północy sięgając aż do północnej Skandynawii, a na wschodzie – do północnego Pakistanu i Xinjiangu w zachodnich Chinach.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s345"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "c7d62655d1b556ec"
-      },
-      "wymagania.stanowisko": {
-        "tytul": "Natura i siedlisko - Stanowisko",
-        "typ": "tekst",
-        "oryginal": null,
-        "tresc": [
-          {
-            "tekst": "Na ubogich stanowiskach znaleziono jednak owocujące rośliny o wysokości zaledwie 5 centymetrów, co stanowi dobry przykład zakresu adaptacji tego gatunku.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s1879"
-            ]
-          },
-          {
-            "tekst": "W Polsce jest to gatunek pospolity. (...) zasiedla głównie lasy liściaste, w których występuje zwykle na glebach żyznych i próchnicznych.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s341"
-            ]
-          },
-          {
-            "tekst": "W górach rośnie tylko w niższych położeniach; w Tatrach tylko w Dolinie Kościeliskiej, najwyżej sięga ok. 1100 m n.p.m. w Bieszczadach Zachodnich.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s1869"
-            ]
-          },
-          {
-            "tekst": "Właściwie jest to gatunek roślin występujący w lasach liściastych, ale szczególnie dobrze rośnie w zaroślach i żywopłotach, a także przy murach i na poboczach dróg, w ogrodach oraz na terenach porośniętych roślinnością ruderalną... Podobnie jak te rośliny, preferuje świeże, bogate w azot gleby gliniaste.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s356",
-              "s543"
-            ]
-          },
-          {
-            "tekst": "Często występuje tam w sąsiedztwie pokrzyw. [...] Może również rosnąć epifitycznie w rozgałęzieniach drzew.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s1881"
-            ]
-          },
-          {
-            "tekst": "W Alpach Allgäu w Bawarii, w pobliżu Scheuen-Alpe, na południowy wschód od Balderschwang, wznosi się ona na wysokość do 1080 metrów nad poziomem morza. W kantonie Valais osiąga nawet 1800 metrów.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s1882"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "f9ef45ff1f380456"
+        "wejscie": "1146b0377d00a43f"
       },
       "czesci_rosliny.korzeń.opis_botaniczny": {
         "tytul": "Surowce i zbiory - Korzeń (nowa część z sieci): Opis surowca",
@@ -2177,10 +2565,28 @@
               "s515",
               "s2391"
             ]
+          },
+          {
+            "tekst": "Roślina ma niemal biały korzeń palowy z kilkoma korzeniami bocznymi i dodatkowymi. Okres kwitnienia trwa od kwietnia do czerwca.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3469"
+            ]
+          },
+          {
+            "tekst": "Jego korzenie mają smak zbliżony do rzodkiewki i również nadają się do spożycia.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3307"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "196b2c0375612874"
+        "wejscie": "180de8148883266d"
       },
       "czesci_rosliny.kwiaty.opis_botaniczny": {
         "tytul": "Surowce i zbiory - Kwiaty (nowa część z sieci): Opis surowca",
@@ -2204,37 +2610,109 @@
             "fakty": [
               "s1874"
             ]
+          },
+          {
+            "tekst": "W przypadku czosnku bez czosnku płatki korony są dwa razy dłuższe niż płatki kielicha.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3468"
+            ]
+          },
+          {
+            "tekst": "Kwiaty, białe i zebrane w kwiatostany, które wydłużają się w miarę więdnięcia najstarszych, mają cztery płatki ułożone na krzyż na końcach łodyg.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3477"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "0398b4aacf247209"
+        "wejscie": "72a2041ab81545cf"
       },
-      "zastosowanie.ogrodowe": {
-        "tytul": "Praktyczne zastosowanie - Ogród",
+      "wymagania.stanowisko": {
+        "tytul": "Natura i siedlisko - Stanowisko",
         "typ": "tekst",
         "oryginal": null,
         "tresc": [
           {
-            "tekst": "Kiełkowanie następuje wiosną, głównie w marcu i kwietniu, po opadach i w czasie ociepleń. Część siewek pojawia się także po intensywnych opadach w maju i na początku czerwca.",
+            "tekst": "W Polsce jest to gatunek pospolity. (...) zasiedla głównie lasy liściaste, w których występuje zwykle na glebach żyznych i próchnicznych.",
             "zrodla": [
               1
             ],
             "fakty": [
-              "s1872"
+              "s341"
             ]
           },
           {
-            "tekst": "Rozmnażanie wegetatywne odbywa się za pomocą podziemnych rozłogów i odrostów korzeniowych. [...] Oprócz zapylenia krzyżowego czosnek niedźwiedzi może również zapylać się samodzielnie.",
+            "tekst": "W Polsce gatunek jest pospolity niemal na całym obszarze, rzadziej spotykany jest tylko w północno-wschodniej części kraju i w łódzkim.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s503"
+            ]
+          },
+          {
+            "tekst": "W górach rośnie tylko w niższych położeniach; w Tatrach tylko w Dolinie Kościeliskiej, najwyżej sięga ok. 1100 m n.p.m. w Bieszczadach Zachodnich.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s1869"
+            ]
+          },
+          {
+            "tekst": "W rzeczywistości jest to gatunek roślin występujący w lasach liściastych, ale szczególnie dobrze rozwija się w zaroślach i żywopłotach, a także przy murach i na poboczach dróg, w ogrodach oraz na terenach porośniętych roślinnością ruderalną.",
             "zrodla": [
               2
             ],
             "fakty": [
-              "s1884"
+              "s543"
+            ]
+          },
+          {
+            "tekst": "Często występuje tam w sąsiedztwie pokrzyw. [...] Może również rosnąć epifitycznie w rozgałęzieniach drzew.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s1881"
+            ]
+          },
+          {
+            "tekst": "W Alpach Allgäu w Bawarii, w pobliżu Scheuen-Alpe, na południowy wschód od Balderschwang, wznosi się ona na wysokość do 1080 metrów nad poziomem morza. W kantonie Valais osiąga nawet 1800 metrów.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s1882"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "273ce020dbe574a0"
+        "wejscie": "27d04095ecc59391"
+      },
+      "wymagania.gleba": {
+        "tytul": "Natura i siedlisko - Gleba",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Właściwie jest to gatunek roślin występujący w lasach liściastych, ale szczególnie dobrze rośnie w zaroślach i żywopłotach, a także przy murach i na poboczach dróg, w ogrodach oraz na terenach porośniętych roślinnością ruderalną... Podobnie jak te rośliny, preferuje świeże, bogate w azot gleby gliniaste.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s356"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "eb6d38dbc10db870"
       },
       "ciekawostki": {
         "tytul": "Wiedza tajemna - Ciekawostki",
@@ -2283,8 +2761,7 @@
               3
             ],
             "fakty": [
-              "s348",
-              "s2393"
+              "s348"
             ]
           },
           {
@@ -2297,9 +2774,27 @@
             ]
           },
           {
+            "tekst": "W starożytności dodawano go do sosów, podobnie jak czosnek.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3400"
+            ]
+          },
+          {
+            "tekst": "Salukõdrik był stosowany jako zioło przyprawowe.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s4325"
+            ]
+          },
+          {
             "tekst": "Odkrycia stanowisk kuchennych sprzed 5000 lat wykazały, że czosnek niedźwiedzi był już wówczas stosowany jako przyprawa, a prawdopodobnie także jako zioło lecznicze. Jeszcze w czasach nowożytnych był cenioną rośliną przyprawową, zwłaszcza wśród ubogiej ludności",
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s545"
@@ -2326,19 +2821,10 @@
           {
             "tekst": "Nasiona tej rośliny w postaci fitolitów zidentyfikowano w osadach pokarmowych na prehistorycznej ceramice. Jest to pierwszy bezpośredni dowód na stosowanie przyprawy w kuchni europejskiej w okresie od 6 100 do 5 750 lat przed teraźniejszością (cal BP).",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3303"
-            ]
-          },
-          {
-            "tekst": "W medycynie ludowej uważano ją za wiosenne zioło oczyszczające: miała „oczyszczać krew” – czyli działać moczopędnie – oraz wzmacniać organizm po zimie. Rolnicy podawali ją również zwierzętom hodowlanym, aby uodpornić je na choroby.",
-            "zrodla": [
-              7
-            ],
-            "fakty": [
-              "s546"
             ]
           },
           {
@@ -2369,6 +2855,33 @@
             ]
           },
           {
+            "tekst": "Hiszpański: ajera, aliaria, alliaria, zioło czosnkowe, zioło o zapachu czosnku, liść gañán, zioło czosnkowe, zioło o zapachu czosnku, zioło pachnące czosnkiem, zancaraña​",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3401"
+            ]
+          },
+          {
+            "tekst": "Po potarciu liścia wydziela się zapach, który według niektórych przypomina cebulę, ale przez większość ludzi jest określany jako zapach czosnku.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3467"
+            ]
+          },
+          {
+            "tekst": "Jest podobna do trawy głodowej (Cardaria draba).",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3478"
+            ]
+          },
+          {
             "tekst": "Nasiona tego gatunku tworzą w glebie trwały bank nasion zachowując zdolność do kiełkowania przez co najmniej 13 lat.",
             "zrodla": [
               1
@@ -2378,12 +2891,57 @@
             ]
           },
           {
+            "tekst": "Rozmnażanie wegetatywne odbywa się za pomocą podziemnych rozłogów i odrostów korzeniowych. [...] Oprócz zapylenia krzyżowego czosnek niedźwiedzi może również zapylać się samodzielnie.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s1884"
+            ]
+          },
+          {
+            "tekst": "Motyl dzienny Pararge aegeria chętnie żeruje na nektarze czosnku niedźwiedziego. Roślina ta służy również motylowi Anthocharis cardamines jako źródło nektaru, a jednocześnie – obok szczawiu łąkowego – stanowi pożywienie dla jego gąsienic. Jako roślinę pokarmową wykorzystuje ją również silnie zagrożony motyl mącznik",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s1886"
+            ]
+          },
+          {
             "tekst": "Obecnie stała się ona uporczywą rośliną inwazyjną na terenie północnych Stanów Zjednoczonych, zwłaszcza ze względu na to, że pojawia się wiosną wcześniej niż wiele gatunków rodzimych, często w podszyciu lasu.",
             "zrodla": [
               3
             ],
             "fakty": [
               "s1724"
+            ]
+          },
+          {
+            "tekst": "Kwiaty są intensywnie odwiedzane przez pszczoły, mimo to zazwyczaj dochodzi do samozapylenia.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3470"
+            ]
+          },
+          {
+            "tekst": "Tam, gdzie się zadomawia, z łatwością wypiera gatunki rodzime, takie jak Claytonia virginica, Asarum canadense, Sanguinaria canadensis oraz wiele gatunków z rodzajów Trillium i Cardamine, co z kolei ma wpływ na wiele gatunków motyli, ponieważ zanikają ich rośliny żywicielskie.",
+            "zrodla": [
+              10
+            ],
+            "fakty": [
+              "s3474"
+            ]
+          },
+          {
+            "tekst": "Z jej korzeni wydziela się substancja, dzięki której odstrasza inne rośliny.",
+            "zrodla": [
+              12
+            ],
+            "fakty": [
+              "s550"
             ]
           },
           {
@@ -2403,10 +2961,60 @@
             "fakty": [
               "s1885"
             ]
+          },
+          {
+            "tekst": "W czerwcu jasnozieloną gąsienicę motyla pomarańczowoskrzydłego (Anthocharis cardamines) można spotkać żerującą na długich zielonych strąkach nasiennych, od których trudno ją odróżnić.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s1875"
+            ]
+          },
+          {
+            "tekst": "Substancje roślinne wywierają działanie allelopatyczne na wzrost grzybów mikoryzowych, hamując go lub całkowicie go uniemożliwiając. Ponieważ z kolei wiele sadzonek drzew jest uzależnionych od tych grzybów, czosnek niedźwiedzi pośrednio zapobiega pojawianiu się drzew i krzewów w swoim bezpośrednim otoczeniu.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s354"
+            ]
+          },
+          {
+            "tekst": "To delikatne zioło można spożywać jako sałatę.",
+            "zrodla": [
+              10
+            ],
+            "fakty": [
+              "s3473"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "05db8f5741c61efd"
+        "wejscie": "07b73189cbed2242"
+      },
+      "opis": {
+        "tytul": "Opis - Opis ogólny",
+        "typ": "tekst",
+        "oryginal": "Owoc to wydłużona, czterostronna torebka (silika) o długości 4–5,5 cm, w której znajdują się dwa rzędy czarnych nasion uwalnianych po rozpadzie torebki.",
+        "tresc": [
+          {
+            "tekst": "Owoc to wydłużona, czterostronna torebka (silika) o długości 4–5,5 cm, w której znajdują się dwa rzędy czarnych nasion uwalnianych po rozpadzie torebki.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Występuje naturalnie w Europie, zachodniej i środkowej Azji, północno-zachodniej Afryce, Maroku, na Półwyspie Iberyjskim i na Wyspach Brytyjskich, na północy sięgając aż do północnej Skandynawii, a na wschodzie – do północnego Pakistanu i Xinjiangu w zachodnich Chinach.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s345"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "5dad8c8ec20cc993"
       },
       "czesci_rosliny.korzeń.czas_zbioru": {
         "tytul": "Surowce i zbiory - Korzeń (nowa część z sieci): Zbiór",
@@ -2416,7 +3024,7 @@
           {
             "tekst": "Korzeń zbiera się jednak dopiero w pierwszym roku wzrostu. Później (w drugim roku) korzeń staje się zdrewniały i nie nadaje się do spożycia.",
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s551"
@@ -2459,17 +3067,17 @@
             ]
           },
           {
-            "tekst": "Nasiona zawierają 30% oleju tłustego, ale nie wykorzystuje się go.",
+            "tekst": "Składniki aktywne: Zawiera esencję z siarką, która pod wpływem mirosyny (obecnej również w nasionach) wytwarza siarczan allilu.",
             "zrodla": [
-              5
+              4
             ],
             "fakty": [
-              "s3298"
+              "s3398"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "0049328c0380c04f"
+        "wejscie": "85c61aca380e1961"
       },
       "czesci_rosliny.ziele.skladniki_aktywne": {
         "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Substancje czynne",
@@ -2488,7 +3096,7 @@
           {
             "tekst": "Trawa i korzenie zawierają glikozyd syningrynę (CA10HA16OA9NSA2K), z której powstaje 0,033–0,093 % ostrego olejku allilowego o zapachu czosnku.",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3302"
@@ -2526,34 +3134,52 @@
           {
             "tekst": "Roślina ta jest tradycyjnie stosowana ze względu na swoje właściwości moczopędne, a także w leczeniu reumatyzmu, astmy i dny moczanowej. Świeżej roślinie przypisuje się również właściwości antyseptyczne, dlatego stosuje się ją w postaci okładów.",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3304"
             ]
           },
           {
+            "tekst": "Roślina ta była dawniej stosowana w medycynie ludowej w leczeniu wielu różnych schorzeń, m.in. w przypadku zatkanego nosa oraz jako środek moczopędny.",
+            "zrodla": [
+              10
+            ],
+            "fakty": [
+              "s3472"
+            ]
+          },
+          {
             "tekst": "Tradycyjnie czosnek niedźwiedzi stosuje się w przypadku kaszlu, zapalenia oskrzeli, dolegliwości trawiennych oraz w celu gojenia ran. Zawarte w nim glikozydy oleju gorczycznego – przede wszystkim sinigrina – wykazują łagodne działanie przeciwbakteryjne. Saponiny wspomagają rozrzedzanie śluzu w drogach oddechowych",
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s547"
             ]
+          },
+          {
+            "tekst": "W medycynie ludowej uważano ją za wiosenne zioło oczyszczające: miała „oczyszczać krew” – czyli działać moczopędnie – oraz wzmacniać organizm po zimie. Rolnicy podawali ją również zwierzętom hodowlanym, aby uodpornić je na choroby.",
+            "zrodla": [
+              12
+            ],
+            "fakty": [
+              "s546"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "9ead0081c736066e"
+        "wejscie": "6d7c8eb5af9c0687"
       },
-      "permakultura.funkcje": {
-        "tytul": "Cykl życia i ekosystem - Permakultura - funkcje",
-        "typ": "lista",
+      "zastosowanie.ogrodowe": {
+        "tytul": "Praktyczne zastosowanie - Ogród",
+        "typ": "tekst",
         "oryginal": null,
         "tresc": [
           {
             "tekst": "Roślina miododajna. Kwitnie w kwietniu i maju przez 30 dni.",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3300"
@@ -2569,53 +3195,17 @@
             ]
           },
           {
-            "tekst": "Jest to jeden z nielicznych inwazyjnych gatunków roślin zielnych, które potrafią zdominować runo lasów północnoamerykańskich, co spowodowało zmniejszenie różnorodności biologicznej na wielu obszarach.",
+            "tekst": "Od marca należy utrzymywać glebę stale wilgotną. Podczas długich okresów suszy rośliny należy podlewać.",
             "zrodla": [
-              3
+              13
             ],
             "fakty": [
-              "s646"
-            ]
-          },
-          {
-            "tekst": "Motyl dzienny Pararge aegeria chętnie żeruje na nektarze czosnku niedźwiedziego. Roślina ta służy również motylowi Anthocharis cardamines jako źródło nektaru, a jednocześnie – obok szczawiu łąkowego – stanowi pożywienie dla jego gąsienic. Jako roślinę pokarmową wykorzystuje ją również silnie zagrożony motyl mącznik",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s1886"
-            ]
-          },
-          {
-            "tekst": "Z jej korzeni wydziela się substancja, dzięki której odstrasza inne rośliny.",
-            "zrodla": [
-              7
-            ],
-            "fakty": [
-              "s550"
-            ]
-          },
-          {
-            "tekst": "W czerwcu jasnozieloną gąsienicę motyla pomarańczowoskrzydłego (Anthocharis cardamines) można spotkać żerującą na długich zielonych strąkach nasiennych, od których trudno ją odróżnić.",
-            "zrodla": [
-              3
-            ],
-            "fakty": [
-              "s1875"
-            ]
-          },
-          {
-            "tekst": "Substancje roślinne wywierają działanie allelopatyczne na wzrost grzybów mikoryzowych, hamując go lub całkowicie go uniemożliwiając. Ponieważ z kolei wiele sadzonek drzew jest uzależnionych od tych grzybów, czosnek niedźwiedzi pośrednio zapobiega pojawianiu się drzew i krzewów w swoim bezpośrednim otoczeniu.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s354"
+              "s659"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "397e007a712eca09"
+        "wejscie": "992d4b3bdb5b5a9c"
       },
       "czesci_rosliny.kwiaty.wlasciwości": {
         "tytul": "Surowce i zbiory - Kwiaty (nowa część z sieci): Działanie",
@@ -2652,15 +3242,24 @@
           {
             "tekst": "Rozgniecione nasiona były stosowane w medycynie ludowej jako miejscowy środek drażniący (zamiast plastrów musztardowych); roślinę tę stosowano również w leczeniu czyraków i oparzeń, w przypadku astmy oskrzelowej, szkorbutu, biegunki oraz jako środek przeciwrobaczy.",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3299"
             ]
+          },
+          {
+            "tekst": "Został zalecany jako środek przeciwrobaczy przeciwko pasożytom jelitowym.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3397"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "f455d4ed2bef40cd"
+        "wejscie": "1c6d3114c808ee6a"
       },
       "czesci_rosliny.sok.wlasciwości": {
         "tytul": "Surowce i zbiory - Sok (nowa część z sieci): Działanie",
@@ -2670,7 +3269,7 @@
           {
             "tekst": "W medycynie wojennej ubiegłego wieku stosowano ją w postaci roztworu alkoholowego do przemywania, a następnie w postaci okładów w celu dezynfekcji i przyspieszenia gojenia się ropnych owrzodzeń.",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3305"
@@ -2680,15 +3279,42 @@
         "model": "bez LLM",
         "wejscie": "d128cf42365f5339"
       },
+      "czesci_rosliny.ziele.wlasciwości": {
+        "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Działanie",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Działa moczopędnie, napotnie i zapobiega szkorbutowi.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3396"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "834990fb9d8babfc"
+      },
       "zastosowanie.rzemieslnicze": {
         "tytul": "Praktyczne zastosowanie - Rzemiosło",
         "typ": "tekst",
         "oryginal": null,
         "tresc": [
           {
+            "tekst": "W przeszłości wykorzystywano go do uzyskania żółtego barwnika",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s3399"
+            ]
+          },
+          {
             "tekst": "Czosnek dziki (Alliaria petiolata) — podobno z całych roślin można uzyskać żółty barwnik lub bladozielony po zastosowaniu zaprawy żelazowej",
             "zrodla": [
-              6
+              11
             ],
             "fakty": [
               "s544"
@@ -2696,17 +3322,17 @@
           }
         ],
         "model": "bez LLM",
-        "wejscie": "6cb769102de040bb"
+        "wejscie": "5b230bcdf44b10b9"
       },
-      "zastosowanie.kosmetyczne": {
-        "tytul": "Praktyczne zastosowanie - Kosmetyka",
+      "czesci_rosliny.liście.wlasciwości": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Działanie",
         "typ": "tekst",
         "oryginal": null,
         "tresc": [
           {
             "tekst": "Liście stosowano zewnętrznie w leczeniu oparzeń, ran ropnych i owrzodzeń — mają one działanie antyseptyczne.",
             "zrodla": [
-              9
+              14
             ],
             "fakty": [
               "s2395"
@@ -2715,6 +3341,51 @@
         ],
         "model": "bez LLM",
         "wejscie": "17c2315f0701018f"
+      },
+      "permakultura.funkcje": {
+        "tytul": "Cykl życia i ekosystem - Permakultura - funkcje",
+        "typ": "lista",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Roślina ta stanowi roślinę żywicielską dla gąsienic motyla pomarańczowoskrzydłego i białoskrzydłego.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s3471"
+            ]
+          },
+          {
+            "tekst": "Jest to jeden z nielicznych inwazyjnych gatunków roślin zielnych, które potrafią zdominować runo lasów północnoamerykańskich, co spowodowało zmniejszenie różnorodności biologicznej na wielu obszarach.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s646"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "8f196b0ff4eadfbc"
+      },
+      "zastosowanie.kulinarne": {
+        "tytul": "Praktyczne zastosowanie - Kuchnia",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "W XVII wieku w Anglii polecano używać czosnaczka jako przyprawy do solonych ryb.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s2393"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "38310960d7e6a034"
       },
       "ostrzezenia": {
         "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
@@ -2742,7 +3413,7 @@
           {
             "tekst": "Zjadają ją kozy i bydło. Konie, owce i świnie jej nie jedzą.",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3296"
@@ -2751,7 +3422,7 @@
           {
             "tekst": "Z powodu obecności oleju allilowego w trawie, którą jedzą krowy, mleko nabiera czosnkowego zapachu, czerwono-żółtego koloru oraz ostrego, gryzącego posmaku.",
             "zrodla": [
-              5
+              9
             ],
             "fakty": [
               "s3297"
@@ -2760,21 +3431,12 @@
           {
             "tekst": "W większych ilościach czosnek niedźwiedzi, ze względu na zawarte w nim olejki gorczyczne, może powodować podrażnienia żołądka u osób wrażliwych",
             "zrodla": [
-              7
+              12
             ],
             "fakty": [
               "s548"
             ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "1362759fe7631f95"
-      },
-      "czesci_rosliny.ziele.ostrzezenia": {
-        "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Ostrzeżenia",
-        "typ": "tekst",
-        "oryginal": null,
-        "tresc": [
+          },
           {
             "tekst": "Zawartość związków cyjanogennych, stanowiących ochronę przed roślinożercami, sięgać może do 100 ppm świeżej masy w młodych roślinach, zwłaszcza w siewkach. Mimo to roślina określana jest jako praktycznie nieszkodliwa, zwłaszcza w przypadku spożywania niewielkich ilości.",
             "zrodla": [
@@ -2795,43 +3457,7 @@
           }
         ],
         "model": "bez LLM",
-        "wejscie": "a68ad9f96366e01c"
-      },
-      "wymagania.woda": {
-        "tytul": "Natura i siedlisko - Woda",
-        "typ": "tekst",
-        "oryginal": null,
-        "tresc": [
-          {
-            "tekst": "Od marca należy utrzymywać glebę stale wilgotną. Podczas długich okresów suszy rośliny należy podlewać.",
-            "zrodla": [
-              8
-            ],
-            "fakty": [
-              "s659"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "5f941194fec02fb9"
-      },
-      "zastosowanie.kulinarne": {
-        "tytul": "Praktyczne zastosowanie - Kuchnia",
-        "typ": "tekst",
-        "oryginal": null,
-        "tresc": [
-          {
-            "tekst": "Jego korzenie mają smak zbliżony do rzodkiewki i również nadają się do spożycia.",
-            "zrodla": [
-              4
-            ],
-            "fakty": [
-              "s3307"
-            ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "c2d175d3c56cf825"
+        "wejscie": "581ad842cc44755f"
       }
     },
     "uzyte_fakty": [
@@ -2843,7 +3469,6 @@
       "s1869",
       "s1870",
       "s1871",
-      "s1872",
       "s1873",
       "s1874",
       "s1875",
@@ -2873,13 +3498,30 @@
       "s3304",
       "s3305",
       "s3307",
+      "s3396",
+      "s3397",
+      "s3398",
+      "s3399",
+      "s3400",
+      "s3401",
       "s341",
       "s342",
       "s343",
       "s344",
       "s345",
       "s346",
+      "s3467",
+      "s3468",
+      "s3469",
       "s347",
+      "s3470",
+      "s3471",
+      "s3472",
+      "s3473",
+      "s3474",
+      "s3476",
+      "s3477",
+      "s3478",
       "s348",
       "s349",
       "s350",
@@ -2889,6 +3531,7 @@
       "s354",
       "s355",
       "s356",
+      "s4325",
       "s503",
       "s505",
       "s510",
@@ -2923,7 +3566,7 @@
     "Nasiona": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Alliaria_petiolata_kz03.jpg/960px-Alliaria_petiolata_kz03.jpg"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-27",
+    "zaktualizowano": "2026-12-23",
     "w_url": true,
     "zdjecia": [
       {
@@ -2972,5 +3615,34 @@
         "zrodlo": "Wikimedia Commons"
       }
     ]
+  },
+  "rozmieszczenie": {
+    "wersja": 1,
+    "zaktualizowano": "2026-12-23",
+    "jak": "llm:groq/qwen/qwen3.8-27b",
+    "wejscie": "14f0f2ed151fae39",
+    "wstawki": [
+      {
+        "miejsce": "cykl/biologia",
+        "rozdzial": "Cykl życia i ekosystem",
+        "tytul": "Kwitnienie, zapylanie i rozsiewanie",
+        "ikona": "ra-cycle",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Kiełkowanie następuje wiosną, głównie w marcu i kwietniu, po opadach i w czasie ociepleń. Część siewek pojawia się także po intensywnych opadach w maju i na początku czerwca.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s1872"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          }
+        ]
+      }
+    ],
+    "duplikaty": []
   }
 }

@@ -8,6 +8,8 @@ from app.utils.legacy import get_legacy_plant
 from app.utils.merged import czesci_generatora, ostrzezenia_generatora
 from app.routes.recipes import recipes_for_plant, is_from_web, is_lead
 from app.utils.seo import plant_seo
+from app.utils.tradycje import tradycje
+from app.utils.leki import leki_rosliny, wg_lekow
 from app.utils.ochrona import ochrona
 from astro_engine import get_astrological_data
 
@@ -39,7 +41,19 @@ def plant_detail(plant_id):
     legacy = get_legacy_plant(plants_dir(), plant_id)
     return render_template('plant_detail.html', plant=plant_data, plant_id=plant_id, comments=comments,
                            plant_recipes=plant_recipes, legacy=legacy, seo=plant_seo(plant_data, plant_id, bool(full_recipes)),
-                           ochrona=ochrona(plant_id))
+                           ochrona=ochrona(plant_id), leki=leki_rosliny(plant_id))
+
+
+@plants_bp.route('/nie-lacz/')
+def nie_lacz():
+    """Ktore ziola maja ostrzezenie przy danej grupie lekow."""
+    return render_template('nie_lacz.html', grupy=wg_lekow())
+
+
+@plants_bp.route('/tradycje/')
+def tradycje_strona():
+    """Zwyczaje i wierzenia wedlug swiat i jezyka zrodla."""
+    return render_template('tradycje.html', tradycje=tradycje())
 
 
 def _compare_sources(data, legacy):

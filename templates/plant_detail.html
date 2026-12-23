@@ -300,6 +300,7 @@
                     {% if za.medyczne or scalone(plant, 'zastosowanie.medyczne') %}
                     <details class="grimmoire-subtab">
                         <summary><i class="ra ra-health"></i> Medycyna</summary>
+                        <p class="text-muted small" style="margin: 8px 12px 0;">Opis tradycyjnych zastosowań, a nie porada lekarska. Przed użyciem zapytaj lekarza lub farmaceutę, zwłaszcza gdy bierzesz leki, jesteś w ciąży, karmisz piersią albo chodzi o dziecko.</p>
                         <div class="subtab-content">{{ blok(plant, 'zastosowanie.medyczne', za.medyczne) }}{{ wst(plant, 'zastosowanie/medycyna') }}</div>
                     </details>
                     {% endif %}
@@ -337,14 +338,25 @@
             {% endif %}
             {{ rozdzialy_wlasne(plant, 'zastosowanie') }}
 
-            {% if plant.interakcje or plant.ostrzezenia or scalone(plant, 'interakcje') or scalone(plant, 'ostrzezenia') or rozdzial_z_sieci(plant, 'bezpieczenstwo') %}
+            {% if leki.nie_lacz or plant.interakcje or plant.ostrzezenia or scalone(plant, 'interakcje') or scalone(plant, 'ostrzezenia') or rozdzial_z_sieci(plant, 'bezpieczenstwo') %}
             <details class="grimmoire-tab danger-tab">
                 <summary><i class="ra ra-bleeding-eye"></i> Bezpieczeństwo i Interakcje</summary>
                 <div class="tab-content">
+                    {% if leki.nie_lacz %}
+                    <details class="grimmoire-subtab danger-subtab" open>
+                        <summary><i class="ra ra-lightning-bolt"></i> Nie łącz z</summary>
+                        <div class="subtab-content danger-block">
+                            <ul style="padding-left: 18px; margin: 0;">{% for x in leki.nie_lacz %}<li style="margin-bottom: 8px;"><strong>{{ x.nazwy | join(', ') }}</strong><br>{{ x.tekst }}
+                                <small>{% if x.url %}Źródło: <a href="{{ x.url }}" target="_blank" rel="noopener nofollow">{{ x.zrodlo }}</a>{% else %}Dawny wpis Kwiatownika, bez źródła{% endif %}</small></li>{% endfor %}</ul>
+                            <p><small>To nie jest pełna lista. Przed łączeniem ziół z lekami zapytaj lekarza albo farmaceutę. <a href="{{ url_for('plants.nie_lacz') }}">Sprawdź według swoich leków</a></small></p>
+                        </div>
+                    </details>
+                    {% endif %}
                     {% if plant.interakcje or scalone(plant, 'interakcje') %}
                     <details class="grimmoire-subtab danger-subtab" open>
                         <summary><i class="ra ra-potion"></i> Interakcje z lekami</summary>
-                        <div class="subtab-content danger-block">{{ blok(plant, 'interakcje', plant.interakcje) }}{{ wst(plant, 'bezpieczenstwo/interakcje') }}</div>
+                        <div class="subtab-content danger-block">{{ blok(plant, 'interakcje', plant.interakcje) }}{{ wst(plant, 'bezpieczenstwo/interakcje') }}
+                            <p><small>Jeśli czytasz tu, że interakcji brak albo nie są znane, nie znaczy to, że łączenie z lekami jest bezpieczne.</small></p></div>
                     </details>
                     {% endif %}
 
@@ -359,6 +371,17 @@
             </details>
             {% endif %}
             {{ rozdzialy_wlasne(plant, 'bezpieczenstwo') }}
+
+            {% if leki.leki %}
+            <details class="grimmoire-tab">
+                <summary><i class="ra ra-potion"></i> Od rośliny do leku</summary>
+                <div class="tab-content">
+                    <p>Te substancje występują w roślinie i same są lekami. Nie znaczy to, że zioło działa jak lek: ilość w roślinie bywa śladowa albo trująca. Nie zastępuj leku ziołem.</p>
+                    <ul>{% for l in leki.leki %}<li><a href="https://www.wikidata.org/wiki/{{ l.qid }}" target="_blank" rel="noopener nofollow">{{ l.substancja }}</a>: lek z grupy {{ l.grupy }} (kod ATC {{ l.atc | join(', ') }}).{% if l.komentarz %} {{ l.komentarz }}{% endif %}</li>{% endfor %}</ul>
+                    <p><small>Dane: Wikidata. Zestawienie sprawdził fachowiec.</small></p>
+                </div>
+            </details>
+            {% endif %}
 
             {% if plant.kalendarz_ogrodnika or plant.permakultura or rozdzial_z_sieci(plant, 'cykl') %}
             <details class="grimmoire-tab">

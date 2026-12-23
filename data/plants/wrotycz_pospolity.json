@@ -126,7 +126,7 @@
     "Rycina": "https://upload.wikimedia.org/wikipedia/commons/8/87/Tanacetum_vulgare_L_-_plate_179_-_MAS_Atl_Pl_France_2_183_no-description.jpg"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-07",
+    "zaktualizowano": "2026-12-23",
     "w_url": true,
     "zdjecia": [
       {
@@ -178,19 +178,241 @@
   },
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-06",
-    "uporzadkowano": "2026-11-06",
+    "zaktualizowano": "2026-12-23",
+    "uporzadkowano": "2026-12-23",
     "uklad": "deterministyczny",
     "zrodla": [
+      {
+        "nazwa": "Wikipedia (cs): Vratič obecný",
+        "url": "https://cs.wikipedia.org/wiki/Vrati%C4%8D_obecn%C3%BD",
+        "jezyk": "cs",
+        "typ": "wikipedia",
+        "nr": 1
+      },
+      {
+        "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+        "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics",
+        "jezyk": "hu",
+        "typ": "wikipedia",
+        "nr": 2
+      },
+      {
+        "nazwa": "Wikipedia (lt): Paprastoji bitkrėslė",
+        "url": "https://lt.wikipedia.org/wiki/Paprastoji_bitkr%C4%97sl%C4%97",
+        "jezyk": "lt",
+        "typ": "wikipedia",
+        "nr": 3
+      },
+      {
+        "nazwa": "www.bienenundnatur.de",
+        "url": "https://www.bienenundnatur.de/wildbienen/012011-ist-rainfarn-fuer-schwangere-gefaehrlich-751",
+        "jezyk": "de",
+        "typ": "strona",
+        "nr": 4
+      },
       {
         "nazwa": "Weblio (slowniki i encyklopedie JP)",
         "url": "https://www.weblio.jp/content/%E3%82%BF%E3%83%B3%E3%82%B8%E3%83%BC",
         "jezyk": "ja",
         "typ": "strona",
-        "nr": 1
+        "nr": 5
       }
     ],
     "sekcje": [
+      {
+        "klucz": "opis",
+        "tytul": "Opis i wygląd",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Jej złocistożółte, kuliste kwiatostany gniazdowe osiągają wysokość 80–100 cm i tworzą bujne kwiatostany namiotowate. W gniazdach znajdują się wyłącznie kwiaty rurkowe, bez kwiatów języczkowych.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4067"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "wystepowanie",
+        "tytul": "Występowanie",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Jej pierwotnym obszarem występowania jest Europa i Azja Zachodnia, jednak w wyniku kolonizacji rozprzestrzeniła się również na Amerykę Północną.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4033"
+            ]
+          },
+          {
+            "tekst": "Wysokopiennych zbiorowiskach łęgowych oraz na bagnistych łąkach i w wilgotnych zbiorowiskach chwastowych, często wraz ze złotokapem (złotokap kanadyjski Solidago canadensis, złotokap olbrzymi Solidago gigantea).",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4068"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "sklad",
+        "tytul": "Skład i substancje czynne",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Głównym składnikiem aktywnym jest zawarty w nim tujon.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4089"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "zastosowanie_lecznicze",
+        "tytul": "Ziołolecznictwo i medycyna ludowa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Ze względu na swoje właściwości lecznicze silnie aromatyczny piołun jest stosowany już od czasów starożytnej Grecji. Służył jako środek bakteriobójczy, przeciwrobaczy, poronny, antybiotyk i środek przeciwreumatyczny.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4034"
+            ]
+          },
+          {
+            "tekst": "Szczególnie herbata parzona głównie z suszonych kwiatów zawiera olejki eteryczne, żywicę i substancje gorzkie, których robaki i owady nie lubią.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4071"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "barwienie",
+        "tytul": "Barwienie i rzemiosło",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Ogrodnicy ekologiczni stosują ją przede wszystkim w celu odstraszania mrówek. Suszona roślina odstrasza mrówki i inne owady, w tym również mole, nie tylko z grządek, ale także z miejsc przechowywania.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4072"
+            ]
+          },
+          {
+            "tekst": "Znajdował również zastosowanie jako przyprawa, barwnik, a także jako naturalny środek owadobójczy.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4035"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "historia",
+        "tytul": "Historia i nazwa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Piołun (Tanacetum vulgare) był w średniowieczu stosowany jako środek przeciwrobaczy, a później prawdopodobnie również do wywoływania poronień.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4088"
+            ]
+          },
+          {
+            "tekst": "Péter Méliusz Juhász w swoim „Herbarium”, opublikowanym w 1578 roku, napisał o varadicsie: „Sprawdzona metoda. Zaparz jego liście w winie lub mleku i podaj do picia – to wypędza dżdżownice”.",
+            "czesc": "liście",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4070"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "kultura",
+        "tytul": "Wierzenia i tradycje",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Jedna z interpretacji czeskiej nazwy wywodzi się z ludowych przesądów, zgodnie z którymi wróżyczkom przypisywano magiczną moc.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4036"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "nazwy_ludowe",
+        "tytul": "Nazwy ludowe",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Czeskie nazwisko rodowe „vratič” pochodzi od starosłowiańskiego słowa „vrátyč”.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4037"
+            ]
+          },
+          {
+            "tekst": "Spośród jej ludowych nazw najciekawsza jest chyba „mimoza polna”, którą prawdopodobnie zawdzięcza kształtowi swoich liści.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4066"
+            ]
+          }
+        ]
+      },
       {
         "klucz": "bezpieczenstwo",
         "tytul": "Bezpieczeństwo",
@@ -198,19 +420,76 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "Jego spożywanie jest zabronione; znajduje się on również na liście produktów zakazanych przez OGYÉI.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4073"
+            ]
+          },
+          {
             "tekst": "- Zawiera składniki, które są ogólnie toksyczne.",
             "czesc": null,
             "zrodla": [
-              1
+              5
             ],
             "fakty": [
               "s3115"
             ]
           }
         ]
+      },
+      {
+        "klucz": "uprawa",
+        "tytul": "Uprawa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Podobnie jak stokrotki, można ją rozmnażać przez podział kłącza.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4069"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "ciekawostki",
+        "tytul": "Ciekawostki",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "W niektórych miejscach szynki i boczek posypuje się zmielonymi ziarenkami orzecha włoskiego, aby odstraszyć muchy i robaki.",
+            "czesc": "owoce",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4053"
+            ]
+          }
+        ]
       }
     ],
-    "czesci": {},
+    "czesci": {
+      "kwiaty": [
+        "s4071",
+        "s4035"
+      ],
+      "liście": [
+        "s4070"
+      ],
+      "owoce": [
+        "s4053"
+      ]
+    },
     "fakty": [
       {
         "id": "s3115",
@@ -223,13 +502,410 @@
           "url": "https://www.weblio.jp/content/%E3%82%BF%E3%83%B3%E3%82%B8%E3%83%BC"
         },
         "cytat": "- 全体に毒性を持つ成分が含まれている。"
+      },
+      {
+        "id": "s4033",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Jej pierwotnym obszarem występowania jest Europa i Azja Zachodnia, jednak w wyniku kolonizacji rozprzestrzeniła się również na Amerykę Północną.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Vratič obecný",
+          "url": "https://cs.wikipedia.org/wiki/Vrati%C4%8D_obecn%C3%BD"
+        },
+        "cytat": "Jejím původním areálem je Evropa a západní Asie, kolonizací však byla rozšířena i do Severní Ameriky."
+      },
+      {
+        "id": "s4034",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": null,
+        "tekst": "Ze względu na swoje właściwości lecznicze silnie aromatyczny piołun jest stosowany już od czasów starożytnej Grecji. Służył jako środek bakteriobójczy, przeciwrobaczy, poronny, antybiotyk i środek przeciwreumatyczny.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Vratič obecný",
+          "url": "https://cs.wikipedia.org/wiki/Vrati%C4%8D_obecn%C3%BD"
+        },
+        "cytat": "Pro své léčivé účinky je silně aromatický vratič využíván již od dob starověkého Řecka. Sloužil jako baktericid, anthelmintikum, abortivum, antibiotikum a antirevmatikum."
+      },
+      {
+        "id": "s4035",
+        "sekcja": "barwienie",
+        "czesc": "kwiaty",
+        "tekst": "Znajdował również zastosowanie jako przyprawa, barwnik, a także jako naturalny środek owadobójczy.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Vratič obecný",
+          "url": "https://cs.wikipedia.org/wiki/Vrati%C4%8D_obecn%C3%BD"
+        },
+        "cytat": "Další využití nalezl jako koření, barvivo, ale též jako přírodní insekticid."
+      },
+      {
+        "id": "s4036",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "Jedna z interpretacji czeskiej nazwy wywodzi się z ludowych przesądów, zgodnie z którymi wróżyczkom przypisywano magiczną moc.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Vratič obecný",
+          "url": "https://cs.wikipedia.org/wiki/Vrati%C4%8D_obecn%C3%BD"
+        },
+        "cytat": "Jeden z výkladů českého názvu má svůj původ v lidových pověrách, které vratiči přisuzovaly čarodějnou moc."
+      },
+      {
+        "id": "s4037",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Czeskie nazwisko rodowe „vratič” pochodzi od starosłowiańskiego słowa „vrátyč”.",
+        "jezyk": "cs",
+        "zrodlo": {
+          "nazwa": "Wikipedia (cs): Vratič obecný",
+          "url": "https://cs.wikipedia.org/wiki/Vrati%C4%8D_obecn%C3%BD"
+        },
+        "cytat": "České rodové jméno vratič pochází ze staroslověnského slova vrátyč."
+      },
+      {
+        "id": "s4053",
+        "sekcja": "ciekawostki",
+        "czesc": "owoce",
+        "tekst": "W niektórych miejscach szynki i boczek posypuje się zmielonymi ziarenkami orzecha włoskiego, aby odstraszyć muchy i robaki.",
+        "jezyk": "lt",
+        "zrodlo": {
+          "nazwa": "Wikipedia (lt): Paprastoji bitkrėslė",
+          "url": "https://lt.wikipedia.org/wiki/Paprastoji_bitkr%C4%97sl%C4%97"
+        },
+        "cytat": "Kai kur maltais bitkrėslės graižais barstomi kumpiai ir lašiniai nuo musių ir kirmėlių."
+      },
+      {
+        "id": "s4066",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Spośród jej ludowych nazw najciekawsza jest chyba „mimoza polna”, którą prawdopodobnie zawdzięcza kształtowi swoich liści.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+          "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics"
+        },
+        "cytat": "Népi nevei közül talán a mezei mimóza a legérdekesebb, ezt valószínűleg levelei alakjáról kapta."
+      },
+      {
+        "id": "s4067",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Jej złocistożółte, kuliste kwiatostany gniazdowe osiągają wysokość 80–100 cm i tworzą bujne kwiatostany namiotowate. W gniazdach znajdują się wyłącznie kwiaty rurkowe, bez kwiatów języczkowych.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+          "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics"
+        },
+        "cytat": "Aranysárga, gömbszerű fészekvirágzatai 80–100 cm magasan díszlenek dús sátorvirágzatban. A fészkekben csak csöves virágok vannak, sugárvirágok nélkül."
+      },
+      {
+        "id": "s4068",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Wysokopiennych zbiorowiskach łęgowych oraz na bagnistych łąkach i w wilgotnych zbiorowiskach chwastowych, często wraz ze złotokapem (złotokap kanadyjski Solidago canadensis, złotokap olbrzymi Solidago gigantea).",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+          "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics"
+        },
+        "cytat": "Ártéri magaskórós társulásokban és mocsárréteken, nedves gyomtársulásokban él, gyakorta az aranyvesszővel (kanadai aranyvessző Solidago canadensis, magas aranyvessző Solidago gigantea)) együtt."
+      },
+      {
+        "id": "s4069",
+        "sekcja": "uprawa",
+        "czesc": null,
+        "tekst": "Podobnie jak stokrotki, można ją rozmnażać przez podział kłącza.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+          "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics"
+        },
+        "cytat": "A margarétákhoz hasonlóan, tőosztással szaporítható."
+      },
+      {
+        "id": "s4070",
+        "sekcja": "historia",
+        "czesc": "liście",
+        "tekst": "Péter Méliusz Juhász w swoim „Herbarium”, opublikowanym w 1578 roku, napisał o varadicsie: „Sprawdzona metoda. Zaparz jego liście w winie lub mleku i podaj do picia – to wypędza dżdżownice”.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+          "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics"
+        },
+        "cytat": "Méliusz Juhász Péter 1578-ban megjelent Herbáriumában ezt írta a varádicsról: „Próbált dolog. Levelét főzd meg borban, vagy tejben add innya, a gilisztát kiűzi."
+      },
+      {
+        "id": "s4071",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "kwiaty",
+        "tekst": "Szczególnie herbata parzona głównie z suszonych kwiatów zawiera olejki eteryczne, żywicę i substancje gorzkie, których robaki i owady nie lubią.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+          "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics"
+        },
+        "cytat": "Főként szárított virágból főzött teája tartalmazza a férgek, rovarok által nem kedvelt illóolajokat, gyantát és keserűanyagot."
+      },
+      {
+        "id": "s4072",
+        "sekcja": "barwienie",
+        "czesc": null,
+        "tekst": "Ogrodnicy ekologiczni stosują ją przede wszystkim w celu odstraszania mrówek. Suszona roślina odstrasza mrówki i inne owady, w tym również mole, nie tylko z grządek, ale także z miejsc przechowywania.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+          "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics"
+        },
+        "cytat": "A biokertészek elsősorban a hangyák távoltartására alkalmazzák. A szárított növény nemcsak az ágyásokból, de a tárolóhelyekről is elűzi a hangyákat és más rovarokat, így a molyokat is."
+      },
+      {
+        "id": "s4073",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "Jego spożywanie jest zabronione; znajduje się on również na liście produktów zakazanych przez OGYÉI.",
+        "jezyk": "hu",
+        "zrodlo": {
+          "nazwa": "Wikipedia (hu): Gilisztaűző varádics",
+          "url": "https://hu.wikipedia.org/wiki/Giliszta%C5%B1z%C5%91_var%C3%A1dics"
+        },
+        "cytat": "Fogyasztása tilos, szerepel az OGYÉI tiltólistáján is."
+      },
+      {
+        "id": "s4088",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Piołun (Tanacetum vulgare) był w średniowieczu stosowany jako środek przeciwrobaczy, a później prawdopodobnie również do wywoływania poronień.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.bienenundnatur.de",
+          "url": "https://www.bienenundnatur.de/wildbienen/012011-ist-rainfarn-fuer-schwangere-gefaehrlich-751"
+        },
+        "cytat": "Rainfarn (Tanacetum vulgare) wurde im Mittelalter als Wurmmittel, später auch wohl für Abtreibungen verwendet."
+      },
+      {
+        "id": "s4089",
+        "sekcja": "sklad",
+        "czesc": null,
+        "tekst": "Głównym składnikiem aktywnym jest zawarty w nim tujon.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.bienenundnatur.de",
+          "url": "https://www.bienenundnatur.de/wildbienen/012011-ist-rainfarn-fuer-schwangere-gefaehrlich-751"
+        },
+        "cytat": "Wichtiger Wirkstoff ist das in ihm enthaltene Thujon."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-06",
+    "zaktualizowano": "2026-12-23",
     "pola": {
+      "opis": {
+        "tytul": "Opis - Opis ogólny",
+        "typ": "tekst",
+        "oryginal": "Wieloletnia, silnie pachnąca bylina, dorastająca do 1,5 metra wysokości. Charakteryzuje się sztywnymi łodygami zakończonymi jaskrawożółtymi kwiatami w kształcie guzików. Wrotycz to roślina o niezwykłej odporności, rosnąca na miedzach, ugorach i przydrożach. Od wieków stosowany jako 'strażnik czystości' – zarówno w organizmie (odrobaczanie), jak i w domostwie (odstraszanie insektów). Jego intensywny, kamforowy zapach jest znakiem rozpoznawczym jego potężnej siły fitochemicznej.",
+        "tresc": [
+          {
+            "tekst": "Wieloletnia, silnie pachnąca bylina, dorastająca do 1,5 metra wysokości.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Charakteryzuje się sztywnymi łodygami zakończonymi jaskrawożółtymi kwiatami w kształcie guzików.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Wrotycz to roślina o niezwykłej odporności, rosnąca na miedzach, ugorach i przydrożach.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Od wieków stosowany jako 'strażnik czystości' – zarówno w organizmie (odrobaczanie), jak i w domostwie (odstraszanie insektów).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jego intensywny, kamforowy zapach jest znakiem rozpoznawczym jego potężnej siły fitochemicznej.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jej złocistożółte, kuliste kwiatostany gniazdowe osiągają wysokość 80–100 cm i tworzą bujne kwiatostany namiotowate. W gniazdach znajdują się wyłącznie kwiaty rurkowe, bez kwiatów języczkowych.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4067"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "dbe487a5b7ed75de"
+      },
+      "zastosowanie.medyczne": {
+        "tytul": "Praktyczne zastosowanie - Medycyna",
+        "typ": "tekst",
+        "oryginal": "Zwalczanie pasożytów przewodu pokarmowego, bolesne miesiączki (brak krwawienia), stany zapalne dróg żółciowych, depresja (pomocniczo), problemy skórne (trądzik, łuszczyca - ze względu na działanie antybiotyczne).",
+        "tresc": [
+          {
+            "tekst": "Zwalczanie pasożytów przewodu pokarmowego, bolesne miesiączki (brak krwawienia), stany zapalne dróg żółciowych, depresja (pomocniczo), problemy skórne (trądzik, łuszczyca - ze względu na działanie antybiotyczne).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Ze względu na swoje właściwości lecznicze silnie aromatyczny piołun jest stosowany już od czasów starożytnej Grecji. Służył jako środek bakteriobójczy, przeciwrobaczy, poronny, antybiotyk i środek przeciwreumatyczny.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4034"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "998808114b775738"
+      },
+      "czesci_rosliny.kwiaty.wlasciwości": {
+        "tytul": "Surowce i zbiory - Flos Tanaceti: Działanie",
+        "typ": "tekst",
+        "oryginal": "Przeciwpasożytnicze (na owsiki, glisty, tasiemce), przeciwgrzybicze, silnie żółciopędne, pobudzające miesiączkowanie, odkażające.",
+        "tresc": [
+          {
+            "tekst": "Przeciwpasożytnicze (na owsiki, glisty, tasiemce), przeciwgrzybicze, silnie żółciopędne, pobudzające miesiączkowanie, odkażające.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Szczególnie herbata parzona głównie z suszonych kwiatów zawiera olejki eteryczne, żywicę i substancje gorzkie, których robaki i owady nie lubią.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4071"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "8fa8fa9837a5dbe3"
+      },
+      "zastosowanie.rzemieslnicze": {
+        "tytul": "Praktyczne zastosowanie - Rzemiosło",
+        "typ": "tekst",
+        "oryginal": "Naturalny żółty barwnik do wełny. Suszone ziele wkładane do szaf skutecznie odstrasza mole.",
+        "tresc": [
+          {
+            "tekst": "Naturalny żółty barwnik do wełny.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Suszone ziele wkładane do szaf skutecznie odstrasza mole.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Znajdował również zastosowanie jako przyprawa, barwnik, a także jako naturalny środek owadobójczy.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4035"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "4e728ad0a173afc4"
+      },
+      "ciekawostki": {
+        "tytul": "Wiedza tajemna - Ciekawostki",
+        "typ": "lista",
+        "oryginal": [
+          "W starożytnym Egipcie i w średniowieczu używany do konserwacji zwłok ze względu na silne właściwości antyseptyczne.",
+          "Nazwa łacińska 'Tanacetum' pochodzi prawdopodobnie od greckiego 'athanasia' (nieśmiertelność), co odnosi się do faktu, że ususzone kwiaty bardzo długo zachowują kolor i kształt.",
+          "Wrotycz był sadzony przy drzwiach domostw, aby 'zło nie miało wstępu' – zapach skutecznie odstraszał nie tylko owady, ale i myszy.",
+          "Krowy unikają jedzenia świeżego wrotycza na pastwiskach, ale w sianie tracą one swoją gorycz i mogą być zjadane (choć mleko staje się wtedy gorzkie)."
+        ],
+        "tresc": [
+          {
+            "tekst": "W starożytnym Egipcie i w średniowieczu używany do konserwacji zwłok ze względu na silne właściwości antyseptyczne.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Nazwa łacińska 'Tanacetum' pochodzi prawdopodobnie od greckiego 'athanasia' (nieśmiertelność), co odnosi się do faktu, że ususzone kwiaty bardzo długo zachowują kolor i kształt.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Wrotycz był sadzony przy drzwiach domostw, aby 'zło nie miało wstępu' – zapach skutecznie odstraszał nie tylko owady, ale i myszy.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Krowy unikają jedzenia świeżego wrotycza na pastwiskach, ale w sianie tracą one swoją gorycz i mogą być zjadane (choć mleko staje się wtedy gorzkie).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Piołun (Tanacetum vulgare) był w średniowieczu stosowany jako środek przeciwrobaczy, a później prawdopodobnie również do wywoływania poronień.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4088"
+            ]
+          },
+          {
+            "tekst": "Péter Méliusz Juhász w swoim „Herbarium”, opublikowanym w 1578 roku, napisał o varadicsie: „Sprawdzona metoda. Zaparz jego liście w winie lub mleku i podaj do picia – to wypędza dżdżownice”.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4070"
+            ]
+          },
+          {
+            "tekst": "Jedna z interpretacji czeskiej nazwy wywodzi się z ludowych przesądów, zgodnie z którymi wróżyczkom przypisywano magiczną moc.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4036"
+            ]
+          },
+          {
+            "tekst": "Czeskie nazwisko rodowe „vratič” pochodzi od starosłowiańskiego słowa „vrátyč”.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4037"
+            ]
+          },
+          {
+            "tekst": "Spośród jej ludowych nazw najciekawsza jest chyba „mimoza polna”, którą prawdopodobnie zawdzięcza kształtowi swoich liści.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4066"
+            ]
+          },
+          {
+            "tekst": "W niektórych miejscach szynki i boczek posypuje się zmielonymi ziarenkami orzecha włoskiego, aby odstraszyć muchy i robaki.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4053"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "da8bb412e833446f"
+      },
       "ostrzezenia": {
         "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
         "typ": "tekst",
@@ -251,9 +927,18 @@
             "fakty": []
           },
           {
+            "tekst": "Jego spożywanie jest zabronione; znajduje się on również na liście produktów zakazanych przez OGYÉI.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4073"
+            ]
+          },
+          {
             "tekst": "- Zawiera składniki, które są ogólnie toksyczne.",
             "zrodla": [
-              1
+              5
             ],
             "fakty": [
               "s3115"
@@ -261,11 +946,131 @@
           }
         ],
         "model": "bez LLM",
-        "wejscie": "d8a80efe5e5615d2"
+        "wejscie": "7a38e11d63e800ab"
+      },
+      "zastosowanie.ogrodowe": {
+        "tytul": "Praktyczne zastosowanie - Ogród",
+        "typ": "tekst",
+        "oryginal": "Jeden z najlepszych naturalnych pestycydów. Wyciąg z wrotycza zabija mszyce, gąsienice, mrówki oraz odstrasza kleszcze i komary.",
+        "tresc": [
+          {
+            "tekst": "Jeden z najlepszych naturalnych pestycydów.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Wyciąg z wrotycza zabija mszyce, gąsienice, mrówki oraz odstrasza kleszcze i komary.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Podobnie jak stokrotki, można ją rozmnażać przez podział kłącza.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4069"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "1edf648fccc1edfb"
       }
     },
     "uzyte_fakty": [
-      "s3115"
+      "s3115",
+      "s4034",
+      "s4035",
+      "s4036",
+      "s4037",
+      "s4053",
+      "s4066",
+      "s4067",
+      "s4069",
+      "s4070",
+      "s4071",
+      "s4073",
+      "s4088"
     ]
+  },
+  "rozmieszczenie": {
+    "wersja": 1,
+    "zaktualizowano": "2026-12-23",
+    "jak": "llm:groq/openai/gpt-oss-20b",
+    "wejscie": "7c5a68fb5a70a30f",
+    "wstawki": [
+      {
+        "miejsce": "natura/wystepowanie",
+        "rozdzial": "Natura i siedlisko",
+        "tytul": "Występowanie i zasięg",
+        "ikona": "ra-compass",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Jej pierwotnym obszarem występowania jest Europa i Azja Zachodnia, jednak w wyniku kolonizacji rozprzestrzeniła się również na Amerykę Północną.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4033"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          },
+          {
+            "tekst": "Wysokopiennych zbiorowiskach łęgowych oraz na bagnistych łąkach i w wilgotnych zbiorowiskach chwastowych, często wraz ze złotokapem (złotokap kanadyjski Solidago canadensis, złotokap olbrzymi Solidago gigantea).",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4068"
+            ],
+            "sekcja": "wystepowanie",
+            "czesc": null
+          }
+        ]
+      },
+      {
+        "miejsce": "surowce/sklad",
+        "rozdzial": "Surowce i zbiory",
+        "tytul": "Skład i substancje czynne",
+        "ikona": "ra-fizzing-flask",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Głównym składnikiem aktywnym jest zawarty w nim tujon.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4089"
+            ],
+            "sekcja": "sklad",
+            "czesc": null
+          }
+        ]
+      },
+      {
+        "miejsce": "surowce/inne",
+        "rozdzial": "Surowce i zbiory",
+        "tytul": "Surowce całej rośliny",
+        "ikona": "ra-potion",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Ogrodnicy ekologiczni stosują ją przede wszystkim w celu odstraszania mrówek. Suszona roślina odstrasza mrówki i inne owady, w tym również mole, nie tylko z grządek, ale także z miejsc przechowywania.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4072"
+            ],
+            "sekcja": "barwienie",
+            "czesc": null
+          }
+        ]
+      }
+    ],
+    "duplikaty": []
   }
 }

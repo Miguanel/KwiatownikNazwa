@@ -12,251 +12,274 @@
     "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Chaerophyllum_bulbosum_sl8.jpg/250px-Chaerophyllum_bulbosum_sl8.jpg",
     "https://www.adaptogeny.rzeszow.pl/photo/gal_249/swe1.jpg"
   ],
-  "ciekawostki_kulturowe": [
-    "W XIX wieku w niektórych regionach Polski z bulw świerząbka przygotowywano barszcze postne i farsze do pierogów.",
-    "W Skandynawii korzeń wykorzystywano do produkcji tradycyjnych chleba i placków dla ubogich rodzin chłopskich.",
-    "W Anglii bulwy uważano za przysmak dzieci – jadano je na surowo jak rzepę podczas prac polowych.",
-    "W czasach głodu w Europie środkowo-wschodniej bulwy świerząbka ratowały od głodu całe wsie."
-  ],
+  "weryfikacja": {
+    "data": "2026-12-21",
+    "uwaga": "Treści tego pliku zostały pierwotnie wygenerowane przez AI (Gemini). Zostały tylko informacje potwierdzone w źródłach; każda ma własne źródło w polu „zrodlo”.",
+    "potwierdzone": 1,
+    "poprawione": 32,
+    "usuniete": 24,
+    "raport": "Raport_weryfikacji_archiwum_Kwiatownika.xlsx"
+  },
   "permakultura": {
-    "opis": "Świerząbek bulwiasty doskonale wpisuje się w ogrody permakulturowe jako łatwe w uprawie warzywo korzeniowe o wysokiej odporności i dużej wartości pokarmowej.",
+    "opis": {
+      "tekst": "W pełni mrozoodporne warzywo korzeniowe o bulwach bardzo zasobnych w skrobię.",
+      "zrodlo": [
+        "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum",
+        "https://ishs.org/ishs-article/598_33/"
+      ]
+    },
     "funkcje": [
-      "Roślina na rabaty warzywne, przyspiesza rozkład materii organicznej i poprawia strukturę gleby.",
-      "Tworzy głębokie bulwy, które spulchniają i napowietrzają glebę.",
-      "Nadaje się na współrzędne uprawy z cebulą, czosnkiem, selerem i marchwią – odstrasza niektóre szkodniki.",
-      "Może być uprawiany jako roślina przełamująca monokultury na grządkach warzywnych.",
-      "Odporność na mróz pozwala na późnojesienne i zimowe zbiory (przedłużenie dostępności warzyw)."
-    ],
-    "gildie": [
-      "Dobrze rośnie w towarzystwie cebuli, czosnku, fasoli i roślin motylkowych.",
-      "Nadaje się na obrzeża permakulturowych grządek jako roślina wypełniająca.",
-      "Może stanowić warstwę głęboko korzeniową w ogrodach leśnych (food forest)."
+      {
+        "tekst": "Mrozoodporny; zebrane bulwy można przechowywać w chłodzie przez kilka miesięcy.",
+        "zrodlo": [
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum",
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+        ]
+      }
     ]
   },
   "Cechy": {
     "wystepowanie": {
-      "obszar": "Europa Środkowa, Wschodnia i Południowa, Kaukaz, zachodnia Azja.",
-      "w_polsce": "Dawniej uprawiany w ogrodach i na polach, obecnie zdziczały i bardzo rzadki; najczęściej w dolinach rzek, na glebach żyznych i wilgotnych.",
-      "zrodlo": [
-        "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm",
-        "https://pl.wikipedia.org/wiki/Świerząbek_bulwiasty"
-      ]
+      "obszar": {
+        "tekst": "Europa (od Ukrainy po Francję i od Szwecji po Włochy) oraz zachodnia i środkowa Azja, m.in. Turcja i Kaukaz.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+        ]
+      },
+      "w_polsce": {
+        "tekst": "Gatunek rodzimy; rośnie na brzegach rzek, w lasach łęgowych, zaroślach i miejscach wilgotnych (m.in. w dolinie Odry); dawniej także uprawiany.",
+        "zrodlo": [
+          "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm"
+        ]
+      }
     },
     "opis_botaniczny": {
-      "pokroj": "Dwuletnia roślina o wysokości 40–120 cm; bulwa korzeniowa podziemna, nad ziemią wysoka, rozgałęziona łodyga.",
-      "lodyga": "Prosta, kanciasta, bruzdowana, lekko owłosiona w dolnej części, rozgałęziająca się u góry.",
-      "liscie": "Długie, 2–3 razy pierzaste, ciemnozielone, z ostrymi ząbkami na brzegach.",
-      "kwiaty": "Białe, zebrane w duże baldachy z 10–30 szypułkami bocznymi; kwitnie w czerwcu i lipcu.",
-      "bulwa": "Podłużna, wrzecionowata, jasnożółta lub szarawa, długości 5–15 cm, grubości do 5 cm, soczysta i aromatyczna.",
-      "zapach": "Korzeń o lekko orzechowym, słodkim aromacie; zielone części pachną podobnie do pietruszki.",
-      "cecha_wyrozniajaca": "Duża bulwa korzeniowa o słodkim smaku, pierzaste liście, białe baldachy kwiatów.",
-      "zrodlo": [
-        "https://www.ekologia.pl/wiedza/rosliny/ziola/swierzabek-bulwiasty",
-        "https://www.gospodarz.pl/encyklopedia-roslin/ziola/swierzabek-bulwiasty.html"
-      ]
+      "pokroj": {
+        "tekst": "Roślina dwuletnia: w pierwszym roku rozeta liści i gromadzący skrobię korzeń, w drugim pęd kwiatowy od 70 cm do ponad 2 m.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+          "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm"
+        ]
+      },
+      "lodyga": {
+        "tekst": "W dolnej części owłosiona, często z rozproszonymi czerwonymi plamkami, u nasady z sinym nalotem.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+          "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm"
+        ]
+      },
+      "liscie": {
+        "tekst": "Skrętoległe, pierzasto złożone, drobno postrzępione, z pochwiastą nasadą; od spodu owłosione.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+          "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm"
+        ]
+      },
+      "kwiaty": {
+        "tekst": "Białe, w dużych baldachach – od 10 do 200 baldachów na roślinie.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+        ]
+      },
+      "bulwa": {
+        "tekst": "Przypomina ciemnoszarą marchew o żółtawobiałym miąższu; większość aromatu kryje się w skórce.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+        ]
+      },
+      "zapach": {
+        "tekst": "Surowa bulwa smakuje jak orzechy laskowe (według innych – ostro, jak rzodkiewka), ugotowana przypomina słodkie kasztany i ziemniaki z nutą selera i pasternaku.",
+        "zrodlo": [
+          "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm",
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+        ]
+      },
+      "cecha_wyrozniajaca": {
+        "tekst": "Bulwiasto zgrubiały korzeń (u formy uprawnej gruby) i białe baldachy; od trującego szczwołu plamistego różnią go szczecinki skierowane w dół u nasady dolnych odcinków liści i ogonków.",
+        "zrodlo": [
+          "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm"
+        ]
+      }
     },
     "wlasciwosci_i_skladniki": [
       {
         "nazwa": "Węglowodany (skrobia)",
-        "dzialanie": "energetyczne, sycące",
-        "sklad": "skrobia (do 20%), cukry proste, błonnik",
+        "dzialanie": "główny zapas korzenia",
+        "sklad": "ok. 20% skrobi w świeżym korzeniu (37% suchej masy, z czego 76% to skrobia), błonnik; w czasie przechowywania w chłodzie skrobia częściowo zmienia się w sacharozę",
         "zrodlo": [
-          "https://rozanski.li/1923/chaerophyllum-bulbosum-sklad-i-wlasciwosci/"
+          "https://temperate.theferns.info/plant/Chaerophyllum+bulbosum",
+          "https://ishs.org/ishs-article/598_33/",
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
         ]
       },
       {
         "nazwa": "Witaminy",
-        "dzialanie": "wzmacniające, wspierające odporność",
-        "sklad": "witamina C, A, E, witaminy z grupy B",
+        "sklad": "witaminy z grupy B i witamina C",
         "zrodlo": [
-          "https://zielnikpolski.pl/swierzabek-witaminy/"
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
         ]
       },
       {
         "nazwa": "Minerały",
-        "dzialanie": "reminalizujące, wzmacniające kości",
-        "sklad": "wapń, magnez, żelazo, potas, fosfor",
+        "sklad": "sole mineralne",
         "zrodlo": [
-          "https://zielnikpolski.pl/swierzabek-mineraly/"
-        ]
-      },
-      {
-        "nazwa": "Olejki lotne",
-        "dzialanie": "lekko rozkurczowe, poprawiające trawienie",
-        "sklad": "apiol, limonen, mirystycyna",
-        "zrodlo": [
-          "https://zielnikpolski.pl/olejki-swierzabek/"
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
         ]
       },
       {
         "nazwa": "Białko roślinne",
-        "dzialanie": "budulcowe, regenerujące",
+        "sklad": "ok. 4% białka w korzeniu",
         "zrodlo": [
-          "https://zielnikpolski.pl/bialko-swierzabek/"
+          "https://temperate.theferns.info/plant/Chaerophyllum+bulbosum"
         ]
       }
     ],
     "cechy_i_historia": {
-      "opis": "Świerząbek bulwiasty, dawniej zwany też 'bulwą włoską' lub 'dziką pietruszką', był popularnym warzywem korzeniowym w ogrodach Europy Środkowej do końca XIX w. Obecnie prawie zapomniany, ale wraca do kuchni slow food i permakulturowych ogrodów jako roślina łatwa w uprawie i bardzo odporna na choroby. Ceniony za słodkawy, orzechowo-pietruszkowy smak bulw – jadalnych na surowo i po obróbce.",
+      "opis": {
+        "tekst": "Uprawiany od średniowiecza: w latach 80. XVI w. bulwy sprzedawano na targu w Wiedniu, do Francji trafił w 1846 r., a w XIX w. był popularnym warzywem – zwłaszcza gdy zaraza ziemniaczana niszczyła uprawy ziemniaków. Dziś to rzadkie, dawne warzywo; bulwy jada się na surowo i po ugotowaniu.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+          "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm",
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+        ]
+      },
       "cechy": [
-        "Bardzo długie przechowywanie – bulwy można wykopywać zimą spod śniegu",
-        "Mało wymagający, odporny na szkodniki i mróz",
-        "Jadalne młode liście, ale głównie uprawiany dla bulw",
-        "Dawniej jedno z podstawowych warzyw w Europie Środkowej, dziś wraca do łask jako 'warzywo przyszłości'"
+        {
+          "tekst": "Bulwy można przechowywać w chłodzie przez kilka miesięcy – stają się wtedy słodsze.",
+          "zrodlo": [
+            "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+            "https://ishs.org/ishs-article/598_33/"
+          ]
+        },
+        {
+          "tekst": "Rośnie na niemal każdej glebie (woli wilgotną) i jest w pełni mrozoodporny; choruje na te same choroby co marchew i pasternak.",
+          "zrodlo": [
+            "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum",
+            "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+          ]
+        },
+        {
+          "tekst": "Uprawiany dla bulw; liście nie są wymieniane jako jadalne, a według jednego z raportów mogą być trujące.",
+          "zrodlo": [
+            "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+          ]
+        },
+        {
+          "tekst": "W XIX w. popularne warzywo, dziś rzadko uprawiane.",
+          "zrodlo": [
+            "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+            "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm"
+          ]
+        }
       ],
       "zastosowanie_historyczne": [
-        "Gotowane, pieczone i smażone bulwy jadano jak pasternak, seler i topinambur",
-        "Bulwy suszono i mielono na mąkę do podpłomyków i polewek",
-        "Stosowany w ludowej medycynie na trawienie, oczyszczanie i jako środek moczopędny",
-        "Liście i młode łodygi wiosną jadano w sałatkach"
+        {
+          "tekst": "Bulwy gotuje się jak inne warzywa korzeniowe albo używa ich jako przyprawy.",
+          "zrodlo": [
+            "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+          ]
+        },
+        {
+          "tekst": "Młode pędy jada się na surowo lub po ugotowaniu.",
+          "zrodlo": [
+            "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+          ]
+        }
       ],
       "ciekawostki": [
-        "W Anglii bulwy świerząbka były przysmakiem, znanym pod nazwą 'turnip-rooted chervil', dawniej eksportowanym do Francji i Holandii.",
-        "W Polsce uprawiany szczególnie na Żuławach i Pomorzu – znany jako 'bulwa żuławska'.",
-        "Po wykopaniu bulw trzeba je przez 2–3 tygodnie podsuszyć (dojrzewają i stają się słodsze).",
-        "Młode liście są jadalne, ale starsze – już nie, bo mogą być gorzkie."
-      ],
-      "zrodlo": [
-        "https://magicznyogrod.pl/swierzabek-historia-i-zastosowanie.html",
-        "https://kalendarzrolnikow.pl/14414/swierzabek-bulwiasty-dawne-warzywo-przyszlosci"
+        {
+          "tekst": "Po angielsku nazywany turnip-rooted chervil, a także bulbous chervil i parsnip chervil.",
+          "zrodlo": [
+            "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+          ]
+        },
+        {
+          "tekst": "Świeżo wykopane bulwy potrzebują ok. dwóch miesięcy w chłodzie (ok. 4°C) – dopiero wtedy część skrobi zmienia się w cukier i bulwy nadają się do jedzenia.",
+          "zrodlo": [
+            "https://ishs.org/ishs-article/598_33/",
+            "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+          ]
+        }
       ]
     },
     "uwagi_i_ostrzezenia": [
       {
-        "uwaga": "Nie mylić z trującymi selerowatymi! Młode rośliny świerząbka bulwiastego przypominają barszcz Sosnowskiego lub szczwół.",
-        "rozwiazanie": "Zbierać wyłącznie z uprawianych stanowisk lub po dokładnym rozpoznaniu – bulwy świerząbka pachną delikatnie pietruszką, nie mają zapachu moczu (jak szczwół).",
+        "uwaga": "Łatwo pomylić z bardzo trującym szczwołem plamistym (Conium maculatum).",
+        "rozwiazanie": "Świerząbek rozpoznaje się m.in. po szczecinkach skierowanych w dół u nasady dolnych odcinków liści i ogonków.",
         "zrodlo": [
-          "https://zielnikpolski.pl/ostroznosc-swierzabek-szczwól/"
+          "https://www.atlas-roslin.pl/gatunki/Chaerophyllum_bulbosum.htm",
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
         ]
       },
       {
-        "uwaga": "Nie jeść dużych ilości surowych bulw – mogą powodować wzdęcia u wrażliwych osób.",
-        "rozwiazanie": "Najlepiej spożywać po obróbce cieplnej, w niewielkich porcjach surowo.",
+        "uwaga": "Jeden z raportów podaje, że liście i korzenie są trujące; korzeń uznaje się jednak za mało prawdopodobnie trujący.",
         "zrodlo": [
-          "https://zielnikpolski.pl/zdrowe-bulwy/"
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
         ]
       }
-    ],
-    "inne_zastosowania": {
-      "kosmetyki": {
-        "opis": "Wyciągi i maści z liści i łodyg stosowane do pielęgnacji skóry wrażliwej i podrażnionej.",
-        "zastosowanie": "Maści, toniki, kąpiele regenerujące.",
-        "zrodlo": [
-          "https://zielnikpolski.pl/kosmetyki-swierzabek/"
-        ]
-      },
-      "barwniki": {
-        "opis": "Bulwy dają jasnożółty, naturalny barwnik do tkanin i pisanek.",
-        "zrodlo": [
-          "https://zielnikpolski.pl/barwnik-swierzabek/"
-        ]
-      },
-      "pasza_dla_zwierzat": {
-        "opis": "Bulwy i zielone części mogą być podawane zwierzętom gospodarskim jako wartościowy dodatek paszowy.",
-        "zrodlo": [
-          "https://www.farmer.pl/zwierzeta/zywienie/ziola-dla-zwierzat-gospodarskich,79271.html"
-        ]
-      }
-    }
+    ]
   },
   "Ogrodnictwo": {
     "uprawa": {
-      "gleba": "Gleba żyzna, głęboka, przepuszczalna, wilgotna, o odczynie obojętnym lub lekko zasadowym.",
-      "stanowisko": "Stanowisko słoneczne lub półcieniste; wymaga regularnego podlewania w czasie wzrostu bulw.",
-      "wysiew": "Nasiona wysiewać jesienią lub bardzo wczesną wiosną, wymagają stratyfikacji; siew do gruntu na głębokość 1–2 cm.",
-      "zbior": "Bulwy zbiera się jesienią, gdy liście zaczynają żółknąć (wrzesień–październik); można też pozostawić w glebie na zimę."
+      "gleba": {
+        "tekst": "Rośnie na niemal każdej glebie – lekkiej, średniej i ciężkiej – ale woli wilgotną; odczyn od kwaśnego do obojętnego (pH 4,6–7).",
+        "zrodlo": [
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+        ]
+      },
+      "stanowisko": {
+        "tekst": "Stanowisko słoneczne lub półcieniste, gleba stale wilgotna.",
+        "zrodlo": [
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+        ]
+      },
+      "wysiew": {
+        "tekst": "Nasiona szybko tracą zdolność kiełkowania i wymagają co najmniej 8 tygodni wilgotnego chłodu poniżej 5°C – najlepiej wysiewać je od razu na miejsce stałe od września do listopada; nasiona do siewu wiosennego (marzec) przechowuje się w wilgotnym piasku.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+        ]
+      },
+      "zbior": {
+        "tekst": "Bulwy dojrzewają, gdy liście żółkną (czerwiec); zbiór od lipca do września, gdy nać zasycha.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+        ]
+      }
     },
     "kalendarz": {
       "siew": {
         "miesiące": [
           9,
-          10
+          10,
+          11
         ],
-        "zalecana_faza_ksiezyca": "rosnący",
         "typ": "ogrodniczy",
-        "czas_dnia": "ranek",
-        "intensywność": "średnia",
-        "uwagi": "Siew jesienny pozwala przejść nasionom naturalną stratyfikację. Siej w rzędy na głębokość ok. 1–1,5 cm.",
-        "źródło": "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
-      },
-      "pikowanie": {
-        "miesiące": [
-          3,
-          4
-        ],
-        "zalecana_faza_ksiezyca": "rosnący",
-        "typ": "ogrodniczy",
-        "czas_dnia": "po południu",
-        "intensywność": "niska",
-        "uwagi": "Zalecane tylko przy siewie do inspektu. W gruncie nie wymagane – roślina nie lubi przesadzania.",
-        "źródło": "https://www.researchgate.net/publication/333025940_Cultivation_of_Chaerophyllum_bulbosum"
-      },
-      "nawożenie": {
-        "miesiące": [
-          4,
-          5
-        ],
-        "zalecana_faza_ksiezyca": "rosnący",
-        "typ": "ogrodniczy",
-        "czas_dnia": "ranek",
-        "intensywność": "średnia",
-        "uwagi": "Zaleca się nawożenie organiczne – kompost lub obornik dobrze przerobiony. Nie przesadzaj z azotem.",
-        "źródło": "https://www.gardenfocused.co.uk/vegetable/chaerophyllum-bulbosum.php"
+        "uwagi": "Siew jesienny na miejsce stałe – nasiona przechodzą w gruncie naturalną stratyfikację.",
+        "zrodlo": [
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum",
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+        ]
       },
       "zbior_bulw": {
         "miesiące": [
-          7
+          7,
+          8
         ],
-        "zalecana_faza_ksiezyca": "malejący",
         "typ": "zbiorczy",
-        "czas_dnia": "ranek",
-        "intensywność": "wysoka",
-        "uwagi": "Zbiór po zaschnięciu naci. Delikatnie wykop, by nie uszkodzić cienkiej skórki bulw. Przechowuj jak marchew.",
-        "źródło": "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
-      },
-      "zbior_nasion": {
-        "miesiące": [
-          8,
-          9
-        ],
-        "zalecana_faza_ksiezyca": "malejący",
-        "typ": "zbiorczy",
-        "czas_dnia": "po południu",
-        "intensywność": "średnia",
-        "uwagi": "Zbieraj suche baldachy nasienne, gdy są brązowe i pękają przy dotyku. Dosuszaj w przewiewnym miejscu.",
-        "źródło": "https://www.hobbyzahrada.cz/clanek-3135-chaerophyllum-bulbosum-svireznik-hliznaty.htm"
-      },
-      "pielenie": {
-        "miesiące": [
-          4,
-          5
-        ],
-        "zalecana_faza_ksiezyca": "bez znaczenia",
-        "typ": "techniczny",
-        "czas_dnia": "dowolny",
-        "intensywność": "średnia",
-        "uwagi": "Roślina źle znosi konkurencję chwastów – piel w miarę potrzeb, szczególnie w fazie wschodów.",
-        "źródło": "https://pl.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+        "uwagi": "Zbiór, gdy nać zasycha – zwykle w lipcu i sierpniu przy siewie jesiennym.",
+        "zrodlo": [
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum",
+          "https://en.wikipedia.org/wiki/Chaerophyllum_bulbosum"
+        ]
       },
       "przesadzanie": {
-        "miesiące": [],
-        "zalecana_faza_ksiezyca": "bez znaczenia",
         "typ": "ogrodniczy",
-        "czas_dnia": "dowolny",
-        "intensywność": "symboliczna",
-        "uwagi": "Świerząbek bulwiasty nie znosi przesadzania – zaleca się tylko siew bezpośredni do gruntu.",
-        "źródło": "https://www.researchgate.net/publication/333025940"
-      },
-      "zbior_ksiezycowy": {
-        "miesiące": [
-          7
-        ],
-        "zalecana_faza_ksiezyca": "pełnia",
-        "typ": "rytualny",
-        "czas_dnia": "wieczór",
-        "intensywność": "symboliczna",
-        "uwagi": "W tradycji ludowej zbiór bulw w pełnię zapewniał dłuższą trwałość i głębszy smak.",
-        "źródło": "https://www.thespruce.com/moon-phase-gardening-5219263"
+        "uwagi": "Nasiona najlepiej wysiewać od razu na miejsce stałe.",
+        "zrodlo": [
+          "https://pfaf.org/user/Plant.aspx?LatinName=Chaerophyllum+bulbosum"
+        ]
       }
     }
   }

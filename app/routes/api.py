@@ -1,4 +1,5 @@
 # app/routes/api.py
+import os
 import re
 from flask import Blueprint, jsonify
 from app.utils.helpers import get_all_recipes, get_all_plants_list, get_plant_data, get_recipe_store_files
@@ -87,7 +88,9 @@ def _przepisnik_rows():
     from app.routes.recipes import przepisnik_recipes
     from app.utils.recipe_store import store_files
     from app.utils.helpers import recipes_dir
-    key = tuple((f['name'], f['size']) for f in store_files(recipes_dir()) if f['used'])
+    from app.utils.nieprzetestowane import decyzje
+    key = (tuple((f['name'], f['size']) for f in store_files(recipes_dir()) if f['used']),
+           str([sorted(x) for x in decyzje(os.path.join(recipes_dir(), '..'))]))
     if key != _przepisnik['key']:
         _przepisnik.update(key=key, rows=przepisnik_recipes())
     return _przepisnik['rows']
@@ -100,7 +103,8 @@ def api_przepis(nr):
     rows = _przepisnik_rows()
     if not 0 <= nr < len(rows):
         abort(404)
-    return _json_utf8(rows[nr])
+    from app.utils.nieprzetestowane import do_pokazania
+    return _json_utf8(do_pokazania(rows[nr]) if rows[nr].get('_nieprzetestowany') else rows[nr])
 
 
 @api_bp.route('/przepisnik.json')
@@ -108,8 +112,10 @@ def api_przepisnik():
     """Tekst do wyszukiwania w Przepisniku: lista w kolejnosci numerow przepisow (_nr). Male litery, kazde slowo
     raz, bez zrodel i adresow - pobierany, gdy ktos zacznie szukac."""
     from app.utils.home_data import search_text
-    skip = {'zrodla', 'zrodlo', 'siedziba', '_z_sieci', '_zrodlo', '_nr', '_plik', 'url'}
-    return _json_utf8({'wersja': 1, 'teksty': [search_text(r, skip=skip, normalize=False) for r in _przepisnik_rows()]})
+    from app.utils.nieprzetestowane import UKRYTE
+    skip = {'zrodla', 'zrodlo', 'siedziba', '_z_sieci', '_zrodlo', '_nr', '_plik', 'url', '_odcisk', '_sprawdzony', '_nieprzetestowany'}
+    return _json_utf8({'wersja': 1, 'teksty': [search_text(r, skip=skip | UKRYTE if r.get('_nieprzetestowany') else skip, normalize=False)
+                                               for r in _przepisnik_rows()]})
 
 
 @api_bp.route('/zrodla_podglad.json')

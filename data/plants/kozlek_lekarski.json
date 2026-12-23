@@ -103,7 +103,7 @@
     "Rycina": "https://upload.wikimedia.org/wikipedia/commons/7/73/156_Valeriana_officinalis_L.jpg"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-05",
+    "zaktualizowano": "2026-12-23",
     "w_url": true,
     "zdjecia": [
       {
@@ -155,40 +155,109 @@
   },
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-05",
-    "uporzadkowano": "2026-11-05",
+    "zaktualizowano": "2026-12-23",
+    "uporzadkowano": "2026-12-23",
     "uklad": "deterministyczny",
     "zrodla": [
+      {
+        "nazwa": "Wikipedia (fr): Valériane officinale",
+        "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale",
+        "jezyk": "fr",
+        "typ": "wikipedia",
+        "nr": 1
+      },
       {
         "nazwa": "Wikipedia (ja): セイヨウカノコソウ",
         "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%82%AB%E3%83%8E%E3%82%B3%E3%82%BD%E3%82%A6",
         "jezyk": "ja",
         "typ": "wikipedia",
-        "nr": 1
+        "nr": 2
+      },
+      {
+        "nazwa": "Wikipedia (ru): Валериана лекарственная",
+        "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F",
+        "jezyk": "ru",
+        "typ": "wikipedia",
+        "nr": 3
+      },
+      {
+        "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+        "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0",
+        "jezyk": "uk",
+        "typ": "wikipedia",
+        "nr": 4
       },
       {
         "nazwa": "Kotobank (Nipponica, Heibonsha, Britannica JP, Mypedia)",
         "url": "https://kotobank.jp/word/%E3%81%9B%E3%81%84%E3%82%88%E3%81%86%E3%81%8B%E3%81%AE%E3%81%93%E3%81%9D%E3%81%86-1350639",
         "jezyk": "ja",
         "typ": "strona",
-        "nr": 2
+        "nr": 5
       },
       {
         "nazwa": "resources.ancientpurity.com",
         "url": "https://resources.ancientpurity.com/comprehensive-adaptogenic-herbs-guide-how-nature-helps-combat-stress/",
         "jezyk": "en-GB",
         "typ": "strona",
-        "nr": 3
+        "nr": 6
       },
       {
         "nazwa": "stronazdrowia.pl",
         "url": "https://stronazdrowia.pl/ukoi-nerwy-i-stres-pomoze-spokojnie-zasnac-zaparz-te-korzenie-i-pij-przed-snem-herbata-z-waleriany-na-uspokojenie/ar/c14p2-27582055",
         "jezyk": "pl-PL",
         "typ": "strona",
-        "nr": 4
+        "nr": 7
       }
     ],
     "sekcje": [
+      {
+        "klucz": "opis",
+        "tytul": "Opis i wygląd",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Tworzy pionowe, szaro-żółte kłącze, z którego wyrastają długie, grube korzenie.",
+            "czesc": "korzeń",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4321"
+            ]
+          },
+          {
+            "tekst": "Kwiaty są nieregularne, z połączonymi płatkami, zebrane w duże kwiatostany przypominające tarczowate wiechy.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4296"
+            ]
+          },
+          {
+            "tekst": "Kłącze — krótkie, grube (o długości do 4 cm, grubości do 3 cm), z luźnym rdzeniem, często puste w środku, z poprzecznymi przegrodami.",
+            "czesc": "kłącze",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4309"
+            ]
+          },
+          {
+            "tekst": "Kwiaty, o nieregularnym kształcie, są małe i mają biało-różowy kolor. Kwitną od maja do sierpnia, są zapylane przez owady, miododajne i zebrane w baldachy na końcach łodyg.",
+            "czesc": "liście",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4322"
+            ]
+          }
+        ]
+      },
       {
         "klucz": "wystepowanie",
         "tytul": "Występowanie",
@@ -196,10 +265,30 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Waleriana, a dokładnie kozłek lekarski (Valeriana officinalis) to roślina pospolicie występująca w Europie, Azji i Ameryce Północnej.",
+            "tekst": "Dość powszechna w Europie i Azji, z wyjątkiem regionu śródziemnomorskiego.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4323"
+            ]
+          },
+          {
+            "tekst": "Waleriana występuje w zaroślach wierzbowych, na wilgotnych i podmokłych łąkach oraz w wilgotnych lasach liściastych i mieszanych.",
             "czesc": null,
             "zrodla": [
               4
+            ],
+            "fakty": [
+              "s4297"
+            ]
+          },
+          {
+            "tekst": "Waleriana, a dokładnie kozłek lekarski (Valeriana officinalis) to roślina pospolicie występująca w Europie, Azji i Ameryce Północnej.",
+            "czesc": null,
+            "zrodla": [
+              7
             ],
             "fakty": [
               "s2917"
@@ -217,7 +306,7 @@
             "tekst": "Kwitnie od czerwca do sierpnia, ale surowcem zielarskim jest jej kłącze i korzeń, które najlepiej zbierać na wiosnę lub na jesieni, czyli poza okresem kwitnienia.",
             "czesc": "korzeń",
             "zrodla": [
-              4
+              7
             ],
             "fakty": [
               "s2918"
@@ -235,7 +324,7 @@
             "tekst": "W składzie znajduje się kwas valerianowy. Zawiera również terpeny, składniki lotne oraz alkaloidy. Kłącza i korzenie zawierające te składniki nazywane są w Europie „korzeniem waleriany”. Zawartość olejku eterycznego jest mniejsza niż w przypadku kanokosou.",
             "czesc": "korzeń",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2912"
@@ -250,10 +339,30 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "W średniowiecznej Europie roślinę tę stosowano w leczeniu różnych zaburzeń nerwowych, w tym padaczki.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4291"
+            ]
+          },
+          {
+            "tekst": "W weterynarii walerianę stosuje się w przypadku padaczki i drgawek.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4294"
+            ]
+          },
+          {
             "tekst": "Zioło to, znane ze swoich właściwości uspokajających, delikatnie działa kojąco na układ nerwowy, pomagając wyciszyć niespokojny umysł i sprzyjając głębokiemu, regenerującemu senowi.",
             "czesc": null,
             "zrodla": [
-              3
+              6
             ],
             "fakty": [
               "s2915"
@@ -263,7 +372,7 @@
             "tekst": "…Olejek eteryczny zawiera różne seskwiterpeny i monoterpeny, ma charakterystyczny zapach i jest stosowany jako środek uspokajający w stanach niestabilności psychicznej i histerii. Jednak pod względem właściwości leczniczych lepsza jest waleriana japońska niż waleriana lekarska (V. officinalis L.) pochodząca z Europy, z której pozyskuje się korzeń waleriany. Ponadto w Chinach kilka gatunków z tej rodziny jest wykorzystywanych w medycynie ludowej pod nazwą „ketsuso”.…",
             "czesc": "korzeń",
             "zrodla": [
-              2
+              5
             ],
             "fakty": [
               "s2913"
@@ -273,7 +382,7 @@
             "tekst": "Korzeń kozłka lekarskiego: Korzeń kozłka lekarskiego od dawna cieszy się uznaniem jako silny naturalny środek leczniczy, powszechnie stosowany ze względu na swoją niezwykłą zdolność do łagodzenia bezsenności i zmniejszania niepokoju.",
             "czesc": "korzeń",
             "zrodla": [
-              3
+              6
             ],
             "fakty": [
               "s2914"
@@ -283,10 +392,170 @@
             "tekst": "Wspomagając relaksację i łagodząc napięcie, które często towarzyszy stresowi i niepokojowi, korzeń waleriany stanowi holistyczne podejście do osiągnięcia spokoju bez skutków ubocznych, jakie zwykle wiążą się z farmaceutycznymi środkami nasennymi lub lekami przeciwlękowymi.",
             "czesc": "korzeń",
             "zrodla": [
-              3
+              6
             ],
             "fakty": [
               "s2916"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "medycyna_wschodu",
+        "tytul": "Medycyna chińska, kampo, ajurweda",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "W celach leczniczych wykorzystuje się kłącze i korzenie tej rośliny. Stosuje się ją jako środek uspokajający oraz przeciwskurczowy (w odniesieniu do mięśni gładkich narządów przewodu pokarmowego i układu moczowego).",
+            "czesc": "kłącze",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4311"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "historia",
+        "tytul": "Historia i nazwa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "W przeszłości Valeriana officinalis była również uważana za potężny eliksir miłosny.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4313"
+            ]
+          },
+          {
+            "tekst": "Waleriana była szeroko stosowana podczas obu wojen światowych w leczeniu różnych urazów nerwowych, jakich doznali żołnierze.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4314"
+            ]
+          },
+          {
+            "tekst": "Diokorydes pisał o walerianie jako o „środku pozwalającym kontrolować myśli”.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4307"
+            ]
+          },
+          {
+            "tekst": "Na skalę przemysłową zaczęto ją pozyskiwać w Rosji w XVIII wieku.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4310"
+            ]
+          },
+          {
+            "tekst": "Już lekarze starożytnej Grecji wiedzieli o wpływie waleriany lekarskiej na wyższą działalność nerwową.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4290"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "kultura",
+        "tytul": "Wierzenia i tradycje",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Kwiaty wchodzą w skład preparatu 507 stosowanego przez rolników uprawiających rolnictwo biodynamiczne.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4324"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "magia",
+        "tytul": "Magia i zabobony",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "W przeszłości Valeriana officinalis była uważana za roślinę magiczną, kojarzoną z białą magią.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4315"
+            ]
+          },
+          {
+            "tekst": "Charakteryzuje się szczególnym działaniem na koty, podobnym do działania narkotyków na człowieka.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4293"
+            ]
+          },
+          {
+            "tekst": "Wyciąg z korzenia waleriany lekarskiej wywiera niezwykły wpływ na domowe koty i inne kotowate (tygrysy, lwy, pumy itp.).",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4295"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "nazwy_ludowe",
+        "tytul": "Nazwy ludowe",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Waleriana lekarska, zwana również walerianą pagórkową lub walerianą drobnolistną (Valeriana officinalis L.), znana również pod potocznymi nazwami „zioło kotów”, „zioło św. Jerzego” lub „zioło na siniaki”, jest wieloletnią rośliną zielną z rodziny kaprifoliowatych (dawniej walerianowatych).",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4312"
+            ]
+          },
+          {
+            "tekst": "Stąd też pochodzi ludowa nazwa tej rośliny — „koci trawa” lub „koci korzeń”.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4292"
             ]
           }
         ]
@@ -298,13 +567,99 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "Korzenie i kłącza waleriany mają zdolność gromadzenia Cs-137 z gleby, co należy wziąć pod uwagę podczas zbioru na terenach o podwyższonej zawartości tego pierwiastka w glebie.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4306"
+            ]
+          },
+          {
             "tekst": "Do łagodnych i rzadkich skutków ubocznych należą: - bóle głowy, - zawroty głowy, - nadmierna senność, - uczucie otępienia, - suchość w ustach, - dolegliwości żołądkowo-jelitowe (np. bóle brzucha, nudności).",
             "czesc": null,
             "zrodla": [
-              4
+              7
             ],
             "fakty": [
               "s2919"
+            ]
+          },
+          {
+            "tekst": "Mutagenność i cytotoksyczność walepotriatów jest dobrze udokumentowana [proszę o podanie źródeł].",
+            "czesc": "korzeń",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4319"
+            ]
+          },
+          {
+            "tekst": "Zgłoszono co najmniej dwa przypadki ciężkiej hiponatremii spowodowanej spożyciem tej rośliny.",
+            "czesc": "korzeń",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4320"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "uprawa",
+        "tytul": "Uprawa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Po zbiorach korzenie, ewentualnie podzielone, suszy się w niskiej temperaturze (< 40 °C), aby zapobiec utracie kwasu walerenowego, a następnie przechowuje się je w zamkniętym opakowaniu, w suchym miejscu i z dala od światła.",
+            "czesc": "korzeń",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4316"
+            ]
+          },
+          {
+            "tekst": "Obecnie w Europie produkuje się 1200 ton suszonych korzeni na powierzchni około 400 hektarów.",
+            "czesc": "korzeń",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4317"
+            ]
+          },
+          {
+            "tekst": "Dwie trzecie z 50–80 hektarów upraw we Francji znajduje się w regionie Anjou (odmiana Valia).",
+            "czesc": "korzeń",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4318"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "ciekawostki",
+        "tytul": "Ciekawostki",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Substancją czynną wywołującą ten efekt jest aktynidyna, a zjawisko to wynika prawdopodobnie z tego, że zapach aktynidyny przypomina zapach 3-merkapto-3-metylobutan-1-olu, występującego w moczu kotów.",
+            "czesc": "korzeń",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4308"
             ]
           }
         ]
@@ -312,11 +667,29 @@
     ],
     "czesci": {
       "korzeń": [
+        "s4321",
         "s2918",
         "s2912",
         "s2913",
         "s2914",
-        "s2916"
+        "s2916",
+        "s4319",
+        "s4320",
+        "s4316",
+        "s4317",
+        "s4318",
+        "s4308"
+      ],
+      "kwiaty": [
+        "s4296",
+        "s4324"
+      ],
+      "kłącze": [
+        "s4309",
+        "s4311"
+      ],
+      "liście": [
+        "s4322"
       ]
     },
     "fakty": [
@@ -415,12 +788,336 @@
           "url": "https://stronazdrowia.pl/ukoi-nerwy-i-stres-pomoze-spokojnie-zasnac-zaparz-te-korzenie-i-pij-przed-snem-herbata-z-waleriany-na-uspokojenie/ar/c14p2-27582055"
         },
         "cytat": "Do łagodnych i rzadkich skutków ubocznych należą: - bóle głowy, - zawroty głowy, - nadmierna senność, - uczucie otępienia, - suchość w ustach, - dolegliwości żołądkowo-jelitowe (np. bóle brzucha, nudności)."
+      },
+      {
+        "id": "s4290",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Już lekarze starożytnej Grecji wiedzieli o wpływie waleriany lekarskiej na wyższą działalność nerwową.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+          "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0"
+        },
+        "cytat": "Про вплив валер'яни лікарської на вищу нервову діяльність було відомо ще лікарям Стародавньої Греції."
+      },
+      {
+        "id": "s4291",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": null,
+        "tekst": "W średniowiecznej Europie roślinę tę stosowano w leczeniu różnych zaburzeń nerwowych, w tym padaczki.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+          "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0"
+        },
+        "cytat": "У середньовічній Європі цю рослину застосовували для лікування різноманітних нервових розладах, у тому числі при епілепсії."
+      },
+      {
+        "id": "s4292",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Stąd też pochodzi ludowa nazwa tej rośliny — „koci trawa” lub „koci korzeń”.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+          "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0"
+        },
+        "cytat": "Звідси й народна назва рослини — «котяча трава» або «котячий корінь»."
+      },
+      {
+        "id": "s4293",
+        "sekcja": "magia",
+        "czesc": null,
+        "tekst": "Charakteryzuje się szczególnym działaniem na koty, podobnym do działania narkotyków na człowieka.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+          "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0"
+        },
+        "cytat": "Відрізняється особливою дією на кішок, що схожа з дією наркотиків на людину."
+      },
+      {
+        "id": "s4294",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": null,
+        "tekst": "W weterynarii walerianę stosuje się w przypadku padaczki i drgawek.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+          "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0"
+        },
+        "cytat": "У ветеринарії валер'яну застосовують при епілепсії і конвульсіях."
+      },
+      {
+        "id": "s4295",
+        "sekcja": "magia",
+        "czesc": null,
+        "tekst": "Wyciąg z korzenia waleriany lekarskiej wywiera niezwykły wpływ na domowe koty i inne kotowate (tygrysy, lwy, pumy itp.).",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+          "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0"
+        },
+        "cytat": "Екстракт кореня валер'яни лікарської справляє незвичайну дію на домашніх котів та інших котячих (тигри, леви, пуми і т. д.)."
+      },
+      {
+        "id": "s4296",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Kwiaty są nieregularne, z połączonymi płatkami, zebrane w duże kwiatostany przypominające tarczowate wiechy.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+          "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0"
+        },
+        "cytat": "Квітки неправильні, зрослопелюсткові, зібрані у великі щиткоподібно-волотисті суцвіття."
+      },
+      {
+        "id": "s4297",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Waleriana występuje w zaroślach wierzbowych, na wilgotnych i podmokłych łąkach oraz w wilgotnych lasach liściastych i mieszanych.",
+        "jezyk": "uk",
+        "zrodlo": {
+          "nazwa": "Wikipedia (uk): Валер'яна лікарська",
+          "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%27%D1%8F%D0%BD%D0%B0_%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0"
+        },
+        "cytat": "Валер'яна трапляється у вільшняках, на сирих і заболочених луках, у сирих листяних і мішаних лісах."
+      },
+      {
+        "id": "s4306",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "Korzenie i kłącza waleriany mają zdolność gromadzenia Cs-137 z gleby, co należy wziąć pod uwagę podczas zbioru na terenach o podwyższonej zawartości tego pierwiastka w glebie.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Валериана лекарственная",
+          "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F"
+        },
+        "cytat": "Корни и корневища валерианы способны к аккумуляции Cs137 из почвы, что следует учесть при сборе в местностях с повышенным его содержанием в почве."
+      },
+      {
+        "id": "s4307",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Diokorydes pisał o walerianie jako o „środku pozwalającym kontrolować myśli”.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Валериана лекарственная",
+          "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F"
+        },
+        "cytat": "Диоскорид писал о валериане как о «средстве, способном управлять мыслями»."
+      },
+      {
+        "id": "s4308",
+        "sekcja": "ciekawostki",
+        "czesc": "korzeń",
+        "tekst": "Substancją czynną wywołującą ten efekt jest aktynidyna, a zjawisko to wynika prawdopodobnie z tego, że zapach aktynidyny przypomina zapach 3-merkapto-3-metylobutan-1-olu, występującego w moczu kotów.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Валериана лекарственная",
+          "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F"
+        },
+        "cytat": "Действующее вещество, вызывающее такой эффект, — актинидин, и этот эффект, вероятно, объясняется тем, что запах актинидина похож на запах 3-меркапто-3-метилбутан-1-ола, содержащегося в моче кошачьих."
+      },
+      {
+        "id": "s4309",
+        "sekcja": "opis",
+        "czesc": "kłącze",
+        "tekst": "Kłącze — krótkie, grube (o długości do 4 cm, grubości do 3 cm), z luźnym rdzeniem, często puste w środku, z poprzecznymi przegrodami.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Валериана лекарственная",
+          "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F"
+        },
+        "cytat": "Корневище — короткое, толстое (длиной до 4 см, толщиной до 3 см), с рыхлой сердцевиной, часто полое, с поперечными перегородками."
+      },
+      {
+        "id": "s4310",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Na skalę przemysłową zaczęto ją pozyskiwać w Rosji w XVIII wieku.",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Валериана лекарственная",
+          "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F"
+        },
+        "cytat": "В промышленных масштабах её стали заготавливать в России в XVIII веке."
+      },
+      {
+        "id": "s4311",
+        "sekcja": "medycyna_wschodu",
+        "czesc": "kłącze",
+        "tekst": "W celach leczniczych wykorzystuje się kłącze i korzenie tej rośliny. Stosuje się ją jako środek uspokajający oraz przeciwskurczowy (w odniesieniu do mięśni gładkich narządów przewodu pokarmowego i układu moczowego).",
+        "jezyk": "ru",
+        "zrodlo": {
+          "nazwa": "Wikipedia (ru): Валериана лекарственная",
+          "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F"
+        },
+        "cytat": "В медицинских целях используют корневище и корни растения. Применяется в качестве седативного лекарственного средства и как спазмолитик (в отношении гладкой мускулатуры органов желудочно-кишечного тракта (ЖКТ) и мочевыделительной системы)."
+      },
+      {
+        "id": "s4312",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Waleriana lekarska, zwana również walerianą pagórkową lub walerianą drobnolistną (Valeriana officinalis L.), znana również pod potocznymi nazwami „zioło kotów”, „zioło św. Jerzego” lub „zioło na siniaki”, jest wieloletnią rośliną zielną z rodziny kaprifoliowatych (dawniej walerianowatych).",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "La Valériane officinale ou Valériane des collines ou Valériane à petites feuilles (Valeriana officinalis L.), connue aussi sous les appellations vernaculaires d’Herbe-au(x)-chat(s), d’Herbe de Saint-Georges, ou d’Herbe à la meurtrie est une"
+      },
+      {
+        "id": "s4313",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "W przeszłości Valeriana officinalis była również uważana za potężny eliksir miłosny.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Autrefois Valeriana officinalis était également considérée comme un puissant philtre d'amour."
+      },
+      {
+        "id": "s4314",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Waleriana była szeroko stosowana podczas obu wojen światowych w leczeniu różnych urazów nerwowych, jakich doznali żołnierze.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "La valériane a été très consommée au cours des deux guerres mondiales, pour traiter les différents traumatismes nerveux subis par les combattants."
+      },
+      {
+        "id": "s4315",
+        "sekcja": "magia",
+        "czesc": null,
+        "tekst": "W przeszłości Valeriana officinalis była uważana za roślinę magiczną, kojarzoną z białą magią.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Jadis, Valeriana officinalis était considérée comme une plante magique associée à la magie blanche."
+      },
+      {
+        "id": "s4316",
+        "sekcja": "uprawa",
+        "czesc": "korzeń",
+        "tekst": "Po zbiorach korzenie, ewentualnie podzielone, suszy się w niskiej temperaturze (< 40 °C), aby zapobiec utracie kwasu walerenowego, a następnie przechowuje się je w zamkniętym opakowaniu, w suchym miejscu i z dala od światła.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Après la récolte, les racines, éventuellement divisées, sont séchées à basse température (< 40 °C) pour éviter les pertes en acide valérénique, puis conservées en emballage fermé, au sec et à l'abri de la lumière."
+      },
+      {
+        "id": "s4317",
+        "sekcja": "uprawa",
+        "czesc": "korzeń",
+        "tekst": "Obecnie w Europie produkuje się 1200 ton suszonych korzeni na powierzchni około 400 hektarów.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Actuellement, 1200 tonnes de racines sèches sont produites en Europe, sur environ 400 hectares."
+      },
+      {
+        "id": "s4318",
+        "sekcja": "uprawa",
+        "czesc": "korzeń",
+        "tekst": "Dwie trzecie z 50–80 hektarów upraw we Francji znajduje się w regionie Anjou (odmiana Valia).",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Les deux tiers des 50 à 80 hectares cultivés en France sont situés en Anjou (variété Valia)."
+      },
+      {
+        "id": "s4319",
+        "sekcja": "bezpieczenstwo",
+        "czesc": "korzeń",
+        "tekst": "Mutagenność i cytotoksyczność walepotriatów jest dobrze udokumentowana [proszę o podanie źródeł].",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Le caractère mutagène et cytotoxique des valépotriates est bien établi [références souhaitées]."
+      },
+      {
+        "id": "s4320",
+        "sekcja": "bezpieczenstwo",
+        "czesc": "korzeń",
+        "tekst": "Zgłoszono co najmniej dwa przypadki ciężkiej hiponatremii spowodowanej spożyciem tej rośliny.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Au moins deux cas d'hyponatrémie sévères causés par la consommation de cette plante ont été rapportés."
+      },
+      {
+        "id": "s4321",
+        "sekcja": "opis",
+        "czesc": "korzeń",
+        "tekst": "Tworzy pionowe, szaro-żółte kłącze, z którego wyrastają długie, grube korzenie.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Elle forme un rhizome vertical gris-jaune, d'où partent de longues racines épaisses."
+      },
+      {
+        "id": "s4322",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Kwiaty, o nieregularnym kształcie, są małe i mają biało-różowy kolor. Kwitną od maja do sierpnia, są zapylane przez owady, miododajne i zebrane w baldachy na końcach łodyg.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Les fleurs, irrégulières, sont petites et de couleur blanc rosé. Elles sont visibles de mai à août, entomophiles, mellifères, groupées en corymbes à l'extrémité de la tige."
+      },
+      {
+        "id": "s4323",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Dość powszechna w Europie i Azji, z wyjątkiem regionu śródziemnomorskiego.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Assez commune en Europe et en Asie, sauf dans la région méditerranéenne."
+      },
+      {
+        "id": "s4324",
+        "sekcja": "kultura",
+        "czesc": "kwiaty",
+        "tekst": "Kwiaty wchodzą w skład preparatu 507 stosowanego przez rolników uprawiających rolnictwo biodynamiczne.",
+        "jezyk": "fr",
+        "zrodlo": {
+          "nazwa": "Wikipedia (fr): Valériane officinale",
+          "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale"
+        },
+        "cytat": "Les fleurs entrent dans la composition de la préparation 507 utilisée par les agriculteurs biodynamistes."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-05",
+    "zaktualizowano": "2026-12-23",
     "pola": {
       "opis": {
         "tytul": "Opis - Opis ogólny",
@@ -443,9 +1140,27 @@
             "fakty": []
           },
           {
+            "tekst": "Tworzy pionowe, szaro-żółte kłącze, z którego wyrastają długie, grube korzenie.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4321"
+            ]
+          },
+          {
+            "tekst": "Dość powszechna w Europie i Azji, z wyjątkiem regionu śródziemnomorskiego.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4323"
+            ]
+          },
+          {
             "tekst": "Waleriana, a dokładnie kozłek lekarski (Valeriana officinalis) to roślina pospolicie występująca w Europie, Azji i Ameryce Północnej.",
             "zrodla": [
-              4
+              7
             ],
             "fakty": [
               "s2917"
@@ -453,30 +1168,108 @@
           }
         ],
         "model": "bez LLM",
-        "wejscie": "f01fba8fa012f5e9"
+        "wejscie": "44259aba9f50b3de"
       },
-      "czesci_rosliny.korzen_i_klacze.opis_botaniczny": {
-        "tytul": "Surowce i zbiory - Radix Valerianae cum Rhizomate: Opis surowca",
+      "profil_energetyczny.smak": {
+        "tytul": "Natura i siedlisko - Smak",
         "typ": "tekst",
-        "oryginal": "Wykopywane jesienią (wrzesień/październik) lub wczesną wiosną u roślin dwuletnich.",
+        "oryginal": "Ostry, gorzki, lekko słodkawy",
         "tresc": [
           {
-            "tekst": "Wykopywane jesienią (wrzesień/październik) lub wczesną wiosną u roślin dwuletnich.",
+            "tekst": "Ostry, gorzki, lekko słodkawy",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kwiaty są nieregularne, z połączonymi płatkami, zebrane w duże kwiatostany przypominające tarczowate wiechy.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4296"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "d069d9d611df67b4"
+      },
+      "czesci_rosliny.kłącze.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Kłącze (nowa część z sieci): Opis surowca",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Kłącze — krótkie, grube (o długości do 4 cm, grubości do 3 cm), z luźnym rdzeniem, często puste w środku, z poprzecznymi przegrodami.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4309"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "1fe655bef2f21271"
+      },
+      "wymagania.stanowisko": {
+        "tytul": "Natura i siedlisko - Stanowisko",
+        "typ": "tekst",
+        "oryginal": "Słoneczne do półcienistego. Najlepiej czuje się w miejscach jasnych, ale o wilgotnym powietrzu.",
+        "tresc": [
+          {
+            "tekst": "Słoneczne do półcienistego.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Najlepiej czuje się w miejscach jasnych, ale o wilgotnym powietrzu.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Waleriana występuje w zaroślach wierzbowych, na wilgotnych i podmokłych łąkach oraz w wilgotnych lasach liściastych i mieszanych.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4297"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "1e03fcaca75ba9a6"
+      },
+      "czesci_rosliny.korzen_i_klacze.czas_zbioru": {
+        "tytul": "Surowce i zbiory - Radix Valerianae cum Rhizomate: Zbiór",
+        "typ": "tekst",
+        "oryginal": "Wrzesień - Październik.",
+        "tresc": [
+          {
+            "tekst": "Wrzesień - Październik.",
             "zrodla": [],
             "fakty": []
           },
           {
             "tekst": "Kwitnie od czerwca do sierpnia, ale surowcem zielarskim jest jej kłącze i korzeń, które najlepiej zbierać na wiosnę lub na jesieni, czyli poza okresem kwitnienia.",
             "zrodla": [
-              4
+              7
             ],
             "fakty": [
               "s2918"
             ]
+          },
+          {
+            "tekst": "Po zbiorach korzenie, ewentualnie podzielone, suszy się w niskiej temperaturze (< 40 °C), aby zapobiec utracie kwasu walerenowego, a następnie przechowuje się je w zamkniętym opakowaniu, w suchym miejscu i z dala od światła.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4316"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "d1f0cb8f666fbfed"
+        "wejscie": "64af04298cbd5096"
       },
       "czesci_rosliny.korzen_i_klacze.skladniki_aktywne": {
         "tytul": "Surowce i zbiory - Radix Valerianae cum Rhizomate: Substancje czynne",
@@ -517,7 +1310,7 @@
           {
             "tekst": "W składzie znajduje się kwas valerianowy. Zawiera również terpeny, składniki lotne oraz alkaloidy. Kłącza i korzenie zawierające te składniki nazywane są w Europie „korzeniem waleriany”. Zawartość olejku eterycznego jest mniejsza niż w przypadku kanokosou.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2912"
@@ -526,6 +1319,127 @@
         ],
         "model": "bez LLM",
         "wejscie": "cf0ad3150148ab63"
+      },
+      "ciekawostki": {
+        "tytul": "Wiedza tajemna - Ciekawostki",
+        "typ": "lista",
+        "oryginal": [
+          "Zapach schnącego korzenia kozłka działa na koty jak silny afrodyzjak i narkotyk (podobny do kocimiętki) – koty potrafią wygrzebać świeżo posadzony korzeń z ziemi.",
+          "W średniowieczu wierzono, że kozłek chroni przed czarami i elfami, dlatego wieszano go nad drzwiami domów.",
+          "Kwas walerenowy działa na receptory GABA w mózgu w podobny sposób jak benzodiazepiny (np. Valium), ale w sposób znacznie łagodniejszy i bez potencjału uzależniającego.",
+          "Nazwa 'waleriana' pochodzi prawdopodobnie od łacińskiego 'valere' – być zdrowym, silnym.",
+          "Szczurołap z Hameln według niektórych legend używał korzenia kozłka, aby zwabić szczury, które (podobnie jak koty) są wrażliwe na ten zapach."
+        ],
+        "tresc": [
+          {
+            "tekst": "Zapach schnącego korzenia kozłka działa na koty jak silny afrodyzjak i narkotyk (podobny do kocimiętki) – koty potrafią wygrzebać świeżo posadzony korzeń z ziemi.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W średniowieczu wierzono, że kozłek chroni przed czarami i elfami, dlatego wieszano go nad drzwiami domów.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kwas walerenowy działa na receptory GABA w mózgu w podobny sposób jak benzodiazepiny (np. Valium), ale w sposób znacznie łagodniejszy i bez potencjału uzależniającego.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Nazwa 'waleriana' pochodzi prawdopodobnie od łacińskiego 'valere' – być zdrowym, silnym.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Szczurołap z Hameln według niektórych legend używał korzenia kozłka, aby zwabić szczury, które (podobnie jak koty) są wrażliwe na ten zapach.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W średniowiecznej Europie roślinę tę stosowano w leczeniu różnych zaburzeń nerwowych, w tym padaczki.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4291"
+            ]
+          },
+          {
+            "tekst": "W przeszłości Valeriana officinalis była również uważana za potężny eliksir miłosny.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4313"
+            ]
+          },
+          {
+            "tekst": "Waleriana była szeroko stosowana podczas obu wojen światowych w leczeniu różnych urazów nerwowych, jakich doznali żołnierze.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4314"
+            ]
+          },
+          {
+            "tekst": "Diokorydes pisał o walerianie jako o „środku pozwalającym kontrolować myśli”.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4307"
+            ]
+          },
+          {
+            "tekst": "Na skalę przemysłową zaczęto ją pozyskiwać w Rosji w XVIII wieku.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4310"
+            ]
+          },
+          {
+            "tekst": "Już lekarze starożytnej Grecji wiedzieli o wpływie waleriany lekarskiej na wyższą działalność nerwową.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4290"
+            ]
+          },
+          {
+            "tekst": "Waleriana lekarska, zwana również walerianą pagórkową lub walerianą drobnolistną (Valeriana officinalis L.), znana również pod potocznymi nazwami „zioło kotów”, „zioło św. Jerzego” lub „zioło na siniaki”, jest wieloletnią rośliną zielną z rodziny kaprifoliowatych (dawniej walerianowatych).",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4312"
+            ]
+          },
+          {
+            "tekst": "Stąd też pochodzi ludowa nazwa tej rośliny — „koci trawa” lub „koci korzeń”.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4292"
+            ]
+          },
+          {
+            "tekst": "Substancją czynną wywołującą ten efekt jest aktynidyna, a zjawisko to wynika prawdopodobnie z tego, że zapach aktynidyny przypomina zapach 3-merkapto-3-metylobutan-1-olu, występującego w moczu kotów.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4308"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "01f04e742dd5a310"
       },
       "zastosowanie.medyczne": {
         "tytul": "Praktyczne zastosowanie - Medycyna",
@@ -538,9 +1452,18 @@
             "fakty": []
           },
           {
+            "tekst": "W weterynarii walerianę stosuje się w przypadku padaczki i drgawek.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4294"
+            ]
+          },
+          {
             "tekst": "Zioło to, znane ze swoich właściwości uspokajających, delikatnie działa kojąco na układ nerwowy, pomagając wyciszyć niespokojny umysł i sprzyjając głębokiemu, regenerującemu senowi.",
             "zrodla": [
-              3
+              6
             ],
             "fakty": [
               "s2915"
@@ -548,7 +1471,7 @@
           }
         ],
         "model": "bez LLM",
-        "wejscie": "2e8f7eada86bca6e"
+        "wejscie": "dd0d293171201718"
       },
       "czesci_rosliny.korzen_i_klacze.wlasciwości": {
         "tytul": "Surowce i zbiory - Radix Valerianae cum Rhizomate: Działanie",
@@ -563,7 +1486,7 @@
           {
             "tekst": "…Olejek eteryczny zawiera różne seskwiterpeny i monoterpeny, ma charakterystyczny zapach i jest stosowany jako środek uspokajający w stanach niestabilności psychicznej i histerii. Jednak pod względem właściwości leczniczych lepsza jest waleriana japońska niż waleriana lekarska (V. officinalis L.) pochodząca z Europy, z której pozyskuje się korzeń waleriany. Ponadto w Chinach kilka gatunków z tej rodziny jest wykorzystywanych w medycynie ludowej pod nazwą „ketsuso”.…",
             "zrodla": [
-              2
+              5
             ],
             "fakty": [
               "s2913"
@@ -572,7 +1495,7 @@
           {
             "tekst": "Korzeń kozłka lekarskiego: Korzeń kozłka lekarskiego od dawna cieszy się uznaniem jako silny naturalny środek leczniczy, powszechnie stosowany ze względu na swoją niezwykłą zdolność do łagodzenia bezsenności i zmniejszania niepokoju.",
             "zrodla": [
-              3
+              6
             ],
             "fakty": [
               "s2914"
@@ -581,7 +1504,7 @@
           {
             "tekst": "Wspomagając relaksację i łagodząc napięcie, które często towarzyszy stresowi i niepokojowi, korzeń waleriany stanowi holistyczne podejście do osiągnięcia spokoju bez skutków ubocznych, jakie zwykle wiążą się z farmaceutycznymi środkami nasennymi lub lekami przeciwlękowymi.",
             "zrodla": [
-              3
+              6
             ],
             "fakty": [
               "s2916"
@@ -590,6 +1513,98 @@
         ],
         "model": "bez LLM",
         "wejscie": "d9dd63d427c727af"
+      },
+      "czesci_rosliny.kłącze.wlasciwości": {
+        "tytul": "Surowce i zbiory - Kłącze (nowa część z sieci): Działanie",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "W celach leczniczych wykorzystuje się kłącze i korzenie tej rośliny. Stosuje się ją jako środek uspokajający oraz przeciwskurczowy (w odniesieniu do mięśni gładkich narządów przewodu pokarmowego i układu moczowego).",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4311"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "d87d3419f49507b1"
+      },
+      "zastosowanie.ogrodowe": {
+        "tytul": "Praktyczne zastosowanie - Ogród",
+        "typ": "tekst",
+        "oryginal": "Roślina miododajna, przyciąga wiele gatunków owadów zapylających. W ogrodach ozdobnych ceniona za ażurowy pokrój.",
+        "tresc": [
+          {
+            "tekst": "Roślina miododajna, przyciąga wiele gatunków owadów zapylających.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W ogrodach ozdobnych ceniona za ażurowy pokrój.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kwiaty wchodzą w skład preparatu 507 stosowanego przez rolników uprawiających rolnictwo biodynamiczne.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4324"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "df794e887db223cf"
+      },
+      "czesci_rosliny.korzen_i_klacze.ostrzezenia": {
+        "tytul": "Surowce i zbiory - Radix Valerianae cum Rhizomate: Ostrzeżenia",
+        "typ": "tekst",
+        "oryginal": "Suszyć w temp. do 35°C. Zapach korzenia jest bardzo atrakcyjny dla kotów – należy chronić suszarnię!",
+        "tresc": [
+          {
+            "tekst": "Suszyć w temp. do 35°C.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Zapach korzenia jest bardzo atrakcyjny dla kotów – należy chronić suszarnię!",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Korzenie i kłącza waleriany mają zdolność gromadzenia Cs-137 z gleby, co należy wziąć pod uwagę podczas zbioru na terenach o podwyższonej zawartości tego pierwiastka w glebie.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4306"
+            ]
+          },
+          {
+            "tekst": "Mutagenność i cytotoksyczność walepotriatów jest dobrze udokumentowana [proszę o podanie źródeł].",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4319"
+            ]
+          },
+          {
+            "tekst": "Zgłoszono co najmniej dwa przypadki ciężkiej hiponatremii spowodowanej spożyciem tej rośliny.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4320"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "571851d1a43017ea"
       },
       "ostrzezenia": {
         "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
@@ -619,7 +1634,7 @@
           {
             "tekst": "Do łagodnych i rzadkich skutków ubocznych należą: - bóle głowy, - zawroty głowy, - nadmierna senność, - uczucie otępienia, - suchość w ustach, - dolegliwości żołądkowo-jelitowe (np. bóle brzucha, nudności).",
             "zrodla": [
-              4
+              7
             ],
             "fakty": [
               "s2919"
@@ -628,6 +1643,24 @@
         ],
         "model": "bez LLM",
         "wejscie": "94f51c87d9dea052"
+      },
+      "czesci_rosliny.kłącze.czas_zbioru": {
+        "tytul": "Surowce i zbiory - Kłącze (nowa część z sieci): Zbiór",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Dwie trzecie z 50–80 hektarów upraw we Francji znajduje się w regionie Anjou (odmiana Valia).",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4318"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "8caa21f00ffaa20d"
       }
     },
     "uzyte_fakty": [
@@ -638,7 +1671,122 @@
       "s2916",
       "s2917",
       "s2918",
-      "s2919"
+      "s2919",
+      "s4290",
+      "s4291",
+      "s4292",
+      "s4294",
+      "s4296",
+      "s4297",
+      "s4306",
+      "s4307",
+      "s4308",
+      "s4309",
+      "s4310",
+      "s4311",
+      "s4312",
+      "s4313",
+      "s4314",
+      "s4316",
+      "s4318",
+      "s4319",
+      "s4320",
+      "s4321",
+      "s4323",
+      "s4324"
     ]
+  },
+  "rozmieszczenie": {
+    "wersja": 1,
+    "zaktualizowano": "2026-12-23",
+    "jak": "llm:groq/qwen/qwen3.8-27b",
+    "wejscie": "5d873c01a117c42c",
+    "wstawki": [
+      {
+        "miejsce": "rozpoznawanie/budowa",
+        "rozdzial": "Rozpoznawanie w terenie",
+        "tytul": "Budowa: kwiaty, owoce i nasiona",
+        "ikona": "ra-flower",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "Kwiaty, o nieregularnym kształcie, są małe i mają biało-różowy kolor. Kwitną od maja do sierpnia, są zapylane przez owady, miododajne i zebrane w baldachy na końcach łodyg.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4322"
+            ],
+            "sekcja": "opis",
+            "czesc": "liście"
+          }
+        ]
+      },
+      {
+        "miejsce": "zastosowanie/ogrod",
+        "rozdzial": "Praktyczne zastosowanie",
+        "tytul": "Ogród",
+        "ikona": "ra-pine-tree",
+        "nowy": false,
+        "punkty": [
+          {
+            "tekst": "Obecnie w Europie produkuje się 1200 ton suszonych korzeni na powierzchni około 400 hektarów.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4317"
+            ],
+            "sekcja": "uprawa",
+            "czesc": "korzeń"
+          }
+        ]
+      },
+      {
+        "miejsce": "magia/zabobony",
+        "rozdzial": "Magia i zabobony",
+        "tytul": "Zabobony i przesądy",
+        "ikona": "ra-clover",
+        "nowy": true,
+        "punkty": [
+          {
+            "tekst": "W przeszłości Valeriana officinalis była uważana za roślinę magiczną, kojarzoną z białą magią.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s4315"
+            ],
+            "sekcja": "magia",
+            "czesc": null
+          },
+          {
+            "tekst": "Charakteryzuje się szczególnym działaniem na koty, podobnym do działania narkotyków na człowieka.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4293"
+            ],
+            "sekcja": "magia",
+            "czesc": null
+          },
+          {
+            "tekst": "Wyciąg z korzenia waleriany lekarskiej wywiera niezwykły wpływ na domowe koty i inne kotowate (tygrysy, lwy, pumy itp.).",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4295"
+            ],
+            "sekcja": "magia",
+            "czesc": null
+          }
+        ],
+        "rozdzial_ikona": "ra-cauldron",
+        "rozdzial_po": "tajemna"
+      }
+    ],
+    "duplikaty": []
   }
 }

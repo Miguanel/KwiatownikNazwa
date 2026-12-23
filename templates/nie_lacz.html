@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Nie łącz z: zioła a leki | Kwiatownik{% endblock %}
+{% block meta_description %}Bierzesz leki? Sprawdź, przy których ziołach w Kwiatowniku jest ostrzeżenie o łączeniu z daną grupą leków.{% endblock %}
+
+{% block content %}
+<style>
+    .nl-page { max-width: 860px; margin: 0 auto; font-family: 'Crimson Text', serif; font-size: 1.08rem; color: #3b3a32; }
+    .nl-page h1, .nl-page h2 { font-family: 'Playfair Display', serif; color: #3e4a3d; }
+    .nl-page h2 { font-size: 1.45rem; margin: 28px 0 8px; }
+    .nl-uwaga { background: #fdf3e3; border-left: 4px solid #9b4b4b; color: #5c1d1d; padding: 12px 16px; margin: 14px 0 20px; }
+    .nl-page select { width: 100%; max-width: 460px; padding: 10px; border: 1px solid #b9ae8c; background: #fdfaf0; font-size: 1.05rem; }
+    .nl-lista { list-style: none; padding: 0; }
+    .nl-lista li { padding: 10px 0; border-bottom: 1px solid #e3dcc4; overflow-wrap: anywhere; }
+    .nl-lista a { color: #2d5a27; font-weight: bold; }
+    .nl-lista .nl-zr { font-size: .95rem; color: #5b4a2c; } .nl-lista .nl-zr a { font-weight: normal; }
+</style>
+<div class="container py-4"><div class="nl-page">
+    <h1>Nie łącz z</h1>
+    <p>Wybierz leki, które bierzesz. Zobaczysz zioła z ostrzeżeniem w Kwiatowniku.</p>
+    <div class="nl-uwaga"><strong>Zioła, którego tu nie ma, nie uznawaj za bezpieczne.</strong> Lista pokazuje tylko to, co zebraliśmy. O łączeniu ziół z lekami
+        zdecyduj z lekarzem albo farmaceutą. Nie odstawiaj leków samodzielnie.</div>
+    {% if grupy %}
+    <label for="nlLek"><strong>Biorę</strong></label><br>
+    <select id="nlLek"><option value="">wszystkie grupy leków</option>{% for g in grupy %}<option value="{{ g.klucz }}">{{ g.nazwa }} ({{ g.rosliny | length }})</option>{% endfor %}</select>
+    {% for g in grupy %}
+    <section data-lek="{{ g.klucz }}"><h2>{{ g.nazwa[0] | upper }}{{ g.nazwa[1:] }}</h2>
+        <ul class="nl-lista">{% for r in g.rosliny %}<li><a href="{{ url_for('plants.plant_detail', plant_id=r.id) }}">{{ r.nazwa }}</a>{% for z in r.zdania %}
+            <div>{{ z.tekst }} <span class="nl-zr">{% if z.url %}Źródło: <a href="{{ z.url }}" target="_blank" rel="noopener nofollow">{{ z.zrodlo }}</a>{% else %}Dawny wpis Kwiatownika, bez źródła{% endif %}</span></div>{% endfor %}</li>{% endfor %}</ul>
+    </section>{% endfor %}
+    {% else %}<p>Lista jest w przygotowaniu.</p>{% endif %}
+</div></div>
+<script>
+(function () {
+    const s = document.getElementById('nlLek');
+    if (!s) return;
+    function pokaz() { document.querySelectorAll('[data-lek]').forEach(x => { x.hidden = !!s.value && x.dataset.lek !== s.value; }); }
+    s.addEventListener('change', () => { pokaz(); history.replaceState(null, '', s.value ? '#' + s.value : location.pathname); });
+    const h = decodeURIComponent(location.hash.slice(1));
+    if ([...s.options].some(o => o.value === h)) { s.value = h; pokaz(); }
+})();
+</script>
+{% endblock %}
