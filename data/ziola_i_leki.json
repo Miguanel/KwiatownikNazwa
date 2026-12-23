@@ -1,0 +1,1145 @@
+{
+ "wersja": 1,
+ "grupy": {
+  "przeciwzakrzepowe": "leki przeciwzakrzepowe i przeciwpłytkowe",
+  "uspokajajace": "leki uspokajające i nasenne",
+  "cukrzyca": "leki na cukrzycę",
+  "cisnienie": "leki na nadciśnienie",
+  "serce": "leki nasercowe",
+  "moczopedne": "leki moczopędne",
+  "antykoncepcja": "tabletki antykoncepcyjne i hormony",
+  "depresja": "leki na depresję",
+  "odpornosc": "leki obniżające odporność",
+  "padaczka": "leki na padaczkę",
+  "zoladek": "leki na nadkwasotę",
+  "przeciwbolowe": "aspiryna i leki przeciwbólowe",
+  "zelazo": "preparaty żelaza i wchłanianie leków",
+  "watroba": "leki obciążające wątrobę",
+  "antybiotyki": "antybiotyki",
+  "tarczyca": "leki na tarczycę",
+  "alkohol": "alkohol",
+  "inne": "inne leki"
+ },
+ "rosliny": {
+  "babka_lancetowata": {
+   "nazwa": "Babka lancetowata",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Śluzy zawarte w babce mogą opóźniać wchłanianie innych leków przyjmowanych doustnie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "bez_czarny": {
+   "nazwa": "Bez czarny",
+   "nie_lacz": [
+    {
+     "grupa": "cukrzyca",
+     "nazwa": "leki na cukrzycę",
+     "tekst": "Przetwory z bzu mogą nasilać działanie leków moczopędnych oraz leków obniżających poziom cukru we krwi.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Przetwory z bzu mogą nasilać działanie leków moczopędnych oraz leków obniżających poziom cukru we krwi.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "odpornosc",
+     "nazwa": "leki obniżające odporność",
+     "tekst": "Ze względu na działanie immunostymulujące, należy zachować ostrożność przy lekach immunosupresyjnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "borowka_czarna": {
+   "nazwa": "Borówka czarna (Jagoda)",
+   "nie_lacz": [
+    {
+     "grupa": "cukrzyca",
+     "nazwa": "leki na cukrzycę",
+     "tekst": "Liście mogą nasilać działanie leków przeciwcukrzycowych (ryzyko hipoglikemii).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "brzoza_brodawkowata": {
+   "nazwa": "Brzoza brodawkowata",
+   "nie_lacz": [
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Przetwory z brzozy mogą nasilać działanie leków moczopędnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "przeciwbolowe",
+     "nazwa": "aspiryna i leki przeciwbólowe",
+     "tekst": "Osoby uczulone na aspirynę powinny zachować ostrożność (zawartość salicylanów w niektórych gatunkach brzóz).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "chmiel_zwyczajny": {
+   "nazwa": "Chmiel zwyczajny",
+   "nie_lacz": [
+    {
+     "grupa": "uspokajajace",
+     "nazwa": "leki uspokajające i nasenne",
+     "tekst": "Potęguje działanie leków uspokajających, nasennych i alkoholu.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "antykoncepcja",
+     "nazwa": "tabletki antykoncepcyjne i hormony",
+     "tekst": "Ze względu na działanie estrogenne może wchodzić w interakcje z hormonalną terapią zastępczą i środkami antykoncepcyjnymi.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "alkohol",
+     "nazwa": "alkohol",
+     "tekst": "Potęguje działanie leków uspokajających, nasennych i alkoholu.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "cykoria_podroznik": {
+   "nazwa": "Cykoria podróżnik",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Inulina może wpływać na tempo wchłaniania niektórych leków (należy zachować odstęp czasowy).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Może nasilać działanie leków żółciopędnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "czeremcha_zwyczajna": {
+   "nazwa": "Czeremcha zwyczajna",
+   "nie_lacz": [
+    {
+     "grupa": "uspokajajace",
+     "nazwa": "leki uspokajające i nasenne",
+     "tekst": "Przetwory z kory mogą potęgować działanie leków uspokajających i przeciwkaszlowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Ze względu na zawartość garbników, mogą ograniczać wchłanianie żelaza i niektórych leków.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "czosnek_niedzwiezi": {
+   "nazwa": "Czosnek niedźwiedzi",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Może nasilać działanie leków przeciwzakrzepowych (aspiryna, warfaryna) oraz leków obniżających ciśnienie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "cisnienie",
+     "nazwa": "leki na nadciśnienie",
+     "tekst": "Może nasilać działanie leków przeciwzakrzepowych (aspiryna, warfaryna) oraz leków obniżających ciśnienie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "przeciwbolowe",
+     "nazwa": "aspiryna i leki przeciwbólowe",
+     "tekst": "Może nasilać działanie leków przeciwzakrzepowych (aspiryna, warfaryna) oraz leków obniżających ciśnienie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "dab_bezszypulkowy": {
+   "nazwa": "Dąb bezszypułkowy",
+   "nie_lacz": [
+    {
+     "grupa": "depresja",
+     "nazwa": "leki na depresję",
+     "tekst": "Może neutralizować działanie niektórych antybiotyków i leków przeciwdepresyjnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "antybiotyki",
+     "nazwa": "antybiotyki",
+     "tekst": "Może neutralizować działanie niektórych antybiotyków i leków przeciwdepresyjnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "dab_czerwony": {
+   "nazwa": "Dąb czerwony",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Identyczne jak u innych dębów: blokuje wchłanianie żelaza, magnezu oraz wielu leków (np. kodeiny, antybiotyków).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "antybiotyki",
+     "nazwa": "antybiotyki",
+     "tekst": "Identyczne jak u innych dębów: blokuje wchłanianie żelaza, magnezu oraz wielu leków (np. kodeiny, antybiotyków).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "dab_szypulkowy": {
+   "nazwa": "Dąb szypułkowy",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Dotyczy to zwłaszcza: preparatów żelaza, magnezu, wapnia, alkaloidów sercowych i leków psychotropowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Nadmiar garbników hamuje wchłanianie żelaza i witamin.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Preparaty z dębu (bogate w garbniki) tworzą nierozpuszczalne kompleksy z wieloma lekami, uniemożliwiając ich wchłonięcie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "dzika_roza": {
+   "nazwa": "Dzika róża",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Dzięki wysokiej zawartości witaminy C, róża zwiększa wchłanianie żelaza.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "dziurawiec_zwyczajny": {
+   "nazwa": "Dziurawiec zwyczajny",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Nie łączyć z: tabletkami antykoncepcyjnymi, lekami przeciwzakrzepowymi (warfaryna), lekami immunosupresyjnymi, lekami na HIV, digoksyną oraz innymi antydepresantami (ryzyko zespołu serotoninowego).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "serce",
+     "nazwa": "leki nasercowe",
+     "tekst": "Nie łączyć z: tabletkami antykoncepcyjnymi, lekami przeciwzakrzepowymi (warfaryna), lekami immunosupresyjnymi, lekami na HIV, digoksyną oraz innymi antydepresantami (ryzyko zespołu serotoninowego).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "antykoncepcja",
+     "nazwa": "tabletki antykoncepcyjne i hormony",
+     "tekst": "Nie łączyć z: tabletkami antykoncepcyjnymi, lekami przeciwzakrzepowymi (warfaryna), lekami immunosupresyjnymi, lekami na HIV, digoksyną oraz innymi antydepresantami (ryzyko zespołu serotoninowego).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "depresja",
+     "nazwa": "leki na depresję",
+     "tekst": "Nie łączyć z: tabletkami antykoncepcyjnymi, lekami przeciwzakrzepowymi (warfaryna), lekami immunosupresyjnymi, lekami na HIV, digoksyną oraz innymi antydepresantami (ryzyko zespołu serotoninowego).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "odpornosc",
+     "nazwa": "leki obniżające odporność",
+     "tekst": "Nie łączyć z: tabletkami antykoncepcyjnymi, lekami przeciwzakrzepowymi (warfaryna), lekami immunosupresyjnymi, lekami na HIV, digoksyną oraz innymi antydepresantami (ryzyko zespołu serotoninowego).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Przyspiesza metabolizm wielu leków, co drastycznie osłabia ich działanie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Nie łączyć z lekami syntetycznymi bez konsultacji z lekarzem!",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "fiolek_trojbarwny": {
+   "nazwa": "Fiołek trójbarwny (Bratek polny)",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwbolowe",
+     "nazwa": "aspiryna i leki przeciwbólowe",
+     "tekst": "Ze względu na zawartość salicylanów, może potęgować działanie leków przeciwzapalnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "glistnik_jaskolcze_ziele": {
+   "nazwa": "Glistnik jaskółcze ziele",
+   "nie_lacz": [
+    {
+     "grupa": "uspokajajace",
+     "nazwa": "leki uspokajające i nasenne",
+     "tekst": "Może nasilać działanie leków uspokajających.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "watroba",
+     "nazwa": "leki obciążające wątrobę",
+     "tekst": "Nie łączyć z lekami silnie obciążającymi wątrobę, neuroleptykami oraz innymi roślinami zawierającymi silne alkaloidy.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "glog": {
+   "nazwa": "Głóg jednoszyjkowy",
+   "nie_lacz": [
+    {
+     "grupa": "cisnienie",
+     "nazwa": "leki na nadciśnienie",
+     "tekst": "Osoby przyjmujące leki na serce lub nadciśnienie powinny skonsultować kurację głogową z lekarzem (może być konieczna redukcja dawki leków syntetycznych).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "cisnienie",
+     "nazwa": "leki na nadciśnienie",
+     "tekst": "Głóg potęguje działanie leków nasercowych (glikozydów) i obniżających ciśnienie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "serce",
+     "nazwa": "leki nasercowe",
+     "tekst": "Głóg potęguje działanie glikozydów naparstnicy (leki nasercowe) oraz beta-blokerów.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "serce",
+     "nazwa": "leki nasercowe",
+     "tekst": "Głóg potęguje działanie leków nasercowych (glikozydów) i obniżających ciśnienie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "grab_pospolity": {
+   "nazwa": "Grab pospolity",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Napar z liści ze względu na garbniki może ograniczać wchłanianie żelaza.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "indygowiec_barwierski": {
+   "nazwa": "Indygowiec barwierski",
+   "nie_lacz": [
+    {
+     "grupa": "odpornosc",
+     "nazwa": "leki obniżające odporność",
+     "tekst": "Przyjmowanie indygowca w połączeniu z lekami immunosupresyjnymi wymaga konsultacji, ponieważ roślina może modulować układ odpornościowy.",
+     "zrodlo": "ask-ayurveda.com",
+     "url": "https://ask-ayurveda.com/wiki/article/4686-indigofera-tinctoria--asita-nili",
+     "cytat": "If you’re on immunosuppressants, consult before oral intake – Nili can modulate immune signaling."
+    }
+   ],
+   "leki": []
+  },
+  "jalowiec_pospolity": {
+   "nazwa": "Jałowiec pospolity",
+   "nie_lacz": [
+    {
+     "grupa": "cukrzyca",
+     "nazwa": "leki na cukrzycę",
+     "tekst": "Może nasilać działanie leków moczopędnych i przeciwcukrzycowych (obniża poziom cukru).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Może nasilać działanie leków moczopędnych i przeciwcukrzycowych (obniża poziom cukru).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "jarzab_pospolity": {
+   "nazwa": "Jarząb pospolity (Jarzębina)",
+   "nie_lacz": [
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Brak istotnych interakcji z lekami, jednak ze względu na działanie moczopędne może nasilać efekt leków diuretycznych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "jastrzebiec_kosmaczek": {
+   "nazwa": "Jastrzębiec kosmaczek",
+   "nie_lacz": [
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Może potęgować działanie leków diuretycznych wydawanych na receptę.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "jesion_wyniosly": {
+   "nazwa": "Jesion wyniosły",
+   "nie_lacz": [
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Działa moczopędnie – może nasilać efekt diuretyków syntetycznych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "kasztanowiec_zwyczajny": {
+   "nazwa": "Kasztanowiec zwyczajny (biały)",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Przetwory z kasztanowca mogą nasilać działanie leków przeciwzakrzepowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "kocanki_piaskowe": {
+   "nazwa": "Kocanki piaskowe",
+   "nie_lacz": [
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Może nasilać działanie leków żółciopędnych i rozkurczowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Nie łączyć z lekami przy ostrej niedrożności dróg żółciowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "kozlek_lekarski": {
+   "nazwa": "Kozłek lekarski (Waleriana)",
+   "nie_lacz": [
+    {
+     "grupa": "uspokajajace",
+     "nazwa": "leki uspokajające i nasenne",
+     "tekst": "Nasila działanie leków nasennych, uspokajających i przeciwdepresyjnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "depresja",
+     "nazwa": "leki na depresję",
+     "tekst": "Nasila działanie leków nasennych, uspokajających i przeciwdepresyjnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "alkohol",
+     "nazwa": "alkohol",
+     "tekst": "Nie łączyć z alkoholem.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "krwawnik_pospolity": {
+   "nazwa": "Krwawnik pospolity",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Może nasilać działanie leków przeciwzakrzepowych oraz leków uspokajających.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "uspokajajace",
+     "nazwa": "leki uspokajające i nasenne",
+     "tekst": "Może nasilać działanie leków przeciwzakrzepowych oraz leków uspokajających.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "zoladek",
+     "nazwa": "leki na nadkwasotę",
+     "tekst": "Należy zachować ostrożność przy jednoczesnym stosowaniu leków hamujących wydzielanie kwasu żołądkowego.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "leszczyna": {
+   "nazwa": "Leszczyna pospolita",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Ze względu na garbniki w liściach, preparaty leszczynowe mogą osłabiać wchłanianie żelaza i leków przyjmowanych doustnie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "lopian_mniejszy": {
+   "nazwa": "Łopian mniejszy",
+   "nie_lacz": [
+    {
+     "grupa": "cukrzyca",
+     "nazwa": "leki na cukrzycę",
+     "tekst": "Brak specyficznych przeciwwskazań, poza typowymi dla łopianów (ostrożność przy lekach przeciwcukrzycowych).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "lopian_wiekszy": {
+   "nazwa": "Łopian większy",
+   "nie_lacz": [
+    {
+     "grupa": "cukrzyca",
+     "nazwa": "leki na cukrzycę",
+     "tekst": "Może nasilać działanie leków obniżających poziom cukru we krwi (hipoglikemizujących).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Ze względu na działanie moczopędne, należy zachować ostrożność przy jednoczesnym stosowaniu diuretyków.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "malina_wlasciwa": {
+   "nazwa": "Malina właściwa",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwbolowe",
+     "nazwa": "aspiryna i leki przeciwbólowe",
+     "tekst": "Ze względu na zawartość naturalnych salicylanów w owocach, osoby z nadwrażliwością na aspirynę powinny zachować umiar.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Liście mogą ograniczać wchłanianie żelaza (przez garbniki).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "marzanka_wonna": {
+   "nazwa": "Przytulia wonna (Marzanka wonna)",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Ze względu na zawartość kumaryn, bezwzględnie unikać łączenia z lekami przeciwzakrzepowymi (antykoagulantami takimi jak Warfaryna czy Acenokumarol), gdyż może to prowadzić do spontanicznych krwotoków.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "marzanna_barwierska": {
+   "nazwa": "Marzanna barwierska",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Może wchodzić w interakcje z lekami moczopędnymi oraz rozrzedzającymi krew.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Może wchodzić w interakcje z lekami moczopędnymi oraz rozrzedzającymi krew.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "mniszek_lekarski": {
+   "nazwa": "Mniszek lekarski",
+   "nie_lacz": [
+    {
+     "grupa": "cukrzyca",
+     "nazwa": "leki na cukrzycę",
+     "tekst": "Może nasilać działanie leków moczopędnych oraz leków przeciwcukrzycowych (ryzyko hipoglikemii).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Może nasilać działanie leków moczopędnych oraz leków przeciwcukrzycowych (ryzyko hipoglikemii).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "antybiotyki",
+     "nazwa": "antybiotyki",
+     "tekst": "Zmniejsza wchłanianie niektórych antybiotyków (cyprofloksacyna).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "modrzejec_kampechanski": {
+   "nazwa": "Modrzejec kampechiański (Logwood)",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Potężna ilość garbników sprawia, że modrzejec blokuje wchłanianie żelaza i wielu leków doustnych (alkaloidów).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "modrzew_europejski": {
+   "nazwa": "Modrzew europejski",
+   "nie_lacz": [
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Olejek modrzewiowy może nasilać działanie leków wykrztuśnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "nawloc": {
+   "nazwa": "Nawłoć pospolita",
+   "nie_lacz": [
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Może nasilać działanie leków moczopędnych (diuretyków pętlowych).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Ze względu na zawartość garbników, długotrwałe przyjmowanie może ograniczać wchłanianie żelaza.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "olcha_czarna": {
+   "nazwa": "Olcha czarna (Olsza)",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Długotrwałe stosowanie wewnętrzne może ograniczać wchłanianie żelaza i witamin ze względu na garbniki.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "piolun": {
+   "nazwa": "Bylica piołun",
+   "nie_lacz": [
+    {
+     "grupa": "padaczka",
+     "nazwa": "leki na padaczkę",
+     "tekst": "Nie łączyć z lekami przeciwpadaczkowymi (może obniżać próg drgawkowy).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Może nasilać działanie leków na trawienie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "podbial_pospolity": {
+   "nazwa": "Podbiał pospolity",
+   "nie_lacz": [
+    {
+     "grupa": "watroba",
+     "nazwa": "leki obciążające wątrobę",
+     "tekst": "Nie łączyć z lekami obciążającymi wątrobę.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Może nasilać działanie leków przeciwkaszlowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "pokrzywa_zwyczajna": {
+   "nazwa": "Pokrzywa zwyczajna",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Może osłabiać działanie leków przeciwzakrzepowych (duża ilość witaminy K).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "cukrzyca",
+     "nazwa": "leki na cukrzycę",
+     "tekst": "Nasila działanie leków przeciwcukrzycowych (może za mocno obniżyć cukier).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Może potęgować działanie diuretyków.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "przylaszczka_pospolita": {
+   "nazwa": "Przylaszczka pospolita",
+   "nie_lacz": [
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Może nasilać działanie leków żółciopędnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "przytulia_czepna": {
+   "nazwa": "Przytulia czepna",
+   "nie_lacz": [
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Może potęgować działanie leków moczopędnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "przytulia_pospolita": {
+   "nazwa": "Przytulia pospolita",
+   "nie_lacz": [
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Działa moczopędnie, co może nasilać efekt syntetycznych leków diuretycznych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Należy zachować ostrożność i umiar w przypadku współistnienia chorób wymagających leczenia silnymi lekami diuretycznymi, aby nie obciążyć zbytnio nerek.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "rokitnik_zwyczajny": {
+   "nazwa": "Rokitnik zwyczajny",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Może nasilać działanie leków przeciwzakrzepowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "rumianek_pospolity": {
+   "nazwa": "Rumianek pospolity",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Podczas spożywania naparu z rumianku istnieje ryzyko wystąpienia interakcji z lekami przeciwzakrzepowymi.",
+     "zrodlo": "Wikipedia (en): Matricaria chamomilla",
+     "url": "https://en.wikipedia.org/wiki/Matricaria_chamomilla",
+     "cytat": "When consuming the tea, there is potential for drug interactions with anticoagulants."
+    },
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Ze względu na zawartość kumaryn, w bardzo dużych ilościach może nasilać działanie leków przeciwzakrzepowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "uspokajajace",
+     "nazwa": "leki uspokajające i nasenne",
+     "tekst": "Może nasilać działanie leków uspokajających.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "skrzyp_polny": {
+   "nazwa": "Skrzyp polny",
+   "nie_lacz": [
+    {
+     "grupa": "moczopedne",
+     "nazwa": "leki moczopędne",
+     "tekst": "Może nasilać działanie leków moczopędnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "alkohol",
+     "nazwa": "alkohol",
+     "tekst": "Nie łączyć z dużą ilością alkoholu (nasilenie niedoboru witaminy B1).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "tasznik_pospolity": {
+   "nazwa": "Tasznik pospolity",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Nie łączyć z lekami przeciwzakrzepowymi bez konsultacji lekarskiej (ze względu na witaminę K).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "cisnienie",
+     "nazwa": "leki na nadciśnienie",
+     "tekst": "Może nasilać działanie leków obniżających ciśnienie.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "topola_osika": {
+   "nazwa": "Topola osika (Osika)",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Może zwiększać ryzyko krwawień przy stosowaniu leków przeciwzakrzepowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "przeciwbolowe",
+     "nazwa": "aspiryna i leki przeciwbólowe",
+     "tekst": "Nasila działanie niesteroidowych leków przeciwzapalnych (NLPZ).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "przeciwbolowe",
+     "nazwa": "aspiryna i leki przeciwbólowe",
+     "tekst": "Nie stosować u osób uczulonych na salicylany (aspirynę).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "przeciwbolowe",
+     "nazwa": "aspiryna i leki przeciwbólowe",
+     "tekst": "Nie podawać dzieciom poniżej 12 roku życia (ryzyko zespołu Reye'a, podobnie jak przy aspirynie).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "wiaz_pospolity": {
+   "nazwa": "Wiąz pospolity (Wiąz polny)",
+   "nie_lacz": [
+    {
+     "grupa": "zelazo",
+     "nazwa": "preparaty żelaza i wchłanianie leków",
+     "tekst": "Ze względu na dużą ilość śluzów, wyciągi z wiązu mogą opóźniać wchłanianie leków syntetycznych – zachować odstęp 2h.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "wierzba_biala": {
+   "nazwa": "Wierzba biała",
+   "nie_lacz": [
+    {
+     "grupa": "przeciwzakrzepowe",
+     "nazwa": "leki przeciwzakrzepowe i przeciwpłytkowe",
+     "tekst": "Nasila działanie niesteroidowych leków przeciwzapalnych (NLPZ) oraz leków przeciwzakrzepowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "przeciwbolowe",
+     "nazwa": "aspiryna i leki przeciwbólowe",
+     "tekst": "Nasila działanie niesteroidowych leków przeciwzapalnych (NLPZ) oraz leków przeciwzakrzepowych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "wrotycz_pospolity": {
+   "nazwa": "Wrotycz pospolity",
+   "nie_lacz": [
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Należy unikać łączenia z lekami działającymi na ośrodkowy układ nerwowy.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    },
+    {
+     "grupa": "inne",
+     "nazwa": "inne leki",
+     "tekst": "Może nasilać działanie leków żółciopędnych.",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  },
+  "zywokost_lekarski": {
+   "nazwa": "Żywokost lekarski",
+   "nie_lacz": [
+    {
+     "grupa": "watroba",
+     "nazwa": "leki obciążające wątrobę",
+     "tekst": "Nie stosować wewnętrznie przy jednoczesnym przyjmowaniu leków hepatotoksycznych (obciążających wątrobę).",
+     "zrodlo": null,
+     "url": null,
+     "cytat": ""
+    }
+   ],
+   "leki": []
+  }
+ }
+}
