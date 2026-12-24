@@ -82,6 +82,23 @@
 {% macro wst_nowe(p, rozdzial) -%}
     {%- for w in nowe_podrozdzialy(p, rozdzial) %}{{ web_subtab(w) }}{% endfor -%}
 {%- endmacro %}
+{# Surowe cytaty: wiedza w oryginalnym jezyku czeka tu na tlumaczenie (app/utils/surowe.py, static/js/surowe.js) #}
+{% macro cytat_surowy(x) -%}
+    <li class="raw-item" data-nr="{{ x.id }}" data-odcisk="{{ x.odcisk }}"><span class="web-chip">{{ x.jezyk_nazwa }}</span>
+        <blockquote lang="{{ x.jezyk }}" dir="auto">{{ x.tekst }}</blockquote>
+        <a href="{{ x.url }}" target="_blank" rel="noopener nofollow">źródło: {{ x.zrodlo }}</a></li>
+{%- endmacro %}
+{% macro surowe_cytaty(s, rozdzial) -%}
+    {%- set w = s.rozdzialy.get(rozdzial) or [] -%}
+    {%- set lek = s.wstrzymane if rozdzial == 'zastosowanie' else 0 -%}
+    {%- if w or lek %}<div class="raw-box" data-wiki-skip>
+        <p class="raw-head"><span aria-hidden="true">🌍</span> Czeka na tłumaczenie</p>
+        {% if w %}<p class="raw-info">Dosłowne cytaty ze źródeł w oryginalnym języku. Nikt ich jeszcze nie przetłumaczył ani nie sprawdził.</p>
+        <ul class="raw-list">{% for x in w[:3] %}{{ cytat_surowy(x) }}{% endfor %}</ul>
+        {% if w | length > 3 %}<details class="raw-more"><summary>Pokaż pozostałe cytaty ({{ w | length - 3 }})</summary><ul class="raw-list">{% for x in w[3:] %}{{ cytat_surowy(x) }}{% endfor %}</ul></details>{% endif %}{% endif %}
+        {% if lek %}<p class="raw-info">Cytaty o leczeniu, dawkach lub jadalności: {{ lek }}. Pokażemy je dopiero po tłumaczeniu i sprawdzeniu.</p>{% endif %}
+    </div>{% endif -%}
+{%- endmacro %}
 {% macro rozdzialy_wlasne(p, po) -%}
     {%- for ch in wlasne_rozdzialy(p, po) %}
             <details class="grimmoire-tab web-tab">
@@ -157,7 +174,7 @@
 
             {% set pe = plant.profil_energetyczny if plant.profil_energetyczny is mapping else {} %}
             {% set wy = plant.wymagania if plant.wymagania is mapping else {} %}
-            {% if pe or wy or scalone_jest(plant, 'profil_energetyczny') or scalone_jest(plant, 'wymagania') or rozdzial_z_sieci(plant, 'natura') %}
+            {% if pe or wy or scalone_jest(plant, 'profil_energetyczny') or scalone_jest(plant, 'wymagania') or rozdzial_z_sieci(plant, 'natura') or surowe.rozdzialy.get('natura') %}
             <details class="grimmoire-tab">
                 <summary><i class="ra ra-moon-sun"></i> Natura i Siedlisko</summary>
                 <div class="tab-content">
@@ -195,6 +212,7 @@
                     </details>
                     {% endif %}
                     {{ wst_nowe(plant, 'natura') }}
+                    {{ surowe_cytaty(surowe, 'natura') }}
 
                 </div>
             </details>
@@ -202,7 +220,7 @@
             {{ rozdzialy_wlasne(plant, 'natura') }}
 
             {% set idf = plant.identyfikacja if plant.identyfikacja is mapping else {} %}
-            {% if idf or scalone_jest(plant, 'identyfikacja') or rozdzial_z_sieci(plant, 'rozpoznawanie') %}
+            {% if idf or scalone_jest(plant, 'identyfikacja') or rozdzial_z_sieci(plant, 'rozpoznawanie') or surowe.rozdzialy.get('rozpoznawanie') %}
             <details class="grimmoire-tab">
                 <summary><i class="ra ra-eye-monster"></i> Rozpoznawanie w terenie</summary>
                 <div class="tab-content">
@@ -233,13 +251,14 @@
                     </details>
                     {% endif %}
                     {{ wst_nowe(plant, 'rozpoznawanie') }}
+                    {{ surowe_cytaty(surowe, 'rozpoznawanie') }}
                 </div>
             </details>
             {% endif %}
             {{ rozdzialy_wlasne(plant, 'rozpoznawanie') }}
 
             {% set czesci = wszystkie_czesci(plant) %}
-            {% if czesci or rozdzial_z_sieci(plant, 'surowce') %}
+            {% if czesci or rozdzial_z_sieci(plant, 'surowce') or surowe.rozdzialy.get('surowce') %}
             <details class="grimmoire-tab">
                 <summary><i class="ra ra-fizzing-flask"></i> Surowce i Zbiory</summary>
                 <div class="tab-content">
@@ -287,13 +306,14 @@
                     </details>
                     {% endif %}{% endfor %}
                     {{ wst_nowe(plant, 'surowce') }}
+                    {{ surowe_cytaty(surowe, 'surowce') }}
                 </div>
             </details>
             {% endif %}
             {{ rozdzialy_wlasne(plant, 'surowce') }}
 
             {% set za = plant.zastosowanie if plant.zastosowanie is mapping else {} %}
-            {% if za or scalone_jest(plant, 'zastosowanie') or rozdzial_z_sieci(plant, 'zastosowanie') %}
+            {% if za or scalone_jest(plant, 'zastosowanie') or rozdzial_z_sieci(plant, 'zastosowanie') or surowe.rozdzialy.get('zastosowanie') or surowe.wstrzymane %}
             <details class="grimmoire-tab">
                 <summary><i class="ra ra-anvil"></i> Praktyczne Zastosowanie</summary>
                 <div class="tab-content">
@@ -333,12 +353,13 @@
                     </details>
                     {% endif %}
                     {{ wst_nowe(plant, 'zastosowanie') }}
+                    {{ surowe_cytaty(surowe, 'zastosowanie') }}
                 </div>
             </details>
             {% endif %}
             {{ rozdzialy_wlasne(plant, 'zastosowanie') }}
 
-            {% if leki.nie_lacz or plant.interakcje or plant.ostrzezenia or scalone(plant, 'interakcje') or scalone(plant, 'ostrzezenia') or rozdzial_z_sieci(plant, 'bezpieczenstwo') %}
+            {% if leki.nie_lacz or plant.interakcje or plant.ostrzezenia or scalone(plant, 'interakcje') or scalone(plant, 'ostrzezenia') or rozdzial_z_sieci(plant, 'bezpieczenstwo') or surowe.rozdzialy.get('bezpieczenstwo') %}
             <details class="grimmoire-tab danger-tab">
                 <summary><i class="ra ra-bleeding-eye"></i> Bezpieczeństwo i Interakcje</summary>
                 <div class="tab-content">
@@ -367,6 +388,7 @@
                     </details>
                     {% endif %}
                     {{ wst_nowe(plant, 'bezpieczenstwo') }}
+                    {{ surowe_cytaty(surowe, 'bezpieczenstwo') }}
                 </div>
             </details>
             {% endif %}
@@ -383,7 +405,7 @@
             </details>
             {% endif %}
 
-            {% if plant.kalendarz_ogrodnika or plant.permakultura or rozdzial_z_sieci(plant, 'cykl') %}
+            {% if plant.kalendarz_ogrodnika or plant.permakultura or rozdzial_z_sieci(plant, 'cykl') or surowe.rozdzialy.get('cykl') %}
             <details class="grimmoire-tab">
                 <summary><i class="ra ra-cycle"></i> Cykl Życia i Ekosystem</summary>
                 <div class="tab-content">
@@ -437,6 +459,7 @@
                     </details>
                     {% endif %}
                     {{ wst_nowe(plant, 'cykl') }}
+                    {{ surowe_cytaty(surowe, 'cykl') }}
 
                 </div>
             </details>
@@ -494,7 +517,7 @@
             {% set wc = wstawka(plant, 'tajemna/ciekawostki') %}
             {% set pozostale = pozostale_z_sieci(plant) %}
             {% set zw = zrodla_wiedzy(plant) %}
-            {% if plant.ciekawostki or scalone(plant, 'ciekawostki') or rozdzial_z_sieci(plant, 'tajemna') or pozostale or zw %}
+            {% if plant.ciekawostki or scalone(plant, 'ciekawostki') or rozdzial_z_sieci(plant, 'tajemna') or surowe.rozdzialy.get('tajemna') or pozostale or zw %}
             <details class="grimmoire-tab">
                 <summary><i class="ra ra-scroll"></i> Wiedza Tajemna</summary>
                 <div class="tab-content">
@@ -505,6 +528,7 @@
                     </ul>
                     {% endif %}
                     {{ wst_nowe(plant, 'tajemna') }}
+                    {{ surowe_cytaty(surowe, 'tajemna') }}
                     {% if pozostale %}
                     <details class="grimmoire-subtab web-subtab">
                         <summary><i class="ra ra-globe"></i> Inne informacje z sieci <span class="part-badge web-part-badge">🌐 z sieci</span></summary>
@@ -777,6 +801,22 @@
     .web-insert { margin-top: 12px; padding: 8px 12px 4px; border-left: 3px solid #a9c3e4; background: #f5f8fc; border-radius: 0 4px 4px 0; }
     .web-insert-head { margin: 0 0 6px; font-size: 0.85em; color: #24548c; font-weight: bold; letter-spacing: 0.2px; }
     .danger-block .web-insert { background: #fbf4f2; border-left-color: #d9a8a0; }
+    .raw-box { margin-top: 14px; padding: 10px 14px; border: 1px dashed #b9a86a; background: #fdf9ea; border-radius: 4px; }
+    .raw-head { margin: 0 0 4px; font-size: 0.9em; font-weight: bold; color: #6b5a1c; }
+    .raw-info { margin: 0 0 8px; font-size: 0.88em; color: #5d563f; }
+    .raw-list { list-style: none; margin: 0; padding: 0; }
+    .raw-item { padding: 8px 0; border-top: 1px solid #e8dfc0; overflow-wrap: anywhere; }
+    .raw-item blockquote { margin: 4px 0; font-style: italic; }
+    .raw-item > a { color: #2c5fa0; font-size: 0.85em; }
+    .raw-more > summary { cursor: pointer; padding: 8px 0; color: #6b5a1c; }
+    .raw-action { margin-top: 6px; }
+    .raw-btn { padding: 6px 14px; min-height: 36px; border: 1px solid #8a7a3c; border-radius: 4px; background: #fff; color: #4f4315; }
+    .raw-form label { display: block; font-weight: bold; font-size: 0.9em; }
+    .raw-form textarea { width: 100%; box-sizing: border-box; padding: 8px 10px; margin: 4px 0; border: 1px solid #b9ae8c; background: #fff; color: #2c2c2c; }
+    .raw-stan { margin: 0 0 6px; font-size: 0.88em; font-weight: bold; } .raw-google { display: inline-block; padding: 8px 4px; font-size: 0.88em; color: #2c5fa0; }
+    .raw-action { display: flow-root; } .raw-action > .raw-btn { margin: 0 6px 6px 0; }
+    .raw-www { position: absolute; left: -9999px; }
+    .raw-ok { margin: 0; color: #2f5d34; font-weight: bold; } .raw-error { margin: 8px 0 0; color: #a32020; font-weight: bold; }
     .web-subtab > summary .web-part-badge { font-size: 0.7em; margin-left: 4px; }
     .web-li .web-mark { font-size: 0.85em; }
     .web-tab > summary i { color: #4f79ad; }
@@ -911,7 +951,7 @@
     (function () {
         const UNIT = 'li, p, dd, .chem-link, .task-item, .guild-item, .part-effects, .part-warning, .part-time';
         const ATOM = '.task-item, .guild-item, .chem-link';
-        const SKIP = '.orig-text, .web-note, .web-parts, .web-summary, .arch-src, .arch-src-inline, .arch-verified, .kw-label, summary';
+        const SKIP = '.raw-box, .orig-text, .web-note, .web-parts, .web-summary, .arch-src, .arch-src-inline, .arch-verified, .kw-label, summary';
 
         function odmiana(n, f1, f2, f5) {
             if (n === 1) return f1;
@@ -941,7 +981,7 @@
                 });
             });
             if (!n) {   // wartość z archiwum podana jako sam tekst (bez listy/akapitu)
-                const txt = content.map(c => c.matches('.orig-text') ? '' : c.textContent).join('').trim();
+                const txt = content.map(c => c.matches('.orig-text, .raw-box') ? '' : c.textContent).join('').trim();
                 if (txt && !d.querySelector('details.grimmoire-subtab')) n = 1;
             }
             return n;
@@ -995,5 +1035,6 @@
     })();
 </script>
 <script src="{{ url_for('static', filename='js/zielnik_store.js') }}"></script>
+{% if surowe.rozdzialy %}<script src="{{ url_for('static', filename='js/surowe.js') }}"></script>{% endif %}
 <script>window.KwZielnik && KwZielnik.przycisk(document.getElementById('kwZielnikBtn'));</script>
 {% endblock %}

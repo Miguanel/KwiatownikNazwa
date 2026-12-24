@@ -277,3 +277,10 @@ html[data-theme="night"] .kw-wiki-orig, html[data-theme="night"] .kw-wiki-orig s
 html[data-theme="night"] .kw-wiki-orig p { border-left-color: #4a4532 !important; color: #c9bfa6 !important; }
 html[data-theme="night"] .web-chip.web-tox { background: #3a1f1f !important; border-color: #7a3b3b !important; color: #f0b3b3 !important; }
 html[data-theme="night"] .magia-note { background: rgba(138, 109, 177, 0.12) !important; border-left-color: #8a6db1 !important; color: #d8cfe6 !important; }
+html[data-theme="night"] .raw-box { background: rgba(200, 175, 90, 0.08) !important; border-color: #7a6a35 !important; }
+html[data-theme="night"] .raw-head, html[data-theme="night"] .raw-more > summary { color: #e3cc85 !important; }
+html[data-theme="night"] .raw-info { color: #c9bfa6 !important; }
+html[data-theme="night"] .raw-item { border-top-color: #4a4532 !important; }
+html[data-theme="night"] .raw-btn, html[data-theme="night"] .raw-form textarea { background: #24261f !important; border-color: #7a6a35 !important; color: #eee3c4 !important; }
+html[data-theme="night"] .raw-ok { color: #a9d3a6 !important; } html[data-theme="night"] .raw-error { color: #f0a0a0 !important; }
+html[data-theme="night"] .raw-google { color: #8fb3e0 !important; }

@@ -11,6 +11,7 @@ from app.utils.seo import plant_seo
 from app.utils.tradycje import tradycje
 from app.utils.leki import leki_rosliny, wg_lekow
 from app.utils.ochrona import ochrona
+from app.utils.surowe import surowe_rosliny
 from astro_engine import get_astrological_data
 
 plants_bp = Blueprint('plants', __name__)
@@ -41,7 +42,7 @@ def plant_detail(plant_id):
     legacy = get_legacy_plant(plants_dir(), plant_id)
     return render_template('plant_detail.html', plant=plant_data, plant_id=plant_id, comments=comments,
                            plant_recipes=plant_recipes, legacy=legacy, seo=plant_seo(plant_data, plant_id, bool(full_recipes)),
-                           ochrona=ochrona(plant_id), leki=leki_rosliny(plant_id))
+                           ochrona=ochrona(plant_id), leki=leki_rosliny(plant_id), surowe=surowe_rosliny(plant_id))
 
 
 @plants_bp.route('/nie-lacz/')
