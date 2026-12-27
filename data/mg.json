@@ -1,0 +1,118 @@
+{
+  "sekcje": [
+    {
+      "nazwa": "Aplikacje na telefon",
+      "narzedzia": [
+        {
+          "id": "mieszoliteror",
+          "nazwa": "Mieszoliteror",
+          "opis": "Przestawia środkowe litery w tekstach, które czytasz na telefonie. Pierwsza i ostatnia litera zostają na miejscu.",
+          "wymagania": "Android 11 lub nowszy",
+          "wersja": "1.1",
+          "data": "2026-12-27",
+          "plik": "mieszoliteror-1.1.apk",
+          "sha256": "8d162fd365bb6586a47f2b67d712d4af929cb84b63cdbbed178873c8872e8bb4",
+          "uwaga": "Telefon zapyta o zgodę na instalację spoza sklepu."
+        }
+      ]
+    },
+    {
+      "nazwa": "Programy na Windows",
+      "narzedzia": [
+        {
+          "id": "pixelarr",
+          "nazwa": "PixelARR",
+          "opis": "Tworzy na Twoim komputerze zestawy obrazków pixel art z opisów przedmiotów. Zamienia też gotowe obrazki na pixel art.",
+          "wymagania": "Windows, Python 3.10–3.13, karta NVIDIA i ok. 10 GB na dysku",
+          "wersja": "2.0",
+          "data": "2026-12-27",
+          "plik": "pixelarr-2.0.zip",
+          "sha256": "12b08d10e3df9f40a0a5a954f122254f65947c8884a44d05a979585bec976ea3",
+          "uwaga": "Po rozpakowaniu uruchom install.bat, potem run_gui.bat. Przy pierwszym użyciu program pobierze kilka GB danych."
+        },
+        {
+          "id": "alpha-programy",
+          "nazwa": "Alpha ProGramy",
+          "opis": "Pokazuje krótkie zdania do pracy nad sobą jako piramidę: od podstaw do działania. Możesz je zmieniać i zapisać do druku w PDF.",
+          "wymagania": "Windows",
+          "wersja": "1.0",
+          "data": "2026-12-27",
+          "plik": "alpha-programy-1.0.zip",
+          "sha256": "41bc3bbb906258309e59e34606c856f456ea3b9bf04dcc057cb0f491f87e32a9",
+          "uwaga": "Rozpakuj i uruchom AlphaProGramy.exe. Windows może ostrzec, że nie zna wydawcy."
+        },
+        {
+          "id": "porufnyfator",
+          "nazwa": "Porufnyfator",
+          "opis": "Porównuje dwa teksty albo pliki z kodem i zaznacza kolorami, co dodano, usunięto i zmieniono. Zmiany przeniesiesz z jednej strony na drugą.",
+          "wymagania": "Windows",
+          "wersja": "1.0",
+          "data": "2026-12-27",
+          "plik": "porufnyfator-1.0.zip",
+          "sha256": "54889f6501e577ea634fb869c53adead83e2a0d2c32b87bed7dc880d4254b588",
+          "uwaga": "Rozpakuj i uruchom Porufnyfator.exe. Windows może ostrzec, że nie zna wydawcy."
+        },
+        {
+          "id": "eksplosumator",
+          "nazwa": "EksploSumator",
+          "opis": "Zbiera treść wybranych plików tekstowych w jednym oknie, ze ścieżką nad każdym plikiem. Gdy plik się zmieni, podgląd odświeża się sam.",
+          "wymagania": "Windows",
+          "wersja": "1.0",
+          "data": "2026-12-27",
+          "plik": "eksplosumator-1.0.zip",
+          "sha256": "23aa8e5971653083d6271ec8883638e10545664119fca4a449b6066a5d7ad2da",
+          "uwaga": "Rozpakuj i uruchom EksploSumator.exe. Windows może ostrzec, że nie zna wydawcy."
+        },
+        {
+          "id": "topomator",
+          "nazwa": "Topomator",
+          "opis": "Skrót Ctrl+Alt+T trzyma aktywne okno zawsze na wierzchu. Drugie naciśnięcie to wyłącza.",
+          "wymagania": "Windows",
+          "wersja": "2.0",
+          "data": "2026-12-27",
+          "plik": "topomator-2.0.zip",
+          "sha256": "49f113dec6ae79b36659102cdf084ccfb89b95af0651c92100160e16c33377db",
+          "uwaga": "Rozpakuj i uruchom Topomator.exe. Działa w tle, zamkniesz go ikoną przy zegarze. Windows może ostrzec, że nie zna wydawcy."
+        },
+        {
+          "id": "powershell-w-menu",
+          "nazwa": "PowerShell w menu",
+          "opis": "Dodaje do menu prawego przycisku myszy „PowerShell tutaj”, zwykły i jako administrator. Tym samym skryptem usuniesz te opcje.",
+          "wymagania": "Windows 10 lub 11",
+          "wersja": "1.0",
+          "data": "2026-12-27",
+          "plik": "powershell-w-menu-1.0.ps1",
+          "sha256": "93733fab46e606223e4cfe3f203bccc66da6841333781531ff9385d07c5132aa",
+          "uwaga": "Kliknij plik prawym przyciskiem i wybierz „Uruchom z programem PowerShell”. W Windows 11 nowe opcje są w „Pokaż więcej opcji”."
+        }
+      ]
+    },
+    {
+      "nazwa": "Gra Growstatek",
+      "narzedzia": [
+        {
+          "id": "growstatek-drzewo",
+          "nazwa": "Drzewo produkcji",
+          "opis": "Pokazuje, co z czego powstaje w grze i w jakim urządzeniu. Możesz dodawać własne produkty i urządzenia.",
+          "wymagania": "przeglądarka Chrome albo Edge na komputerze",
+          "wersja": "2026-12-27",
+          "data": "2026-12-27",
+          "plik": "growstatek-drzewo-2026-12-27.zip",
+          "sha256": "0371be14c65a74df1258dc045465e471faff0f4948facb61014e05484243f032",
+          "uwaga": "Rozpakuj i otwórz index.html. Działa bez internetu."
+        },
+        {
+          "id": "growstatek-widok",
+          "nazwa": "Widok bazy (prototyp)",
+          "opis": "Wczesna wersja ekranu gry: budujesz bazę na sześciokątnych polach i łączysz maszyny.",
+          "wymagania": "przeglądarka na telefonie albo komputerze",
+          "wersja": "2026-12-27",
+          "data": "2026-12-27",
+          "plik": "growstatek-widok-2026-12-27.zip",
+          "sha256": "f779851c5a44a0c657f9f90ca86ceec4b5cf2dc5d3d32c836c8d1fb29678ef59",
+          "uwaga": "Rozpakuj i otwórz index.html."
+        }
+      ]
+    }
+  ]
+}

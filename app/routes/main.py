@@ -124,6 +124,15 @@ def robots_txt():
     return Response(body, mimetype='text/plain')
 
 
+@main_bp.route('/mg/')
+def mg():
+    """Ukryta podstrona z narzedziami do pobrania. Celowo NIE ma jej w menu, w sitemap.xml ani w robots.txt
+    (robots.txt jest publiczny, wiec wpis zdradzalby adres); w szablonie jest noindex."""
+    from app.utils.mg import wczytaj_narzedzia
+    dane = os.path.join(current_app.root_path, '..', 'data', 'mg.json')
+    return render_template('mg.html', sekcje=wczytaj_narzedzia(dane, os.path.join(current_app.static_folder, 'mg')))
+
+
 @main_bp.route('/')
 def index():
     # Strona glowna jest lekka: Bestiariusz renderowany tutaj (z miniaturami), a dane wyszukiwarki przegladarka

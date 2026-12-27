@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pl">
+{#- Osobna strona, bez base.html: bez menu, almanachu i statystyk Kwiatownika. Dane: data/mg.json -#}
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narzędzia do pobrania</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3e4a3d">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<script>try { if (localStorage.getItem('kw_theme') === 'night') document.documentElement.setAttribute('data-theme', 'night'); } catch (e) {}</script>
+<style>
+:root { --tlo:#f4f1ea; --karta:#fffdf7; --tekst:#2b2b2b; --cichy:#625a4e; --mech:#3e4a3d; --linia:#d8cfb4; --pole:#f1ebd9; --naguzik:#fffdf7; --ok:#2d5a27; --zle:#9b2c2c; }
+html[data-theme="night"] { --tlo:#0d0f0c; --karta:#1b1e19; --tekst:#ddd5c0; --cichy:#a59c86; --mech:#d1aa55; --linia:#3e3a2b; --pole:#12140f; --naguzik:#14160f; --ok:#9fbf78; --zle:#e08a7e; color-scheme:dark; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; background:var(--tlo); color:var(--tekst); font:1.0625rem/1.55 Georgia, 'Times New Roman', serif; }
+main { max-width:820px; margin:0 auto; padding:48px 20px 72px; }
+h1, h2, h3 { color:var(--mech); line-height:1.2; margin:0; text-wrap:balance; }
+h1 { font-size:2.1rem; }
+h2 { font-size:1.4rem; margin:48px 0 14px; padding-bottom:6px; border-bottom:1px solid var(--linia); }
+h3 { font-size:1.25rem; }
+p { margin:8px 0; }
+a { color:var(--mech); }
+:focus-visible { outline:3px solid #b8860b; outline-offset:2px; }
+.narz { background:var(--karta); border:1px solid var(--linia); border-radius:6px; padding:20px; margin:0 0 16px; }
+.gora { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:flex-start; justify-content:space-between; }
+.gora > div { flex:1 1 320px; min-width:0; }
+.cichy { color:var(--cichy); font-size:.95rem; }
+.btn { font:bold 1rem/1.2 Georgia, serif; min-height:44px; padding:11px 20px; border-radius:4px; border:1px solid var(--mech); background:var(--mech); color:var(--naguzik); text-decoration:none; cursor:pointer; display:inline-block; }
+.btn:hover { filter:brightness(1.15); }
+.btn.drugi { background:transparent; color:var(--mech); padding:9px 14px; font-size:.95rem; }
+.suma { margin-top:14px; padding:12px 14px; background:var(--pole); border-radius:4px; display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; justify-content:space-between; }
+.suma b { display:block; font-size:.9rem; color:var(--cichy); }
+code { font-family:Consolas, 'DejaVu Sans Mono', Menlo, monospace; font-size:.92rem; }
+.bloki { display:grid; grid-template-columns:repeat(4, max-content); gap:2px 12px; }
+.pasuje { border-color:var(--ok); box-shadow:0 0 0 2px var(--ok); }
+.blad { color:var(--zle); font-weight:bold; }
+.pole { border:2px dashed var(--linia); border-radius:6px; background:var(--karta); padding:22px; text-align:center; }
+.pole.nad { border-color:var(--mech); }
+.pole input { max-width:100%; font:inherit; font-size:1rem; }
+#wynik { margin-top:12px; overflow-wrap:anywhere; }
+#wynik.ok { color:var(--ok); } #wynik.zle { color:var(--zle); }
+dl { margin:12px 0 0; } dt { font-weight:bold; margin-top:10px; } dd { margin:4px 0 0; }
+dd code { display:block; background:var(--pole); padding:10px 12px; border-radius:4px; overflow-x:auto; white-space:pre; }
+@media (max-width:480px) { main { padding-top:32px; } .bloki { grid-template-columns:repeat(2, max-content); } .gora .btn { width:100%; text-align:center; } }
+</style>
+</head>
+<body>
+<main>
+    <h1>Narzędzia do pobrania</h1>
+    <p>Pod każdym plikiem jest jego suma SHA-256. Zmiana choćby jednego bajtu daje inną sumę, więc sam sprawdzisz, czy masz ten sam plik. <a href="#sprawdz">Sprawdź pobrany plik</a></p>
+
+    {% for s in sekcje %}
+    <section>
+        <h2>{{ s.nazwa }}</h2>
+        {% for n in s.narzedzia %}
+        <article class="narz" id="{{ n.id }}"{% if n.stan == 'ok' %} data-suma="{{ n.sha256 }}" data-nazwa="{{ n.nazwa }} {{ n.wersja }}"{% endif %}>
+            <div class="gora">
+                <div>
+                    <h3>{{ n.nazwa }}</h3>
+                    <p>{{ n.opis }}</p>
+                    {% if n.wymagania %}<p class="cichy">Potrzebne: {{ n.wymagania }}</p>{% endif %}
+                    {% if n.uwaga %}<p class="cichy">{{ n.uwaga }}</p>{% endif %}
+                    <p class="cichy">Wersja {{ n.wersja }}{% if n.rozmiar %}, {{ n.rozmiar }}{% endif %}{% if n.kod %}, <a href="{{ n.kod }}" rel="noopener">kod źródłowy</a>{% endif %}</p>
+                </div>
+                {% if n.stan == 'ok' %}<a class="btn" href="/static/mg/{{ n.plik }}" download="{{ n.plik }}" aria-label="Pobierz {{ n.nazwa }}">Pobierz</a>{% endif %}
+            </div>
+            {% if n.stan == 'ok' %}
+            <div class="suma">
+                <div><b>SHA-256 pliku {{ n.plik }}</b><code class="bloki" aria-label="{{ n.sha256 }}">{% for b in n.bloki %}<span>{{ b }}</span>{% endfor %}</code></div>
+                <button type="button" class="btn drugi" data-kopiuj="{{ n.sha256 }}">Kopiuj sumę</button>
+            </div>
+            {% elif n.stan == 'zmieniony' %}<p class="blad">Pobieranie wyłączone: plik na serwerze nie zgadza się z zapisaną sumą.</p>
+            {% else %}<p class="cichy">Plik jest chwilowo niedostępny.</p>{% endif %}
+        </article>
+        {% endfor %}
+    </section>
+    {% else %}<p>Nie ma tu jeszcze żadnych narzędzi.</p>{% endfor %}
+
+    <section id="sprawdz">
+        <h2>Sprawdź pobrany plik</h2>
+        <div class="pole" id="pole">
+            <label for="plik">Wybierz plik albo upuść go tutaj. Zostaje na Twoim urządzeniu, nic nie wysyłamy.</label>
+            <p><input type="file" id="plik"></p>
+            <div id="wynik" role="status"></div>
+        </div>
+        <p>Możesz też policzyć sumę bez tej strony i porównać ją z podaną wyżej. Wielkość liter nie ma znaczenia.</p>
+        <dl>
+            <dt>Windows (PowerShell)</dt><dd><code>Get-FileHash "$HOME\Downloads\nazwa-pliku.zip"</code></dd>
+            <dt>Linux</dt><dd><code>sha256sum nazwa-pliku.zip</code></dd>
+            <dt>macOS</dt><dd><code>shasum -a 256 nazwa-pliku.zip</code></dd>
+        </dl>
+    </section>
+</main>
+<script>
+(function () {
+    document.querySelectorAll('[data-kopiuj]').forEach(function (b) {
+        b.addEventListener('click', async function () {
+            var tekst = 'Skopiowano';
+            try { await navigator.clipboard.writeText(b.dataset.kopiuj); }
+            catch (e) { tekst = 'Zaznaczono, skopiuj ręcznie'; getSelection().selectAllChildren(b.parentElement.querySelector('code')); }
+            b.textContent = tekst;
+            setTimeout(function () { b.textContent = 'Kopiuj sumę'; }, 2000);
+        });
+    });
+    var pole = document.getElementById('pole'), wejscie = document.getElementById('plik'), wynik = document.getElementById('wynik'), nr = 0;
+    function pokaz(klasa, tekst, suma) {
+        wynik.className = klasa; wynik.textContent = tekst;
+        if (suma) { var c = document.createElement('code'); c.textContent = suma; wynik.append(document.createElement('br'), c); }
+    }
+    async function sprawdz(f) {
+        if (!f) return;
+        var moj = ++nr;
+        document.querySelectorAll('.pasuje').forEach(function (x) { x.classList.remove('pasuje'); });
+        pokaz('', 'Liczę sumę…');
+        try {
+            var bufor = await crypto.subtle.digest('SHA-256', await f.arrayBuffer());
+            if (moj !== nr) return;
+            var suma = Array.from(new Uint8Array(bufor), function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+            var trafiony = document.querySelector('[data-suma="' + suma + '"]');
+            if (trafiony) { trafiony.classList.add('pasuje'); pokaz('ok', 'Zgadza się: ' + trafiony.dataset.nazwa + '. Plik jest niezmieniony.', suma); }
+            else pokaz('zle', 'Suma pliku ' + f.name + ' nie pasuje do żadnego pliku na tej stronie. Może to być starsza wersja albo plik został zmieniony.', suma);
+        } catch (e) { if (moj === nr) pokaz('zle', 'Nie udało się odczytać pliku. Użyj jednego z poleceń poniżej.'); }
+    }
+    wejscie.addEventListener('change', function () { sprawdz(wejscie.files[0]); });
+    ['dragover', 'dragleave', 'drop'].forEach(function (t) {
+        pole.addEventListener(t, function (e) { e.preventDefault(); pole.classList.toggle('nad', t === 'dragover'); if (t === 'drop') sprawdz(e.dataTransfer.files[0]); });
+    });
+})();
+</script>
+</body>
+</html>
