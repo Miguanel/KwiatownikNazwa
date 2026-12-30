@@ -42,6 +42,20 @@ def test_dodanie_podmiana_i_usuniecie(baza):
     assert dodaj(baza, 'q', '--usun') == [] and os.listdir(baza / 'static/mg') == []
 
 
+def test_zrzut_sekcja_i_adres_bez_pliku(baza):
+    dodaj(baza, 'q', str(baza / 'q.apk'), '--wersja', '1.0', *NOWE)
+    (baza / 'a.png').write_bytes(b'1')
+    n = dodaj(baza, 'q', '--zrzut', str(baza / 'a.png'), '--sekcja', 'Gry', '--adres', 'https://x.pl/')
+    assert [s['nazwa'] for s in n] == ['Gry'] and n[0]['narzedzia'][0]['zrzut'] and n[0]['narzedzia'][0]['stan'] == 'ok'
+    (baza / 'a.png').write_bytes(b'2')
+    dodaj(baza, 'q', '--zrzut', str(baza / 'a.png'))
+    assert len(os.listdir(baza / 'static/mg/zrzuty')) == 1        # stary zrzut znika
+    with pytest.raises(SystemExit):
+        dodaj(baza, 'q', '--adres', 'javascript:alert(1)')
+    dodaj(baza, 'q', '--usun')
+    assert os.listdir(baza / 'static/mg/zrzuty') == []
+
+
 def test_exe_trafia_do_zip(baza):
     assert dodaj(baza, 'p', str(baza / 'p.exe'), '--wersja', '1', *NOWE)[0]['narzedzia'][0]['plik'] == 'p-1.zip'
 

@@ -5,6 +5,10 @@ Podmiana pliku na nowa wersje:
     python mg_dodaj.py mieszoliteror "X:\\mieszacz-liter\\strona\\mieszoliteror.apk" --wersja 1.2
 Nowe narzedzie:
     python mg_dodaj.py moje-id "X:\\folder\\program.exe" --wersja 1.0 --nazwa "Moj program" --opis "Co robi." --sekcja "Programy na Windows" --wymagania "Windows 10 lub 11"
+Zrzut ekranu, opis albo inna sekcja (bez zmiany pliku):
+    python mg_dodaj.py moje-id --zrzut "X:\\folder\\zrzut.png" --sekcja "Gry"
+Link do wersji w przegladarce:
+    python mg_dodaj.py moje-id --adres https://przyklad.pl/gra/
 Usuniecie:
     python mg_dodaj.py moje-id --usun
 
@@ -30,11 +34,15 @@ def main(argv=None, baza=BAZA):
     p = argparse.ArgumentParser(description='Narzedzia na /mg/')
     p.add_argument('id')
     p.add_argument('plik', nargs='?')
-    for pole in ('wersja', 'nazwa', 'opis', 'sekcja', 'wymagania'):
+    for pole in ('wersja', 'nazwa', 'opis', 'sekcja', 'system', 'wymagania', 'uwaga', 'adres', 'zrzut'):
         p.add_argument('--' + pole)
     p.add_argument('--usun', action='store_true')
     a = p.parse_args(argv)
 
+    if a.zrzut and not (os.path.isfile(a.zrzut) and os.path.splitext(a.zrzut)[1].lower() in ('.png', '.jpg', '.jpeg', '.webp')):
+        sys.exit('Zrzut musi byc istniejacym plikiem png, jpg albo webp.')
+    if a.adres and not a.adres.startswith('https://'):
+        sys.exit('Adres musi zaczynac sie od https://')
     if not re.fullmatch(r'[a-z0-9][a-z0-9-]*', a.id):
         sys.exit('Id moze miec tylko male litery bez polskich znakow, cyfry i myslnik.')
     dane, folder = os.path.join(baza, 'data', 'mg.json'), os.path.join(baza, 'static', 'mg')
@@ -45,12 +53,18 @@ def main(argv=None, baza=BAZA):
             spis = json.load(f)
     sekcja, wpis = next(((s, n) for s in spis['sekcje'] for n in s['narzedzia'] if n['id'] == a.id), (None, None))
     stary = wpis.get('plik') if wpis else None
+    stary_zrzut = wpis.get('zrzut') if wpis else None
+    nowy_zrzut = stary_zrzut
 
     if a.usun:
         if not wpis:
             sys.exit(f'Nie ma narzedzia "{a.id}".')
         sekcja['narzedzia'].remove(wpis)
-        nowy = None
+        nowy = nowy_zrzut = None
+    elif wpis and not a.plik:
+        if a.wersja:
+            sys.exit('Nowa wersja wymaga podania pliku.')
+        nowy = stary
     else:
         if not a.plik or not os.path.isfile(a.plik):
             sys.exit('Podaj sciezke do istniejacego pliku.')
@@ -59,6 +73,8 @@ def main(argv=None, baza=BAZA):
         if not wpis and not (a.nazwa and a.opis and a.sekcja):
             sys.exit('Nowe narzedzie wymaga --nazwa, --opis i --sekcja.')
         rozsz = os.path.splitext(a.plik)[1].lower()
+        if a.plik.lower().endswith('.user.js'):
+            rozsz = '.user.js'  # po tej koncowce Tampermonkey rozpoznaje skrypt
         pakuj = rozsz == '.exe'
         # wersja w nazwie: przegladarki trzymaja pliki ze /static/ przez 7 dni, wiec nowa wersja musi miec nowy adres
         nowy = f'{a.id}-{a.wersja.lower()}{".zip" if pakuj else rozsz}'
@@ -77,17 +93,27 @@ def main(argv=None, baza=BAZA):
             os.remove(tmp)
             sys.exit(f'Wersja {a.wersja} juz jest, a plik jest inny. Podaj nowy numer w --wersja.')
         os.replace(tmp, cel)
-        if not wpis:
-            wpis = {'id': a.id}
+        wpis = wpis or {'id': a.id}
+        wpis.update(wersja=a.wersja, data=datetime.date.today().isoformat(), plik=nowy, sha256=sha256_pliku(cel))
+
+    if not a.usun:
+        if a.zrzut:
+            # skrot tresci w nazwie: nowy zrzut ma nowy adres, wiec przegladarka nie pokaze starego
+            nowy_zrzut = f'{a.id}-{sha256_pliku(a.zrzut)[:8]}{os.path.splitext(a.zrzut)[1].lower()}'
+            os.makedirs(os.path.join(folder, 'zrzuty'), exist_ok=True)
+            shutil.copyfile(a.zrzut, os.path.join(folder, 'zrzuty', nowy_zrzut))
+            wpis['zrzut'] = nowy_zrzut
+        if a.sekcja and (not sekcja or sekcja['nazwa'] != a.sekcja):
+            if sekcja:
+                sekcja['narzedzia'].remove(wpis)
             sekcja = next((s for s in spis['sekcje'] if s['nazwa'] == a.sekcja), None)
             if not sekcja:
                 sekcja = {'nazwa': a.sekcja, 'narzedzia': []}
                 spis['sekcje'].append(sekcja)
             sekcja['narzedzia'].append(wpis)
-        for pole in ('nazwa', 'opis', 'wymagania'):
+        for pole in ('nazwa', 'opis', 'system', 'wymagania', 'uwaga', 'adres'):
             if getattr(a, pole):
                 wpis[pole] = getattr(a, pole)
-        wpis.update(wersja=a.wersja, data=datetime.date.today().isoformat(), plik=nowy, sha256=sha256_pliku(cel))
 
     spis['sekcje'] = [s for s in spis['sekcje'] if s['narzedzia']]
     with open(dane + '.tmp', 'w', encoding='utf-8', newline='\n') as f:
@@ -96,8 +122,10 @@ def main(argv=None, baza=BAZA):
     os.replace(dane + '.tmp', dane)
     if stary and stary != nowy and os.path.isfile(os.path.join(folder, stary)):
         os.remove(os.path.join(folder, stary))
+    if stary_zrzut and stary_zrzut != nowy_zrzut and os.path.isfile(os.path.join(folder, 'zrzuty', stary_zrzut)):
+        os.remove(os.path.join(folder, 'zrzuty', stary_zrzut))
     if nowy:
-        print(f'{wpis["nazwa"]} {wpis["wersja"]}: static/mg/{nowy} ({rozmiar_tekst(os.path.getsize(cel))})\nSHA-256: {wpis["sha256"]}')
+        print(f'{wpis["nazwa"]} {wpis["wersja"]}: static/mg/{nowy} ({rozmiar_tekst(os.path.getsize(os.path.join(folder, nowy)))})\nSHA-256: {wpis["sha256"]}')
     else:
         print(f'Usunieto {a.id}.')
 

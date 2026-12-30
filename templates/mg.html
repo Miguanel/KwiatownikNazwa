@@ -23,9 +23,21 @@ h3 { font-size:1.25rem; }
 p { margin:8px 0; }
 a { color:var(--mech); }
 :focus-visible { outline:3px solid #b8860b; outline-offset:2px; }
+nav { display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 0; }
+nav a { min-height:44px; display:inline-flex; align-items:center; padding:8px 14px; border:1px solid var(--linia); border-radius:4px; background:var(--karta); text-decoration:none; }
+nav a:hover { border-color:var(--mech); }
+section { scroll-margin-top:16px; }
+.tresc { display:grid; grid-template-columns:minmax(0, 1fr); gap:16px 22px; }
+.tresc.ze { grid-template-columns:260px minmax(0, 1fr); }
+.zrzut { padding:0; border:1px solid var(--linia); border-radius:4px; background:var(--pole); aspect-ratio:16/10; overflow:hidden; cursor:zoom-in; width:100%; align-self:start; }
+.zrzut img { width:100%; height:100%; object-fit:contain; display:block; }
+.przyciski { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+.przyciski .btn.drugi { padding:11px 18px; font-size:1rem; }
+dialog { border:0; padding:0; background:transparent; max-width:96vw; max-height:96vh; }
+dialog::backdrop { background:rgba(0, 0, 0, .8); }
+dialog img { display:block; max-width:96vw; max-height:calc(96vh - 60px); margin:0 auto; }
+dialog .btn { display:block; margin:12px auto 0; }
 .narz { background:var(--karta); border:1px solid var(--linia); border-radius:6px; padding:20px; margin:0 0 16px; }
-.gora { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:flex-start; justify-content:space-between; }
-.gora > div { flex:1 1 320px; min-width:0; }
 .cichy { color:var(--cichy); font-size:.95rem; }
 .btn { font:bold 1rem/1.2 Georgia, serif; min-height:44px; padding:11px 20px; border-radius:4px; border:1px solid var(--mech); background:var(--mech); color:var(--naguzik); text-decoration:none; cursor:pointer; display:inline-block; }
 .btn:hover { filter:brightness(1.15); }
@@ -43,28 +55,34 @@ code { font-family:Consolas, 'DejaVu Sans Mono', Menlo, monospace; font-size:.92
 #wynik.ok { color:var(--ok); } #wynik.zle { color:var(--zle); }
 dl { margin:12px 0 0; } dt { font-weight:bold; margin-top:10px; } dd { margin:4px 0 0; }
 dd code { display:block; background:var(--pole); padding:10px 12px; border-radius:4px; overflow-x:auto; white-space:pre; }
-@media (max-width:480px) { main { padding-top:32px; } .bloki { grid-template-columns:repeat(2, max-content); } .gora .btn { width:100%; text-align:center; } }
+@media (max-width:480px) { main { padding-top:32px; } .bloki { grid-template-columns:repeat(2, max-content); }  .przyciski .btn { flex:1 1 100%; text-align:center; } }
+@media (max-width:640px) { .tresc.ze { grid-template-columns:minmax(0, 1fr); } }
 </style>
 </head>
 <body>
 <main>
     <h1>Narzędzia do pobrania</h1>
     <p>Pod każdym plikiem jest jego suma SHA-256. Zmiana choćby jednego bajtu daje inną sumę, więc sam sprawdzisz, czy masz ten sam plik. <a href="#sprawdz">Sprawdź pobrany plik</a></p>
+    {% if sekcje | length > 1 %}<nav aria-label="Sekcje">{% for s in sekcje %}<a href="#{{ s.id }}">{{ s.nazwa }}</a>{% endfor %}</nav>{% endif %}
 
     {% for s in sekcje %}
-    <section>
+    <section id="{{ s.id }}">
         <h2>{{ s.nazwa }}</h2>
         {% for n in s.narzedzia %}
         <article class="narz" id="{{ n.id }}"{% if n.stan == 'ok' %} data-suma="{{ n.sha256 }}" data-nazwa="{{ n.nazwa }} {{ n.wersja }}"{% endif %}>
-            <div class="gora">
+            <div class="tresc{% if n.zrzut %} ze{% endif %}">
+                {% if n.zrzut %}<button type="button" class="zrzut" aria-label="Powiększ zrzut ekranu: {{ n.nazwa }}"><img src="/static/mg/zrzuty/{{ n.zrzut }}" alt="Zrzut ekranu: {{ n.nazwa }}" loading="lazy"></button>{% endif %}
                 <div>
                     <h3>{{ n.nazwa }}</h3>
+                    <p class="cichy">{% if n.system %}{{ n.system }}, {% endif %}wersja {{ n.wersja }}{% if n.rozmiar %}, {{ n.rozmiar }}{% endif %}{% if n.kod %}, <a href="{{ n.kod }}" rel="noopener">kod źródłowy</a>{% endif %}</p>
                     <p>{{ n.opis }}</p>
                     {% if n.wymagania %}<p class="cichy">Potrzebne: {{ n.wymagania }}</p>{% endif %}
                     {% if n.uwaga %}<p class="cichy">{{ n.uwaga }}</p>{% endif %}
-                    <p class="cichy">Wersja {{ n.wersja }}{% if n.rozmiar %}, {{ n.rozmiar }}{% endif %}{% if n.kod %}, <a href="{{ n.kod }}" rel="noopener">kod źródłowy</a>{% endif %}</p>
+                    <div class="przyciski">
+                        {% if n.stan == 'ok' %}<a class="btn" href="/static/mg/{{ n.plik }}" download="{{ n.plik }}" aria-label="Pobierz {{ n.nazwa }}">Pobierz</a>{% endif %}
+                        {% if n.adres %}<a class="btn drugi" href="{{ n.adres }}" rel="noopener" aria-label="Otwórz {{ n.nazwa }} w przeglądarce">Otwórz w przeglądarce</a>{% endif %}
+                    </div>
                 </div>
-                {% if n.stan == 'ok' %}<a class="btn" href="/static/mg/{{ n.plik }}" download="{{ n.plik }}" aria-label="Pobierz {{ n.nazwa }}">Pobierz</a>{% endif %}
             </div>
             {% if n.stan == 'ok' %}
             <div class="suma">
@@ -93,8 +111,17 @@ dd code { display:block; background:var(--pole); padding:10px 12px; border-radiu
         </dl>
     </section>
 </main>
+<dialog id="podglad" aria-label="Zrzut ekranu"><img alt=""><button type="button" class="btn">Zamknij</button></dialog>
 <script>
 (function () {
+    var podglad = document.getElementById('podglad');
+    document.querySelectorAll('.zrzut').forEach(function (b) {
+        b.addEventListener('click', function () {
+            var z = b.querySelector('img'), d = podglad.querySelector('img');
+            d.src = z.src; d.alt = z.alt; podglad.showModal();
+        });
+    });
+    podglad.addEventListener('click', function () { podglad.close(); });
     document.querySelectorAll('[data-kopiuj]').forEach(function (b) {
         b.addEventListener('click', async function () {
             var tekst = 'Skopiowano';

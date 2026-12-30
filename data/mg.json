@@ -1,8 +1,21 @@
 {
   "sekcje": [
     {
-      "nazwa": "Aplikacje na telefon",
+      "nazwa": "Na telefon",
       "narzedzia": [
+        {
+          "id": "nawykomator",
+          "wersja": "0.3.0",
+          "data": "2026-12-27",
+          "plik": "nawykomator-0.3.0.apk",
+          "sha256": "a6386a654d3b6b0f6886dd6062f7223a289638aa94c261b738d02063f3110ba2",
+          "zrzut": "nawykomator-41db4a84.webp",
+          "nazwa": "Nawykomator",
+          "opis": "Układasz zadania z nagrań, filmów i notatek. Aplikacja przypomina o nich, prowadzi krok po kroku i liczy punkty.",
+          "system": "Android",
+          "wymagania": "Android 7.0 lub nowszy",
+          "uwaga": "Zadania i nagrania zostają na telefonie. Telefon zapyta o zgodę na instalację spoza sklepu."
+        },
         {
           "id": "mieszoliteror",
           "nazwa": "Mieszoliteror",
@@ -12,94 +25,160 @@
           "data": "2026-12-27",
           "plik": "mieszoliteror-1.1.apk",
           "sha256": "8d162fd365bb6586a47f2b67d712d4af929cb84b63cdbbed178873c8872e8bb4",
-          "uwaga": "Telefon zapyta o zgodę na instalację spoza sklepu."
+          "uwaga": "Telefon zapyta o zgodę na instalację spoza sklepu.",
+          "zrzut": "mieszoliteror-93cfd419.webp",
+          "system": "Android"
         }
       ]
     },
     {
-      "nazwa": "Programy na Windows",
+      "nazwa": "Tekst i kod",
       "narzedzia": [
-        {
-          "id": "pixelarr",
-          "nazwa": "PixelARR",
-          "opis": "Tworzy na Twoim komputerze zestawy obrazków pixel art z opisów przedmiotów. Zamienia też gotowe obrazki na pixel art.",
-          "wymagania": "Windows, Python 3.10–3.13, karta NVIDIA i ok. 10 GB na dysku",
-          "wersja": "2.0",
-          "data": "2026-12-27",
-          "plik": "pixelarr-2.0.zip",
-          "sha256": "12b08d10e3df9f40a0a5a954f122254f65947c8884a44d05a979585bec976ea3",
-          "uwaga": "Po rozpakowaniu uruchom install.bat, potem run_gui.bat. Przy pierwszym użyciu program pobierze kilka GB danych."
-        },
-        {
-          "id": "alpha-programy",
-          "nazwa": "Alpha ProGramy",
-          "opis": "Pokazuje krótkie zdania do pracy nad sobą jako piramidę: od podstaw do działania. Możesz je zmieniać i zapisać do druku w PDF.",
-          "wymagania": "Windows",
-          "wersja": "1.0",
-          "data": "2026-12-27",
-          "plik": "alpha-programy-1.0.zip",
-          "sha256": "41bc3bbb906258309e59e34606c856f456ea3b9bf04dcc057cb0f491f87e32a9",
-          "uwaga": "Rozpakuj i uruchom AlphaProGramy.exe. Windows może ostrzec, że nie zna wydawcy."
-        },
         {
           "id": "porufnyfator",
           "nazwa": "Porufnyfator",
           "opis": "Porównuje dwa teksty albo pliki z kodem i zaznacza kolorami, co dodano, usunięto i zmieniono. Zmiany przeniesiesz z jednej strony na drugą.",
-          "wymagania": "Windows",
           "wersja": "1.0",
           "data": "2026-12-27",
           "plik": "porufnyfator-1.0.zip",
           "sha256": "54889f6501e577ea634fb869c53adead83e2a0d2c32b87bed7dc880d4254b588",
-          "uwaga": "Rozpakuj i uruchom Porufnyfator.exe. Windows może ostrzec, że nie zna wydawcy."
+          "uwaga": "Rozpakuj i uruchom Porufnyfator.exe. Windows może ostrzec, że nie zna wydawcy.",
+          "zrzut": "porufnyfator-954da078.webp",
+          "system": "Windows"
         },
         {
           "id": "eksplosumator",
           "nazwa": "EksploSumator",
           "opis": "Zbiera treść wybranych plików tekstowych w jednym oknie, ze ścieżką nad każdym plikiem. Gdy plik się zmieni, podgląd odświeża się sam.",
-          "wymagania": "Windows",
           "wersja": "1.0",
           "data": "2026-12-27",
           "plik": "eksplosumator-1.0.zip",
           "sha256": "23aa8e5971653083d6271ec8883638e10545664119fca4a449b6066a5d7ad2da",
-          "uwaga": "Rozpakuj i uruchom EksploSumator.exe. Windows może ostrzec, że nie zna wydawcy."
-        },
-        {
-          "id": "topomator",
-          "nazwa": "Topomator",
-          "opis": "Skrót Ctrl+Alt+T trzyma aktywne okno zawsze na wierzchu. Drugie naciśnięcie to wyłącza.",
-          "wymagania": "Windows",
-          "wersja": "2.0",
-          "data": "2026-12-27",
-          "plik": "topomator-2.0.zip",
-          "sha256": "49f113dec6ae79b36659102cdf084ccfb89b95af0651c92100160e16c33377db",
-          "uwaga": "Rozpakuj i uruchom Topomator.exe. Działa w tle, zamkniesz go ikoną przy zegarze. Windows może ostrzec, że nie zna wydawcy."
+          "uwaga": "Rozpakuj i uruchom EksploSumator.exe. Windows może ostrzec, że nie zna wydawcy.",
+          "zrzut": "eksplosumator-cb4e26c1.webp",
+          "system": "Windows"
         }
       ]
     },
     {
-      "nazwa": "Gra Growstatek",
+      "nazwa": "Dodatki do Windows",
       "narzedzia": [
         {
+          "id": "topomator",
+          "nazwa": "Topomator",
+          "opis": "Skrót Ctrl+Alt+T trzyma okno na wierzchu. Program dodaje też PowerShell do menu prawego przycisku folderów.",
+          "wymagania": "Windows 10 lub 11",
+          "wersja": "3.0",
+          "data": "2026-12-27",
+          "plik": "topomator-3.0.zip",
+          "sha256": "a9e1161974690523c453c2762466287a59f1916df380b55e003a487465f04b19",
+          "uwaga": "Rozpakuj i uruchom Topomator.exe. Działa w tle, zamkniesz go ikoną przy zegarze. Windows może ostrzec, że nie zna wydawcy.",
+          "system": "Windows"
+        },
+        {
+          "id": "powershell-w-menu",
+          "wersja": "1.0",
+          "data": "2026-12-27",
+          "plik": "powershell-w-menu-1.0.ps1",
+          "sha256": "93733fab46e606223e4cfe3f203bccc66da6841333781531ff9385d07c5132aa",
+          "nazwa": "PowerShell w menu",
+          "opis": "Dodaje do menu prawego przycisku myszy „PowerShell tutaj”, zwykły i jako administrator. Tym samym skryptem usuniesz te opcje.",
+          "system": "Windows",
+          "wymagania": "Windows 10 lub 11",
+          "uwaga": "Kliknij plik prawym przyciskiem i wybierz „Uruchom z programem PowerShell”. W Windows 11 nowe opcje są w „Pokaż więcej opcji”. Topomator ma tę funkcję wbudowaną."
+        }
+      ]
+    },
+    {
+      "nazwa": "Dodatki do przeglądarki",
+      "narzedzia": [
+        {
+          "id": "omniblocker",
+          "wersja": "1.0",
+          "data": "2026-12-27",
+          "plik": "omniblocker-1.0.user.js",
+          "sha256": "882ed247aabcdc283aa876874842ef2dbfdf412a5412ad5f32d12c23caa31252",
+          "zrzut": "omniblocker-6cac6c86.webp",
+          "nazwa": "OmniBlocker",
+          "opis": "Dodaje przycisk zamykania do reklam na stronach i powiększa małe krzyżyki, w które trudno trafić.",
+          "system": "Przeglądarka",
+          "wymagania": "Chrome, Edge, Opera albo Firefox z dodatkiem Tampermonkey",
+          "uwaga": "W Tampermonkey utwórz nowy skrypt, wklej do niego zawartość pliku i zapisz."
+        }
+      ]
+    },
+    {
+      "nazwa": "Grafika",
+      "narzedzia": [
+        {
+          "id": "pixelarr",
+          "nazwa": "PixelARR",
+          "opis": "Tworzy na Twoim komputerze zestawy obrazków pixel art z opisów przedmiotów. Zamienia też gotowe obrazki na pixel art.",
+          "wymagania": "Python 3.10–3.13, karta NVIDIA i ok. 10 GB na dysku",
+          "wersja": "2.0",
+          "data": "2026-12-27",
+          "plik": "pixelarr-2.0.zip",
+          "sha256": "12b08d10e3df9f40a0a5a954f122254f65947c8884a44d05a979585bec976ea3",
+          "uwaga": "Po rozpakowaniu uruchom install.bat, potem run_gui.bat. Przy pierwszym użyciu program pobierze kilka GB danych.",
+          "zrzut": "pixelarr-94f98744.webp",
+          "system": "Windows"
+        }
+      ]
+    },
+    {
+      "nazwa": "Gry i RPG",
+      "narzedzia": [
+        {
+          "id": "rpg-sm",
+          "wersja": "2026-12-15",
+          "data": "2026-12-27",
+          "plik": "rpg-sm-2026-12-15.zip",
+          "sha256": "019cbaec17cda3c438642a28e4752f8dacca4198c25c21771fea436fe5b41579",
+          "zrzut": "rpg-sm-5fa3e1e8.webp",
+          "nazwa": "RPG - SM",
+          "opis": "Pomaga Mistrzowi Gry prowadzić sesję RPG: karty graczy z ekwipunkiem i kolorowe tarcze losowania.",
+          "system": "Przeglądarka",
+          "uwaga": "Możesz używać od razu w przeglądarce. Z pobranej paczki otwórz index.html.",
+          "adres": "https://miguanel.github.io/RPGSM/"
+        },
+        {
+          "id": "shalka-petryego",
+          "wersja": "2026-05-09",
+          "data": "2026-12-27",
+          "plik": "shalka-petryego-2026-05-09.zip",
+          "sha256": "ab7349920e35e9bc3b80143b726c04e51d2266f8e72aeac42a0447f67179a28a",
+          "zrzut": "shalka-petryego-dcc12bc2.webp",
+          "nazwa": "Shalka Petryego",
+          "opis": "Karciana gra strategiczna w szalce Petriego. Hodujesz mikroby, zmieniasz ich geny i walczysz z komputerem albo z drugą osobą przy jednym ekranie.",
+          "system": "Przeglądarka",
+          "wymagania": "komputer albo tablet z Chrome lub Edge",
+          "uwaga": "Rozpakuj i otwórz index.html."
+        },
+        {
           "id": "growstatek-drzewo",
-          "nazwa": "Drzewo produkcji",
+          "nazwa": "Growstatek: drzewo produkcji",
           "opis": "Pokazuje, co z czego powstaje w grze i w jakim urządzeniu. Możesz dodawać własne produkty i urządzenia.",
-          "wymagania": "przeglądarka Chrome albo Edge na komputerze",
+          "wymagania": "Chrome albo Edge na komputerze",
           "wersja": "2026-12-27",
           "data": "2026-12-27",
           "plik": "growstatek-drzewo-2026-12-27.zip",
           "sha256": "0371be14c65a74df1258dc045465e471faff0f4948facb61014e05484243f032",
-          "uwaga": "Rozpakuj i otwórz index.html. Działa bez internetu."
+          "uwaga": "Rozpakuj i otwórz index.html. Działa bez internetu.",
+          "zrzut": "growstatek-drzewo-edc980d2.webp",
+          "system": "Przeglądarka"
         },
         {
           "id": "growstatek-widok",
-          "nazwa": "Widok bazy (prototyp)",
+          "nazwa": "Growstatek: widok bazy (prototyp)",
           "opis": "Wczesna wersja ekranu gry: budujesz bazę na sześciokątnych polach i łączysz maszyny.",
           "wymagania": "przeglądarka na telefonie albo komputerze",
           "wersja": "2026-12-27",
           "data": "2026-12-27",
           "plik": "growstatek-widok-2026-12-27.zip",
           "sha256": "f779851c5a44a0c657f9f90ca86ceec4b5cf2dc5d3d32c836c8d1fb29678ef59",
-          "uwaga": "Rozpakuj i otwórz index.html."
+          "uwaga": "Rozpakuj i otwórz index.html.",
+          "zrzut": "growstatek-widok-108b0459.webp",
+          "system": "Przeglądarka"
         }
       ]
     }

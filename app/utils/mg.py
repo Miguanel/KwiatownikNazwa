@@ -1,7 +1,7 @@
 # app/utils/mg.py
 """Ukryta podstrona /mg/ - narzedzia niezwiazane z Kwiatownikiem, do pobrania.
 
-Opisy i sumy SHA-256 sa w data/mg.json, pliki w static/mg/. Obie rzeczy zapisuje mg_dodaj.py.
+Opisy i sumy SHA-256 sa w data/mg.json, pliki w static/mg/, zrzuty ekranu w static/mg/zrzuty/. Obie rzeczy zapisuje mg_dodaj.py.
 Przy budowie strony (freeze.py) suma kazdego pliku jest liczona od nowa i porownywana z zapisana.
 Gdy sie nie zgadza albo pliku brak, przycisk "Pobierz" znika, ale reszta strony buduje sie normalnie."""
 import hashlib
@@ -53,7 +53,10 @@ def wczytaj_narzedzia(plik_danych, folder):
             if n['stan'] == 'ok':
                 n['rozmiar'] = rozmiar_tekst(os.path.getsize(os.path.join(folder, n['plik'])))
                 n['bloki'] = [n['sha256'][i:i + 8] for i in range(0, 64, 8)]
+            zrzut = str(n.get('zrzut') or '')
+            n['zrzut'] = zrzut if NAZWA_PLIKU.match(zrzut) and os.path.isfile(os.path.join(folder, 'zrzuty', zrzut)) else ''
+            n['adres'] = n['adres'] if str(n.get('adres') or '').startswith('https://') else ''
             lista.append(n)
         if lista:
-            wynik.append({'nazwa': s.get('nazwa', ''), 'narzedzia': lista})
+            wynik.append({'nazwa': s.get('nazwa', ''), 'id': f'sekcja-{len(wynik) + 1}', 'narzedzia': lista})
     return wynik
