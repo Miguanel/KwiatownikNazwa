@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pl">
+{#- Strona Gniazda: osobna, bez base.html. Styl i animacje: static/gniazdo/, cytaty: data/gniazdo_cytaty.json,
+    grafiki: narzedzia/rysuj_landing_gniazda.py.
+    LINK DLA TESTERÓW: wpisz adres (np. post na fanpage'u) między apostrofy - pojawi się przycisk na dole strony. -#}
+{%- set link_testerow = '' -%}
+{%- macro g(plik) -%}{{ url_for('static', filename='gniazdo/' ~ plik) }}{%- endmacro -%}
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gniazdo Kwiatownika: ptak, który zbiera wiedzę o roślinach</title>
+<meta name="description" content="Gniazdo to program na komputer. Szuka zdań o roślinach na zagranicznych stronach, tłumaczy je i oddaje Kwiatownikowi. Zobacz prototyp w pixel arcie.">
+<link rel="canonical" href="{{ canonical_url }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Gniazdo Kwiatownika">
+<meta property="og:description" content="Program, który na Twoim komputerze zbiera wiedzę o roślinach z całego świata.">
+<meta property="og:url" content="{{ canonical_url }}">
+<meta property="og:image" content="{{ site_url }}{{ g('og.png') }}">
+<meta name="theme-color" content="#12241a">
+<link rel="icon" href="{{ url_for('static', filename='img/favicon.svg') }}" type="image/svg+xml">
+<link rel="preload" href="{{ g('piksel.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ g('gniazdo.css') }}?v=1">
+</head>
+<body>
+<a class="pomin" href="#droga">Przejdź do treści</a>
+<header class="pasek">
+  <a href="{{ url_for('main.index') }}">Kwiatownik</a>
+  <nav aria-label="Na tej stronie"><a href="#droga">Droga ziarna</a><a href="#okno">Okno</a><a href="#zasady">Zasady</a></nav>
+  <button type="button" id="pauza" aria-pressed="false">Zatrzymaj ruch</button>
+</header>
+
+<main>
+<section class="korona" id="gora">
+  <canvas id="scena" aria-hidden="true"></canvas>
+  <div class="szyld" id="szyld">
+    <h1>Gniazdo<br>Kwiatownika</h1>
+    <div class="papier">
+      <p>Program, który na Twoim komputerze zbiera wiedzę o roślinach z całego świata.</p>
+      <div class="guziki">
+        <button type="button" class="btn" data-lec>Wypuść ptaka</button>
+        <a class="btn" href="#okno">Zajrzyj do okna</a>
+      </div>
+    </div>
+  </div>
+  <div class="prawa">
+    <div class="miejsce" id="miejsce"></div>
+    <article class="papier zwoj" id="zwoj">
+      {%- set c = cytaty[0] %}
+      <p class="skad"><img src="{{ g('ikona_ziarno_t.png') }}" alt="" width="16" height="20"> <b id="z-roslina">{{ c.roslina }}</b> <span id="z-jezyk">{{ c.jezyk }}</span></p>
+      <blockquote id="z-cytat" lang="{{ c.kod }}">{{ c.cytat }}</blockquote>
+      <p id="z-tekst">{{ c.tekst }}</p>
+      <p class="skad"><a id="z-url" href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{{ c.strona }}</a> <a id="z-karta" href="{{ url_for('plants.plant_detail', plant_id=c.id) }}">Karta rośliny</a></p>
+    </article>
+    <p class="sr" role="status" id="glos"></p>
+  </div>
+</section>
+
+<section class="las" id="droga">
+  <h2>Droga ziarna</h2>
+  <ol>
+    <li><canvas data-scena="strony" width="96" height="60" aria-hidden="true"></canvas>
+      <div><h3>Ptak czyta strony</h3><p>Gniazdo otwiera zagraniczne strony o roślinach. Robi przerwy i przestrzega robots.txt. Omija strony płatne, zastrzeżone i z logowaniem.</p></div></li>
+    <li><canvas data-scena="kielek" width="96" height="60" aria-hidden="true"></canvas>
+      <div><h3>Znajduje ziarno prawdy</h3><p>Ziarno to dosłowny cytat z adresem źródła. Twój komputer sam tłumaczy go na Twój język. Przetłumaczone ziarno wypuszcza kiełek.</p></div></li>
+    <li><canvas data-scena="paczka" width="96" height="60" aria-hidden="true"></canvas>
+      <div><h3>Worek leci do Siedziby</h3><p>W gnieździe mieści się 30 ziaren. Pełne zamienia się w podpisany i zaszyfrowany worek. Otworzy go tylko Siedziba Kwiatownika.</p></div></li>
+    <li><canvas data-scena="decyzja" width="96" height="60" aria-hidden="true"></canvas>
+      <div><h3>Decyduje człowiek</h3><p>Dobre ziarna trafiają na karty roślin, za darmo dla każdego. Słabe odpadają. Wiedzę o leczeniu i dawkach musi potwierdzić fachowiec.</p></div></li>
+  </ol>
+</section>
+
+<section class="laka" id="okno">
+  <h2>Wypróbuj okno programu</h2>
+  <p class="papier wstep">Tak Gniazdo wygląda na komputerze. Tutaj to tylko podgląd: niczego nie pobiera i nie wysyła.</p>
+  <div class="program">
+    <canvas id="nad-oknem" aria-hidden="true"></canvas>
+    <div class="ramka">
+      <div class="belka"><b>Gniazdo Kwiatownika</b> <span class="licznik" id="licznik">Ziarna 0/10</span> <button type="button" class="btn" id="spakuj">Spakuj</button></div>
+      <div class="zakladki" role="tablist" aria-label="Zakładki programu">
+        <button type="button" class="btn" role="tab" id="t-pulpit" aria-controls="p-pulpit" aria-selected="true">Pulpit</button>
+        <button type="button" class="btn" role="tab" id="t-znaleziska" aria-controls="p-znaleziska" aria-selected="false" tabindex="-1">Znaleziska</button>
+        <button type="button" class="btn" role="tab" id="t-sklep" aria-controls="p-sklep" aria-selected="false" tabindex="-1">Sklep</button>
+      </div>
+      <div class="haft"></div>
+      <div class="cialo">
+        <div role="tabpanel" id="p-pulpit" aria-labelledby="t-pulpit" tabindex="0">
+          <h3><label for="moc">Ile mocy oddajesz?</label></h3>
+          <div class="moc"><output id="moc-ile" for="moc">50%</output><input type="range" id="moc" min="10" max="100" step="10" value="50"></div>
+          <p id="moc-opis">Przesuń suwak i popatrz nad okno.</p>
+          <p>Możesz też ustawić, żeby Gniazdo pracowało tylko wtedy, gdy nie używasz komputera, i nie pracowało na baterii.</p>
+          <button type="button" class="btn" data-lec>Wypuść ptaka</button>
+        </div>
+        <div role="tabpanel" id="p-znaleziska" aria-labelledby="t-znaleziska" tabindex="0" hidden>
+          <p id="pusto">Gniazdo jest puste. Wypuść ptaka, a przyniesie pierwsze ziarno.</p>
+          <ul id="lista"></ul>
+          <button type="button" class="btn" data-lec>Wypuść ptaka</button>
+        </div>
+        <div role="tabpanel" id="p-sklep" aria-labelledby="t-sklep" tabindex="0" hidden>
+          <p>Za każde przyjęte ziarno dostajesz jedną Dobrotę. Dobrot nie da się kupić. Tutaj przymierzysz wszystko bez nich.</p>
+          {%- macro wybor(typ, nazwa, wart, plik, opis, zazn=False) %}
+          <label class="towar"><input type="{{ typ }}" name="{{ nazwa }}" value="{{ wart }}"{% if zazn %} checked{% endif %}><span><img src="{{ g('ikona_' ~ plik ~ '.png') }}" alt="" loading="lazy">{{ opis }}</span></label>
+          {%- endmacro %}
+          <fieldset><legend>Ptak</legend>
+            {{ wybor('radio', 'ptak', 'ptak', 'ptak_0', 'Szkarłatny', True) }}{{ wybor('radio', 'ptak', 'ptak_zimorodek', 'ptak_zimorodek_0', 'Zimorodek') }}{{ wybor('radio', 'ptak', 'ptak_kruk', 'ptak_kruk_0', 'Kruk') }}{{ wybor('radio', 'ptak', 'ptak_zloty', 'ptak_zloty_0', 'Złoty') }}
+          </fieldset>
+          <fieldset><legend>Gniazdo</legend>
+            {{ wybor('radio', 'gniazdo', 'gniazdo', 'gniazdo_0', 'Zwykłe', True) }}{{ wybor('radio', 'gniazdo', 'gniazdo_zimowe', 'gniazdo_zimowe_0', 'Zimowe') }}{{ wybor('radio', 'gniazdo', 'gniazdo_zlote', 'gniazdo_zlote_0', 'Złote') }}
+          </fieldset>
+          <fieldset><legend>Dodatki</legend>
+            {{ wybor('checkbox', 'dodatek', 'snieg', 'snieg', 'Śnieg') }}{{ wybor('checkbox', 'dodatek', 'swietliki', 'swietliki', 'Świetliki') }}{{ wybor('checkbox', 'dodatek', 'motyle', 'motyl_0', 'Motyle') }}{{ wybor('checkbox', 'dodatek', 'lampki', 'lampki', 'Lampki') }}
+          </fieldset>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ziemia" id="zasady">
+  <div class="korzenie" aria-hidden="true"></div>
+  <h2>Co się dzieje pod ziemią</h2>
+  <div class="trzy">
+    <div><h3>Co robi</h3><ul>
+      <li>Pyta wyszukiwarki i otwiera zagraniczne strony o roślinach.</li>
+      <li>Zużywa procesor i łącze tylko w granicach, które ustawisz.</li>
+      <li>Trzyma cytaty i ustawienia w jednym folderze na Twoim komputerze.</li></ul></div>
+    <div><h3>Czego nie robi</h3><ul>
+      <li>Nie zagląda do Twoich dokumentów ani historii przeglądarki.</li>
+      <li>Nie uruchamia programów przysłanych przez serwer.</li>
+      <li>Nie potrzebuje kluczy API ani płatnych usług.</li></ul></div>
+    <div><h3>Co wychodzi z komputera</h3><ul>
+      <li>Odwiedzane strony widzą Twój adres IP, jak przy zwykłym przeglądaniu.</li>
+      <li>Do Siedziby idą cytaty z adresami i tłumaczeniami, nazwa Gniazda, wersja programu i klucz publiczny urządzenia.</li>
+      <li>Nick i e-mail tylko wtedy, gdy założysz konto.</li></ul></div>
+  </div>
+  <div class="etap">
+    <canvas data-scena="sadzonka" width="48" height="40" aria-hidden="true"></canvas>
+    <div>
+      <h2>Gniazdo dopiero kiełkuje</h2>
+      <p>To prototyp. Programu nie można jeszcze stąd pobrać. Szukać będą Gniazda na komputerach, a telefon pokaże tylko podgląd Twojego Gniazda.</p>
+      <div class="guziki">
+        {% if link_testerow %}<a class="btn" href="{{ link_testerow }}" target="_blank" rel="noopener noreferrer">Chcę testować Gniazdo</a>{% endif %}
+        <a class="btn" href="{{ url_for('main.index') }}">Zobacz rośliny w Kwiatowniku</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="haft"></div><p>Kwiatownik ma charakter edukacyjny i nie zastępuje porady lekarza ani farmaceuty. Cytaty na tej stronie pochodzą z kart roślin Kwiatownika.</p></footer>
+<script type="application/json" id="dane">{{ {'cytaty': cytaty, 'atlas': atlas, 'obraz': g('atlas.png'), 'karta': url_for('plants.plant_detail', plant_id=cytaty[0].id)} | tojson }}</script>
+<script src="{{ g('gniazdo.js') }}?v=1" defer></script>
+</body>
+</html>

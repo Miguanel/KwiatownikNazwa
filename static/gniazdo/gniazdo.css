@@ -1,0 +1,149 @@
+/* Strona /gniazdo/landingpage/. Jeden piksel rysunku = 4 px ekranu (grafiki leżą w skali 1:1). */
+@font-face { font-family:Piksel; src:url(piksel.woff2) format('woff2'); font-display:swap; }
+@font-face { font-family:Tekst; src:url(tekst-latin.woff2) format('woff2'); font-display:swap; unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122; }
+@font-face { font-family:Tekst; src:url(tekst-latin-ext.woff2) format('woff2'); font-display:swap; unicode-range:U+0100-02BA,U+1E00-1E9F; }
+@font-face { font-family:Tekst; src:url(tekst-cyrylica.woff2) format('woff2'); font-display:swap; unicode-range:U+0301,U+0400-045F,U+0490-0491; }
+@font-face { font-family:Tekst; src:url(cjk.woff2) format('woff2'); font-display:swap; unicode-range:U+3000-30FF,U+4E00-9FFF,U+FF00-FFEF; }
+:root { --ink:#2a1410; --krem:#f4e9cc; --zloto:#ffd54a; --szkarlat:#a3201a; --mech:#2f5d3a; --papier:#f0e2bd; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:64px; background:#2f1d14; }
+body { margin:0; font:1.4375rem/1.35 Tekst, 'Courier New', monospace; color:var(--krem); overflow-x:clip; }
+img, canvas { image-rendering:pixelated; }
+h1, h2, h3, .btn, .belka, legend, output { font-family:Piksel, Tekst, monospace; font-weight:400; text-transform:uppercase; margin:0; }
+h2 { font-size:40px; line-height:48px; text-wrap:balance; }
+h3 { font-size:20px; line-height:28px; }
+p { margin:0 0 12px; }
+b { font-weight:400; }
+a { color:inherit; text-underline-offset:4px; text-decoration-thickness:2px; }
+:focus-visible { outline:4px solid var(--zloto); outline-offset:4px; }
+[hidden] { display:none !important; }
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+.pomin { position:absolute; left:8px; top:-80px; z-index:9; background:var(--ink); padding:12px; }
+.pomin:focus { top:8px; }
+
+.btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:4px 12px 0; font-size:20px; line-height:24px; color:var(--krem); text-decoration:none; text-align:center; cursor:pointer;
+  background:none; border:12px solid; border-width:12px 8px; border-image:url(przycisk.png) 3 2 fill / 12px 8px stretch; image-rendering:pixelated; touch-action:manipulation; }
+.btn { padding:0 8px; }
+.btn:hover, .btn[aria-selected=true] { border-image-source:url(przycisk_aktywny.png); color:var(--zloto); }
+.btn:active { transform:translateY(4px); }
+.btn:disabled { opacity:.55; cursor:default; }
+.guziki { display:flex; flex-wrap:wrap; gap:12px; }
+.papier { color:var(--ink); background:url(papirus.png) 0 0 / 256px auto; image-rendering:pixelated; border:4px solid var(--ink); box-shadow:inset 0 0 0 4px #e0cfa2, inset 0 0 0 8px #b98a24; padding:24px; }
+
+.pasek { position:sticky; top:0; z-index:5; display:flex; align-items:center; gap:8px 24px; min-height:52px; padding:0 16px; background:#12241a; border-bottom:4px solid var(--ink); }
+.pasek a, .pasek button { display:inline-flex; align-items:center; min-height:48px; color:var(--krem); text-decoration:none; font:inherit; font-size:1.375rem; background:none; border:0; padding:0; cursor:pointer; }
+.pasek a:hover, .pasek button:hover { color:var(--zloto); }
+.pasek nav { display:flex; gap:24px; margin-left:auto; }
+
+/* --- korona drzewa --- */
+.korona { position:relative; min-height:max(calc(100svh - 56px), 760px); display:grid; grid-template-columns:1fr 1fr; gap:0 176px; padding:0 40px 120px; overflow:hidden; background:#8cc0c4; }
+#scena { position:absolute; top:0; z-index:0; }
+.szyld, .prawa { position:relative; z-index:1; }
+.szyld { justify-self:end; align-self:start; margin-top:clamp(150px, 23vh, 240px); width:min(100%, 480px); }
+h1 { font-size:60px; line-height:72px; text-align:center; color:var(--krem); background:url(belka.png) 0 0 / 384px 72px; image-rendering:pixelated; border:solid var(--ink); border-width:0 4px; text-shadow:4px 4px 0 var(--ink); }
+.szyld .papier { margin:0 20px; border-top:0; }
+.szyld p { font-size:1.625rem; }
+.szyld .papier { padding:20px 18px; }
+.prawa { justify-self:start; width:min(100%, 440px); padding-top:clamp(210px, 34vh, 330px); }
+.miejsce { width:256px; height:60px; margin:0 auto; }
+.zwoj { margin-top:72px; min-height:292px; display:flex; flex-direction:column; }
+.zwoj blockquote { margin:0 0 12px; font-size:1.5rem; line-height:1.35; color:#7a1712; overflow-wrap:anywhere; }
+.zwoj .skad { display:flex; flex-wrap:wrap; align-items:center; gap:4px 16px; margin:0 0 12px; }
+.zwoj .skad:last-child { margin:auto 0 0; }
+.zwoj .skad a { display:inline-flex; align-items:center; min-height:44px; }
+.zwoj #z-jezyk { color:#5f4a2c; }
+.zwoj.czeka #z-tekst { visibility:hidden; }
+
+/* --- pień --- */
+.las { position:relative; background:url(pien.png) calc(50% + 0px) 0 / 112px 192px repeat-y, url(las.png) 0 0 / 384px; image-rendering:pixelated; padding:144px 24px 200px; }
+.las::before, .las::after { content:''; position:absolute; left:0; right:0; height:104px; image-rendering:pixelated; pointer-events:none; }
+.las::before { top:-52px; z-index:2; background:url(okap.png) 50% 0 / 512px 104px repeat-x; }
+.las::after { bottom:0; background:url(okap_dol.png) 50% 100% / 512px 104px repeat-x; }
+.las h2 { width:max-content; max-width:100%; margin:0 auto 72px; padding:0 20px; background:url(belka.png) 0 0 / 256px 48px; image-rendering:pixelated; border:solid var(--ink); border-width:0 4px; }
+.las ol { list-style:none; margin:0 auto; padding:0; max-width:1120px; display:grid; gap:64px; position:relative; z-index:1; }
+.las li { display:grid; grid-template-columns:1fr 1fr; gap:0 176px; align-items:center; }
+.las li canvas { display:block; width:384px; height:240px; max-width:100%; justify-self:end; border:4px solid var(--ink); box-shadow:0 0 0 4px #80532f, 0 0 0 8px var(--ink); object-fit:cover; }
+.las li > div { max-width:400px; }
+.las li:nth-child(even) canvas { order:2; justify-self:start; }
+.las li:nth-child(even) > div { justify-self:end; }
+.las li { position:relative; }
+.las li::before { content:''; position:absolute; z-index:-1; top:50%; margin-top:-20px; height:40px; width:112px; right:50%; background:url(galaz.png) 0 0 / 192px 40px; image-rendering:pixelated; }
+.las li:nth-child(even)::before { right:auto; left:50%; }
+.las h3 { color:var(--zloto); margin-bottom:8px; }
+
+/* --- łąka --- */
+.laka { position:relative; background:url(trawa.png) 50% 100% / 512px 80px repeat-x, url(pien.png) 50% 0 / 112px 192px repeat-y, #a9d3c4; image-rendering:pixelated; color:var(--ink); padding:72px 16px 152px; }
+.laka::before { content:''; position:absolute; inset:0 0 auto; height:104px; background:url(okap_dol.png) 50% 0 / 512px 104px repeat-x; transform:scaleY(-1); image-rendering:pixelated; }
+.laka > h2, .wstep { position:relative; width:fit-content; margin:0 auto; text-align:center; }
+.laka > h2 { margin-top:72px; padding:0 20px; color:var(--krem); background:url(belka.png) 0 0 / 256px 48px; image-rendering:pixelated; border:solid var(--ink); border-width:0 4px; }
+.wstep { max-width:min(100%, 560px); border-top:0; padding:20px 28px; }
+.program { position:relative; max-width:880px; margin:8px auto 0; }
+#nad-oknem { display:block; width:100%; height:176px; position:relative; z-index:1; margin-bottom:-4px; pointer-events:none; }
+.ramka { border:4px solid var(--ink); background:#fbf7ec; box-shadow:8px 8px 0 rgba(42, 20, 16, .35); }
+.belka { display:flex; align-items:center; gap:8px 16px; min-height:48px; padding-left:16px; font-size:20px; line-height:24px; color:var(--zloto); background:url(belka.png) 0 0 / 256px 48px; image-rendering:pixelated; }
+.licznik { margin-left:auto; color:var(--krem); }
+.zakladki { display:flex; background:#54361f; }
+.haft { height:36px; background:url(haft.png) 50% 0 / 128px 36px repeat-x; image-rendering:pixelated; }
+.cialo { padding:24px; min-height:420px; }
+.cialo h3 { color:var(--mech); }
+.moc { display:flex; align-items:center; gap:24px; margin:8px 0; }
+output { font-size:40px; line-height:48px; color:var(--szkarlat); min-width:112px; }
+input[type=range] { flex:1; min-width:0; height:48px; margin:0; appearance:none; -webkit-appearance:none; background:linear-gradient(var(--ink), var(--ink)) 0 50% / 100% 12px no-repeat; cursor:pointer; }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:32px; height:40px; background:#c8a46a url(ikona_worek.png) 50% / 48px no-repeat; image-rendering:pixelated; border:4px solid var(--ink); }
+input[type=range]::-moz-range-thumb { width:24px; height:32px; border-radius:0; background:#c8a46a; border:4px solid var(--ink); }
+#lista { list-style:none; margin:0 0 16px; padding:0; }
+#lista li { padding:10px 0; border-bottom:4px dotted #d8c9a3; }
+#lista b { color:var(--mech); }
+#lista a { color:#6b4428; }
+fieldset { border:0; margin:0 0 12px; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+legend { font-size:20px; line-height:28px; color:var(--mech); padding:0; margin-bottom:4px; }
+.towar { position:relative; cursor:pointer; }
+.towar input { position:absolute; opacity:0; inset:0; width:100%; height:100%; margin:0; cursor:pointer; }
+.towar span { display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:4px; min-width:112px; height:120px; padding:8px; border:4px solid #d8c9a3; background:#fff; }
+.towar img { zoom:4; margin:auto; }
+.towar img[src*=ptak] { zoom:3; }
+.towar img[src*=ikona_gniazdo] { zoom:2; }
+.towar input:checked + span { border-color:var(--szkarlat); background:#fff1c4; }
+.towar input:hover + span { border-color:var(--ink); }
+.towar input:focus-visible + span { outline:4px solid var(--ink); outline-offset:2px; }
+
+/* --- pod ziemią --- */
+.ziemia { position:relative; background:url(ziemia.png) 0 0 / 384px; image-rendering:pixelated; padding:0 24px 96px; }
+.korzenie { height:216px; margin:0 -24px; background:url(korzenie.png) 50% 0 / 880px 216px no-repeat; image-rendering:pixelated; }
+.ziemia > h2 { max-width:1120px; margin:40px auto 32px; }
+.trzy { max-width:1120px; margin:0 auto; display:grid; grid-template-columns:repeat(3, 1fr); gap:32px 48px; }
+.trzy h3 { color:var(--zloto); margin-bottom:8px; }
+.trzy ul { list-style:none; margin:0; padding:0; }
+.trzy li { padding:0 0 12px 28px; background:url(ikona_ziarno_t.png) 0 2px / 16px 20px no-repeat; image-rendering:pixelated; }
+.etap { max-width:1120px; margin:88px auto 0; display:flex; gap:48px; align-items:center; }
+.etap canvas { width:288px; height:240px; flex:none; }
+.etap p { max-width:560px; margin:12px 0 20px; }
+footer { background:#1d110b; }
+footer p { margin:0 auto; max-width:1120px; padding:20px 24px 32px; font-size:1.25rem; color:#d8c9a3; }
+
+@media (max-width:900px) {
+  .pasek { padding:0 12px; }
+  .pasek nav { display:none; }
+  .pasek button { margin-left:auto; }
+  .korona { grid-template-columns:1fr; padding:0 16px 96px; }
+  .szyld { justify-self:center; margin-top:88px; width:min(100%, 420px); }
+  .prawa { justify-self:center; padding-top:136px; }
+  .zwoj { min-height:330px; }
+  h1 { font-size:40px; line-height:48px; background-size:256px 48px; }
+  h2 { font-size:30px; line-height:40px; }
+  .las h2, .laka > h2 { line-height:48px; }
+  .las li { grid-template-columns:minmax(0, 1fr); justify-items:center; }
+  .las li canvas, .las li:nth-child(even) canvas { order:0; justify-self:center; height:auto; aspect-ratio:96/60; }
+  .las li > div, .las li:nth-child(even) > div { justify-self:center; width:384px; max-width:100%; margin-top:8px; padding:16px; background:#12241a; border:4px solid var(--ink); }
+  .las li::before { display:none; }
+  .zakladki .btn { flex:1 1 auto; padding:0; min-width:0; }
+  .belka { flex-wrap:wrap; padding-left:12px; }
+  .belka b { display:none; }
+  .licznik { margin-left:0; margin-right:auto; }
+  .cialo { padding:20px 16px; }
+  .towar span { min-width:0; width:148px; }
+  .trzy { grid-template-columns:1fr; }
+  .etap { flex-direction:column; align-items:flex-start; gap:16px; }
+  .etap canvas { width:192px; height:160px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }

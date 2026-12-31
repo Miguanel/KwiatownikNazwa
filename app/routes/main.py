@@ -67,6 +67,7 @@ SITEMAP_STATIC_PAGES = [
     ('plants.szukaj_terapeutyczna', 'monthly', '0.5'),
     ('plants.gildie', 'monthly', '0.5'),
     ('plants.generator', 'monthly', '0.5'),
+    ('main.gniazdo_landing', 'monthly', '0.6'),
 ]
 
 
@@ -131,6 +132,17 @@ def mg():
     from app.utils.mg import wczytaj_narzedzia
     dane = os.path.join(current_app.root_path, '..', 'data', 'mg.json')
     return render_template('mg.html', sekcje=wczytaj_narzedzia(dane, os.path.join(current_app.static_folder, 'mg')))
+
+
+@main_bp.route('/gniazdo/landingpage/')
+def gniazdo_landing():
+    """Strona o programie Gniazdo (prototyp w pixel arcie). Grafiki i skrypt: static/gniazdo/."""
+    def wczytaj(*sciezka):
+        with open(os.path.join(*sciezka), encoding='utf-8') as f:
+            return json.load(f)
+    return render_template('gniazdo_landing.html',
+                           cytaty=wczytaj(current_app.root_path, '..', 'data', 'gniazdo_cytaty.json'),
+                           atlas=wczytaj(current_app.static_folder, 'gniazdo', 'atlas.json'))
 
 
 @main_bp.route('/')

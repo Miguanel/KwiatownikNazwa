@@ -56,7 +56,8 @@
         }
 
         /* Dostosowanie dropdownu Ulubionych do paska nav */
-        #favDropdownBtn { padding-left: 0; padding-right: 0; }
+        #favDropdownBtn, .kw-menu-btn { padding-left: 0; padding-right: 0; }
+        .kw-menu-btn { background: none; border: none; }
 
         /* bieżąca zakładka */
         .nav-link.kw-active { color: #f3e3b4 !important; box-shadow: inset 0 -2px 0 #d1b880; }
@@ -91,7 +92,11 @@
             }
             .frozen-feature.d-none.d-lg-block { display: none; } /* Komentarze i logowanie (wstrzymane) tylko na komputerze */
         }
-        /* 6 pozycji (od dodania Palety) musi się zmieścić na telefonie bez przewijania paska */
+        /* wąski komputer: wstrzymane pozycje ustępują miejsca menu Gniazdo */
+        @media (min-width: 992px) and (max-width: 1199.98px) {
+            .frozen-feature.d-lg-block, .nav-item.d-lg-block { display: none !important; }
+        }
+        /* 7 pozycji (od dodania Gniazda) musi się zmieścić na telefonie bez przewijania paska */
         @media (max-width: 480px) {
             #kwiatownikNavbar .navbar-nav { gap: 4px; padding-left: 4px; padding-right: 4px; }
             /* szerokość pozycji wg podpisu, wolne miejsce rozłożone równo między pozycjami - podpisy się nie sklejają */
@@ -230,6 +235,18 @@
                             <i class="ra ra-hearts"></i> Zielnik
                         </button>
                         <ul class="dropdown-menu dropdown-menu-end" id="favoritesDropdownMenu">
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown px-2">
+                        <button class="nav-link dropdown-toggle kw-menu-btn{% if kw_p.startswith('/gniazdo') %} kw-active{% endif %}" type="button" id="gniazdoDropdownBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="ra ra-feather-wing"></i> Gniazdo
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="gniazdoDropdownBtn">
+                            {% set kw_gn = url_for('main.gniazdo_landing') %}
+                            <li><a class="dropdown-item" href="{{ kw_gn }}">Poznaj Gniazdo</a></li>
+                            <li><a class="dropdown-item" href="{{ kw_gn }}#okno">Wypróbuj okno programu</a></li>
+                            <li><a class="dropdown-item" href="{{ kw_gn }}#zasady">Zasady i prywatność</a></li>
                         </ul>
                     </li>
 
