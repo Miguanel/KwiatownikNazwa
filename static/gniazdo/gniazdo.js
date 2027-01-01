@@ -321,6 +321,53 @@
     opisPauzy(); rysujWszystko();
   });
 
+  /* --- film i powiększanie zrzutów --- */
+  const film = $('#film');
+  let filmWidac = false;
+  const filmuj = () => { if (ruch && filmWidac) film.play().catch(() => {}); else film.pause(); };
+  new IntersectionObserver((w) => { filmWidac = w[w.length - 1].isIntersecting; filmuj(); }, { threshold: .25 }).observe(film);
+  pauza.addEventListener('click', filmuj);
+  const duzy = $('#duzy'), duzyObraz = $('img', duzy);
+  document.addEventListener('click', (e) => {
+    const z = e.target.closest('.zrzut');
+    if (z) {
+      const i = $('img', z); duzyObraz.src = i.currentSrc || i.src; duzyObraz.alt = i.alt;
+      duzyObraz.width = i.getAttribute('width'); duzyObraz.height = i.getAttribute('height'); duzy.showModal();
+    } else if (duzy.open && (e.target === duzy || e.target.closest('#duzy .btn'))) duzy.close();
+  });
+
+  /* --- wysyłka na serwer (diagram.js też z niej korzysta) --- */
+  const CZEMU = { 400: 'Serwer nie przyjął danych. Sprawdź pola i spróbuj jeszcze raz.', 413: 'Tego jest za dużo. Skróć tekst.', 429: 'To już wszystko na dziś. Wróć jutro.' };
+  window.gniazdoWyslij = async (sciezka, dane, stanEl, guzik) => {
+    const pisz = (t, k) => { stanEl.textContent = t; stanEl.className = 'stan ' + (k || ''); };
+    guzik.disabled = true; pisz('Wysyłam…');
+    const budzi = setTimeout(() => pisz('Serwer się budzi. To może potrwać około minuty.'), 5000);
+    const stop = new AbortController(), koniec = setTimeout(() => stop.abort(), 90000);
+    let kod = 0;
+    try { kod = (await fetch(D.api + sciezka, { method: 'POST', body: JSON.stringify(dane), signal: stop.signal })).status; } catch (e) { /* brak sieci */ }
+    clearTimeout(budzi); clearTimeout(koniec); guzik.disabled = false;
+    if (kod === 204) { pisz(''); return true; }
+    pisz(CZEMU[kod] || 'Nie udało się wysłać. Twój tekst został w formularzu, spróbuj za kilka minut.', 'zle');
+    return false;
+  };
+  const pola = (f) => Object.fromEntries(new FormData(f));
+  const bf = $('#b-form'), wf = $('#b-wypisz');
+  bf.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const st = $('.stan', bf);
+    if (await gniazdoWyslij('/api/gniazdo/beta', { ...pola(bf), zgoda: bf.zgoda.checked }, st, $('.btn', bf))) {
+      bf.reset(); st.textContent = 'Jesteś na liście. Napiszę, gdy prototyp będzie gotowy.'; st.className = 'stan ok';
+    }
+  });
+  wf.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const st = $('.stan', wf);
+    if (await gniazdoWyslij('/api/gniazdo/beta/wypisz', pola(wf), st, $('.btn', wf))) { wf.reset(); st.textContent = 'Gotowe. Tego adresu nie ma na liście.'; st.className = 'stan ok'; }
+  });
+  // darmowy serwer zasypia: budzimy go, gdy ktoś dochodzi do formularza
+  const budzik = new IntersectionObserver((w) => { if (w.some((x) => x.isIntersecting)) { budzik.disconnect(); if (D.api) fetch(D.api + '/api/ping', { mode: 'no-cors' }).catch(() => {}); } }, { rootMargin: '600px' });
+  budzik.observe($('#beta')); budzik.observe($('#d-wyslij').parentElement);
+
   obraz.onload = () => {
     uklad(); moc(); odswiez(); opisPauzy();
     new ResizeObserver(() => { uklad(); if (!ruch) rysujWszystko(); }).observe(korona);

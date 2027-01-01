@@ -24,7 +24,7 @@ def _json(*s):
 def test_strona_i_wszystkie_jej_pliki(klient):
     html = klient.get('/gniazdo/landingpage/').get_data(as_text=True)
     css = klient.get('/static/gniazdo/gniazdo.css').get_data(as_text=True)
-    pliki = set(re.findall(r'/static/gniazdo/([\w.-]+)', html)) | set(re.findall(r'url\(([\w-]+\.\w+)\)', css))
+    pliki = set(re.findall(r'/static/gniazdo/([\w./-]+)', html)) | set(re.findall(r'url\(([\w-]+\.\w+)\)', css))
     assert len(pliki) > 20
     assert [p for p in pliki if klient.get('/static/gniazdo/' + p).status_code != 200] == []
 
@@ -52,3 +52,17 @@ def test_linki_do_roslin_istnieja(klient):
     html = klient.get('/gniazdo/landingpage/').get_data(as_text=True)
     adresy = set(re.findall(r'/plant/\w+/', html))
     assert adresy and all(klient.get(a).status_code == 200 for a in adresy)
+
+
+def test_diagram_jest_spojny():
+    d = _json('data', 'gniazdo_diagram.json')
+    znane = {k['id'] for k in d['kroki']}
+    assert len(znane) == len(d['kroki']) <= 60
+    assert all(x['z'] in znane and x['do'] in znane for x in d['linie'])
+    assert all(len(k['tekst']) <= 80 and len(k['opis']) <= 500 and k['typ'] in ('krok', 'pytanie')
+               and k['gdzie'] in ('komputer', 'siedziba', 'strona') for k in d['kroki'])
+
+
+def test_formularze_maja_zgode_i_pulapke(klient):
+    html = klient.get('/gniazdo/landingpage/').get_data(as_text=True)
+    assert 'name="zgoda" required' in html and html.count('class="pulapka"') == 3

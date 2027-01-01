@@ -142,6 +142,7 @@ def gniazdo_landing():
             return json.load(f)
     return render_template('gniazdo_landing.html',
                            cytaty=wczytaj(current_app.root_path, '..', 'data', 'gniazdo_cytaty.json'),
+                           diagram=wczytaj(current_app.root_path, '..', 'data', 'gniazdo_diagram.json'),
                            atlas=wczytaj(current_app.static_folder, 'gniazdo', 'atlas.json'))
 
 

@@ -152,6 +152,16 @@ def ziemia(w=96, h=96):
     return img
 
 
+def kora(w=96, h=96):
+    """Ciemne wnętrze pnia (tło sekcji ze zrzutami)."""
+    r, img = random.Random(3), nowy(w, h, hx('#2e1c11'))
+    for _ in range(60):
+        x, y, dl, c = r.randint(0, w), r.randint(0, h), r.randint(8, 30), hx(r.choice(('#352114', '#352114', '#28180e', '#3c2617')))
+        for k in range(dl):
+            img.putpixel((x % w, (y + k) % h), c)
+    return img
+
+
 def korzenie(w=220, h=54):
     """Korzenie wychodzące z pnia (szerokość pnia 28 na środku)."""
     r, img = random.Random(21), nowy(w, h)
@@ -280,7 +290,7 @@ def main():
         x, rzad = x + a.width + 1, max(rzad, a.height)
     atlas.crop((0, 0, 256, y + rzad)).save(CEL / 'atlas.png', optimize=True)
     (CEL / 'atlas.json').write_text(json.dumps(opis, separators=(',', ':')), encoding='utf-8')
-    kafle = {'pien': S['pien'], 'galaz': S['galaz'], 'okap': okap(), 'las': las(), 'trawa': trawa(), 'ziemia': ziemia(), 'korzenie': korzenie(),
+    kafle = {'pien': S['pien'], 'galaz': S['galaz'], 'okap': okap(), 'las': las(), 'trawa': trawa(), 'ziemia': ziemia(), 'kora': kora(), 'korzenie': korzenie(),
              'okap_dol': okap(seed=5, paleta=[hx(k) for k in ('#122a1d', '#183426', '#1e4030', '#26503a', '#2f6045')], gora=False)}
     pap = natywny(zrodlo / 'papirus_px.png').crop((8, 12, 72, 100))
     kafle |= {'papirus': pap, 'przycisk': natywny(zrodlo / 'przycisk_px.png'), 'przycisk_aktywny': natywny(zrodlo / 'przycisk_px_aktywny.png'),

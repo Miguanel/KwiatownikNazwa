@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="pl">
 {#- Strona Gniazda: osobna, bez base.html. Styl i animacje: static/gniazdo/, cytaty: data/gniazdo_cytaty.json,
-    grafiki: narzedzia/rysuj_landing_gniazda.py.
-    LINK DLA TESTERÓW: wpisz adres (np. post na fanpage'u) między apostrofy - pojawi się przycisk na dole strony. -#}
-{%- set link_testerow = '' -%}
+    grafiki: narzedzia/rysuj_landing_gniazda.py. Diagram logiki: data/gniazdo_diagram.json (edytor: static/gniazdo/diagram.js,
+    "Pobierz plik" daje gotowy zamiennik). Zapisy i poprawki odbiera KwiatownikBackend (app/zapisy.py), widać je w /admin/gniazdo.
+    Zrzuty: static/gniazdo/zrzuty/, prawdziwy program z przykładowymi danymi. -#}
 {%- macro g(plik) -%}{{ url_for('static', filename='gniazdo/' ~ plik) }}{%- endmacro -%}
+{%- macro zrzut(plik, w, h, alt) -%}
+<button type="button" class="zrzut" aria-label="Powiększ: {{ alt }}"><img src="{{ g('zrzuty/' ~ plik ~ '.webp') }}" width="{{ w }}" height="{{ h }}" alt="{{ alt }}" loading="lazy" decoding="async"></button>
+{%- endmacro -%}
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,13 +23,13 @@
 <meta name="theme-color" content="#12241a">
 <link rel="icon" href="{{ url_for('static', filename='img/favicon.svg') }}" type="image/svg+xml">
 <link rel="preload" href="{{ g('piksel.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ g('gniazdo.css') }}?v=1">
+<link rel="stylesheet" href="{{ g('gniazdo.css') }}?v=2">
 </head>
 <body>
 <a class="pomin" href="#droga">Przejdź do treści</a>
 <header class="pasek">
   <a href="{{ url_for('main.index') }}">Kwiatownik</a>
-  <nav aria-label="Na tej stronie"><a href="#droga">Droga ziarna</a><a href="#okno">Okno</a><a href="#zasady">Zasady</a></nav>
+  <nav aria-label="Na tej stronie"><a href="#beta">Beta testy</a><a href="#wnetrze">Zrzuty</a><a href="#okno">Wypróbuj</a><a href="#logika">Logika</a><a href="#zasady">Zasady</a></nav>
   <button type="button" id="pauza" aria-pressed="false">Zatrzymaj ruch</button>
 </header>
 
@@ -39,7 +42,7 @@
       <p>Program, który na Twoim komputerze zbiera wiedzę o roślinach z całego świata.</p>
       <div class="guziki">
         <button type="button" class="btn" data-lec>Wypuść ptaka</button>
-        <a class="btn" href="#okno">Zajrzyj do okna</a>
+        <a class="btn" href="#beta">Zapisz się na testy</a>
       </div>
     </div>
   </div>
@@ -64,10 +67,59 @@
     <li><canvas data-scena="kielek" width="96" height="60" aria-hidden="true"></canvas>
       <div><h3>Znajduje ziarno prawdy</h3><p>Ziarno to dosłowny cytat z adresem źródła. Twój komputer sam tłumaczy go na Twój język. Przetłumaczone ziarno wypuszcza kiełek.</p></div></li>
     <li><canvas data-scena="paczka" width="96" height="60" aria-hidden="true"></canvas>
-      <div><h3>Worek leci do Siedziby</h3><p>W gnieździe mieści się 30 ziaren. Pełne zamienia się w podpisany i zaszyfrowany worek. Otworzy go tylko Siedziba Kwiatownika.</p></div></li>
+      <div><h3>Worek leci do Siedziby</h3><p>Gdy uzbiera się 30 przetłumaczonych ziaren, Gniazdo pakuje je w podpisany i zaszyfrowany worek. Otworzy go tylko Siedziba Kwiatownika.</p></div></li>
     <li><canvas data-scena="decyzja" width="96" height="60" aria-hidden="true"></canvas>
       <div><h3>Decyduje człowiek</h3><p>Dobre ziarna trafiają na karty roślin, za darmo dla każdego. Słabe odpadają. Wiedzę o leczeniu i dawkach musi potwierdzić fachowiec.</p></div></li>
   </ol>
+</section>
+
+<section class="wnetrze" id="wnetrze">
+  <h2>Gniazdo od środka</h2>
+  <p class="podpis">Film i zrzuty pochodzą z działającego prototypu 0.2.0. Liczby są przykładowe, a cytaty pochodzą z kart roślin Kwiatownika. Kliknij zrzut, żeby go powiększyć.</p>
+  <video class="film" id="film" width="1032" height="448" muted loop playsinline preload="none" poster="{{ g('zrzuty/lot.webp') }}" aria-label="Nagranie programu: ptak przylatuje do gniazda nad oknem i zostawia ziarna"><source src="{{ g('zrzuty/lot.mp4') }}" type="video/mp4"></video>
+
+  <div class="cecha">{{ zrzut('pulpit', 1016, 546, 'Pulpit Gniazda: robotnice, moc, tłumaczenie i licznik ziaren') }}
+    <div><h3>Wszystko na jednym pulpicie</h3><p>Widzisz, ile ptaków lata, co teraz czytają i ile mocy im oddajesz. Jednym przyciskiem robisz pauzę.</p></div></div>
+  <div class="cecha">{{ zrzut('znaleziska', 1016, 760, 'Znaleziska: cytaty w oryginale z polskim tłumaczeniem i linkiem do źródła') }}
+    <div><h3>Każde ziarno ma źródło</h3><p>Cytat w oryginale, pod spodem tłumaczenie, obok link do strony. Plakietka mówi, czy ziarno czeka, jest w drodze, przyjęte czy odrzucone.</p></div></div>
+  <div class="cecha">{{ zrzut('kondensator', 1016, 760, 'Kondensator wiedzy: lista roślin zbieranych z kilku Wikipedii') }}
+    <div><h3>Łączy te same informacje</h3><p>Gdy dwie Wikipedie piszą to samo, Gniazdo wysyła jedno ziarno z dwoma źródłami. Niczego nie pisze od nowa.</p></div></div>
+  <div class="cecha">{{ zrzut('zaslugi', 1016, 798, 'Moje zasługi: liczniki, wykres 14 dni, odznaki i języki źródeł') }}
+    <div><h3>Liczy Twoje zasługi</h3><p>Wykres, odznaki, języki i rośliny. Za przyjęte ziarna w Twoim gnieździe zakwitają kwiaty.</p></div></div>
+
+  <h3 class="tytul">Jeszcze więcej okien</h3>
+  <ul class="okna">
+    {%- for plik, w, h, tytul, opis in [
+      ('zlecenia', 1016, 799, 'Wybierasz, czego szukać', 'Możesz iść za potrzebami Siedziby albo wybrać własne cele.'),
+      ('ust_limity', 1016, 798, 'Ustawiasz granice', 'Liczba ziaren, strony dziennie, transfer i przerwy między stronami.'),
+      ('ust_procesor', 1016, 798, 'Ustępuje innym programom', 'Gniazdo bierze tylko wolne rdzenie procesora.'),
+      ('ust_tlumacz', 1016, 798, 'Tłumaczy u Ciebie', 'Albo oddaje tłumaczenie innym, gdy komputer jest słabszy.'),
+      ('zywo', 1016, 798, 'Pokazuje pracę na żywo', 'Każda strona, cytat i tłumaczenie w jednym dzienniku.'),
+      ('paczki', 1016, 798, 'Pakuje worki', 'Każda paczka ma oryginał i tłumaczenie.'),
+      ('sklep', 1016, 798, 'Ma sklep artefaktów', 'Skórki i dodatki za Dobroty. Wygląd przymierzysz za darmo.'),
+      ('menu', 1016, 798, 'Chowa menu w papirusie', 'Rozwija się po kliknięciu i zwija, gdy klikniesz obok.')] %}
+    <li>{{ zrzut(plik, w, h, tytul) }}<h4>{{ tytul }}</h4><p>{{ opis }}</p></li>
+    {%- endfor %}
+  </ul>
+
+  <h3 class="tytul">Pierwsze uruchomienie w pięciu krokach</h3>
+  <ol class="tasma" tabindex="0" aria-label="Kroki pierwszego uruchomienia">
+    {%- for t in ['Poznajesz Gniazdo', 'Czytasz zasady i się zgadzasz', 'Nadajesz nazwę i wybierasz język', 'Ustawiasz moc', 'Gniazdo sprawdza składniki'] %}
+    <li>{{ zrzut('powitanie_' ~ loop.index, 1015, 696, 'Powitanie, krok ' ~ loop.index ~ ': ' ~ t) }}<p><b>{{ loop.index }}</b> {{ t }}</p></li>
+    {%- endfor %}
+  </ol>
+
+  <h3 class="tytul">Jedno gniazdo, wiele strojów</h3>
+  <ul class="stroje">
+    {%- for p, h, t in [('zima', 320, 'Zimorodek, zimowe gniazdo i śnieg'), ('zmierzch', 320, 'Kruk, złote gniazdo i tryb Zmierzch'), ('swieca', 290, 'Złote gniazdo, motyle i światło świecy'), ('lampki', 290, 'Motyle i lampki na krawędzi okna')] %}
+    <li>{{ zrzut('wyglad_' ~ p, 1016, h, t) }}<p>{{ t }}</p></li>
+    {%- endfor %}
+  </ul>
+
+  <div class="telefony">
+    <div><h3>Podgląd na telefonie</h3><p>Telefon niczego nie pobiera. Pokaże stan Gniazda z Twojego komputera i ostatnie ziarna. Przycisk „Przyciemnij” włącza ciemny, wiedźmiński wygląd. Połączenie telefonu z komputerem jest jeszcze w budowie.</p></div>
+    {{ zrzut('telefon_0', 412, 860, 'Telefon, jasny podgląd Gniazda') }}{{ zrzut('telefon_1', 412, 860, 'Telefon, lista znalezisk') }}{{ zrzut('telefon_3', 412, 860, 'Telefon, ciemny podgląd Gniazda') }}
+  </div>
 </section>
 
 <section class="laka" id="okno">
@@ -116,8 +168,34 @@
   </div>
 </section>
 
-<section class="ziemia" id="zasady">
+<section class="ziemia" id="logika">
   <div class="korzenie" aria-hidden="true"></div>
+  <h2>Jak myśli Gniazdo</h2>
+  <p class="podpis" id="d-wstep">Każde ziarno przechodzi tę samą drogę. Odtwórz ją krok po kroku albo kliknij dowolny krok. Widzisz błąd albo masz lepszy pomysł? Kliknij „Popraw diagram”.</p>
+  <div class="diagram" id="diagram">
+    <div class="narz" id="d-pokaz">
+      <button type="button" class="btn" id="d-graj">Odtwórz</button><button type="button" class="btn" id="d-wstecz">Wstecz</button><button type="button" class="btn" id="d-dalej">Dalej</button>
+      <button type="button" class="btn" id="d-popraw">Popraw diagram</button><button type="button" class="btn" id="d-nasz" hidden>Pokaż nasz diagram</button>
+    </div>
+    <div class="narz" id="d-edycja" hidden>
+      <button type="button" class="btn" data-d="krok">Dodaj krok</button><button type="button" class="btn" data-d="pytanie">Dodaj pytanie</button><button type="button" class="btn" data-d="linia" aria-pressed="false">Narysuj linię</button>
+      <button type="button" class="btn" data-d="usun">Usuń</button><button type="button" class="btn" data-d="cofnij">Cofnij</button><button type="button" class="btn" data-d="nowo">Od nowa</button><button type="button" class="btn" data-d="koniec">Zakończ</button>
+    </div>
+    <ul class="legenda"><li class="m-komputer">Twój komputer</li><li class="m-siedziba">Siedziba</li><li class="m-strona">kwiatownik.com</li></ul>
+    <div class="mapa" id="d-mapa" tabindex="0" role="group" aria-label="Diagram logiki Gniazda"><div class="plansza" id="d-plansza"></div></div>
+    <div class="papier d-opis" id="d-opis" aria-live="polite"></div>
+    <form class="papier d-wyslij" id="d-wyslij" hidden>
+      <label for="d-kom">Co poprawiasz i dlaczego? <span>(nieobowiązkowe)</span></label>
+      <textarea id="d-kom" rows="3" maxlength="1500"></textarea>
+      <input class="pulapka" type="text" name="www" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="guziki"><button class="btn">Wyślij poprawkę</button><button type="button" class="btn" id="d-plik">Pobierz plik</button></div>
+      <p class="stan" role="status"></p>
+    </form>
+    <noscript><p>Diagram potrzebuje włączonego JavaScriptu.</p></noscript>
+  </div>
+</section>
+
+<section class="ziemia dalej" id="zasady">
   <h2>Co się dzieje pod ziemią</h2>
   <div class="trzy">
     <div><h3>Co robi</h3><ul>
@@ -133,21 +211,46 @@
       <li>Do Siedziby idą cytaty z adresami i tłumaczeniami, nazwa Gniazda, wersja programu i klucz publiczny urządzenia.</li>
       <li>Nick i e-mail tylko wtedy, gdy założysz konto.</li></ul></div>
   </div>
-  <div class="etap">
-    <canvas data-scena="sadzonka" width="48" height="40" aria-hidden="true"></canvas>
+  <div class="etap" id="beta">
     <div>
-      <h2>Gniazdo dopiero kiełkuje</h2>
-      <p>To prototyp. Programu nie można jeszcze stąd pobrać. Szukać będą Gniazda na komputerach, a telefon pokaże tylko podgląd Twojego Gniazda.</p>
-      <div class="guziki">
-        {% if link_testerow %}<a class="btn" href="{{ link_testerow }}" target="_blank" rel="noopener noreferrer">Chcę testować Gniazdo</a>{% endif %}
-        <a class="btn" href="{{ url_for('main.index') }}">Zobacz rośliny w Kwiatowniku</a>
-      </div>
+      <canvas data-scena="sadzonka" width="48" height="40" aria-hidden="true"></canvas>
+      <h2>Zapisz się na beta testy</h2>
+      <p>Gniazdo dopiero kiełkuje i nie można go jeszcze pobrać. Zostaw adres, a wyślę Ci prototyp, gdy będzie gotowy do testów na Twoim systemie.</p>
+      <p>Tester uruchamia Gniazdo na swoim komputerze i pisze, co działa, a co nie. W każdej chwili może przestać.</p>
+    </div>
+    <div class="papier">
+      <form id="b-form">
+        <label for="b-email">E-mail</label>
+        <input id="b-email" name="email" type="email" required maxlength="254" autocomplete="email">
+        <label for="b-imie">Imię albo nick <span>(nieobowiązkowe)</span></label>
+        <input id="b-imie" name="imie" maxlength="60" autocomplete="nickname">
+        <fieldset><legend>Na czym uruchomisz Gniazdo?</legend>
+          {%- for w, t in [('windows', 'Windows'), ('linux', 'Linux'), ('macos', 'macOS')] %}
+          <label class="wyb"><input type="radio" name="system" value="{{ w }}" required{% if loop.first %} checked{% endif %}><span>{{ t }}</span></label>
+          {%- endfor %}
+        </fieldset>
+        <label for="b-uwagi">Chcesz coś dodać? <span>(nieobowiązkowe)</span></label>
+        <textarea id="b-uwagi" name="uwagi" rows="2" maxlength="600"></textarea>
+        <input class="pulapka" type="text" name="www" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="zgoda"><input type="checkbox" name="zgoda" required><span>Zgadzam się, żeby mój adres posłużył do wysłania prototypu i wiadomości o testach.</span></label>
+        <button class="btn">Zapisz mnie na testy</button>
+        <p class="stan" role="status"></p>
+      </form>
+      <details><summary>Twoje dane i wypisanie się</summary>
+        <p>Administratorem danych jest Michał Lasota, twórca Kwiatownika. Zapisuję tylko to, co wpiszesz wyżej, i dzień zapisu. Dane leżą na serwerze Kwiatownika u dostawcy hostingu. Nikomu ich nie sprzedaję. Usunę je po zakończeniu testów albo od razu, gdy się wypiszesz. Masz prawo do wglądu w dane, ich poprawienia i skargi do Prezesa UODO.</p>
+        <form id="b-wypisz"><label for="w-email">E-mail do usunięcia z listy</label><input id="w-email" name="email" type="email" required maxlength="254" autocomplete="email">
+          <input class="pulapka" type="text" name="www" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn">Wypisz mnie</button><p class="stan" role="status"></p></form>
+      </details>
     </div>
   </div>
+  <p class="powrot"><a class="btn" href="{{ url_for('main.index') }}">Zobacz rośliny w Kwiatowniku</a></p>
 </section>
 </main>
 <footer><div class="haft"></div><p>Kwiatownik ma charakter edukacyjny i nie zastępuje porady lekarza ani farmaceuty. Cytaty na tej stronie pochodzą z kart roślin Kwiatownika.</p></footer>
-<script type="application/json" id="dane">{{ {'cytaty': cytaty, 'atlas': atlas, 'obraz': g('atlas.png'), 'karta': url_for('plants.plant_detail', plant_id=cytaty[0].id)} | tojson }}</script>
-<script src="{{ g('gniazdo.js') }}?v=1" defer></script>
+<dialog id="duzy" aria-label="Powiększony zrzut"><button type="button" class="btn">Zamknij</button><div><img alt=""></div></dialog>
+<script type="application/json" id="dane">{{ {'cytaty': cytaty, 'atlas': atlas, 'obraz': g('atlas.png'), 'karta': url_for('plants.plant_detail', plant_id=cytaty[0].id), 'diagram': diagram, 'api': kw_backend, 'ptak': g('ikona_ptak_0.png')} | tojson }}</script>
+<script src="{{ g('gniazdo.js') }}?v=2" defer></script>
+<script src="{{ g('diagram.js') }}?v=2" defer></script>
 </body>
 </html>
