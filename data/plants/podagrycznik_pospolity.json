@@ -12,8 +12,8 @@
   "_siedziba_nowa": true,
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-19",
-    "uporzadkowano": "2026-11-19",
+    "zaktualizowano": "2026-12-27",
+    "uporzadkowano": "2026-12-27",
     "uklad": "deterministyczny",
     "zrodla": [
       {
@@ -31,25 +31,53 @@
         "nr": 2
       },
       {
+        "nazwa": "Wikipedia (es): Aegopodium podagraria",
+        "url": "https://es.wikipedia.org/wiki/Aegopodium_podagraria",
+        "jezyk": "es",
+        "typ": "wikipedia",
+        "nr": 3
+      },
+      {
         "nazwa": "Wikipedia (fr): Égopode podagraire",
         "url": "https://fr.wikipedia.org/wiki/%C3%89gopode_podagraire",
         "jezyk": "fr",
         "typ": "wikipedia",
-        "nr": 3
+        "nr": 4
+      },
+      {
+        "nazwa": "Wikipedia (nl): Zevenblad",
+        "url": "https://nl.wikipedia.org/wiki/Zevenblad",
+        "jezyk": "nl",
+        "typ": "wikipedia",
+        "nr": 5
       },
       {
         "nazwa": "Wikipedia (ru): Сныть обыкновенная",
         "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BD%D1%8B%D1%82%D1%8C_%D0%BE%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F",
         "jezyk": "ru",
         "typ": "wikipedia",
-        "nr": 4
+        "nr": 6
+      },
+      {
+        "nazwa": "Wikipedia (sv): Kirskål",
+        "url": "https://sv.wikipedia.org/wiki/Kirsk%C3%A5l",
+        "jezyk": "sv",
+        "typ": "wikipedia",
+        "nr": 7
       },
       {
         "nazwa": "www.diagram.com.ua",
         "url": "https://www.diagram.com.ua/info/plants/plants498.shtml",
         "jezyk": "ru",
         "typ": "strona",
-        "nr": 5
+        "nr": 8
+      },
+      {
+        "nazwa": "www.diekraeuterjaegerin.at",
+        "url": "https://www.diekraeuterjaegerin.at/post/giersch",
+        "jezyk": "de",
+        "typ": "strona",
+        "nr": 9
       }
     ],
     "sekcje": [
@@ -70,23 +98,53 @@
             ]
           },
           {
+            "tekst": "- Łodyga o przekroju trójkątnym; bruzdowana, nagie, o długości do 20 cm; w miejscu złamania łodyga ma barwę czerwono-brązową - 3 listki - Najwyższy listek jest z kolei podzielony na 3 części (może być nieco bardziej zrośnięty niż na zdjęciu) 3 Liście dwu- lub trójlistkowe są nagie i mają lekko ząbkowane brzegi.",
+            "czesc": null,
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3373"
+            ]
+          },
+          {
             "tekst": "Jej liczne i głęboko sięgające korzenie pozwalają jej przetrwać w warunkach panujących w podszyciu; pachną one jak marchewka.",
             "czesc": "korzeń",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3233"
             ]
           },
           {
+            "tekst": "Kwiaty są małe, białe, mają pięć płatków i wyrastają ponad liśćmi, tworząc płaskie skupiska.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5219"
+            ]
+          },
+          {
             "tekst": "Parasolka wierzchołkowa jest owocująca, a boczne — bezowocowe.",
             "czesc": "kwiaty",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3230"
+            ]
+          },
+          {
+            "tekst": "Małe białe kwiaty (lipiec–sierpień) zgrupowane są w kępki i zapylane są głównie przez muchy i chrząszcze.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s5232"
             ]
           },
           {
@@ -113,17 +171,27 @@
             "tekst": "Zmięte liście pachną podobnie jak seler, marchew czy pietruszka.",
             "czesc": "liście",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3232"
             ]
           },
           {
+            "tekst": "Liście u podstawy łodygi są siedmioramienne (stąd nazwa) i mają trzy listki w górnej części oraz po dwa listki w dolnej części liścia.",
+            "czesc": "liście",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5225"
+            ]
+          },
+          {
             "tekst": "Smak delikatnych liści, łodyg i pąków rdestu przypomina mieszankę pietruszki i marchwi. Kwiaty mają słodszy smak, a owoce — ostrzejszy.",
             "czesc": "liście",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3225"
@@ -165,6 +233,16 @@
             ],
             "fakty": [
               "s2963"
+            ]
+          },
+          {
+            "tekst": "Lubi miejsca zacienione i półcieniste, dlatego często można go spotkać pod drzewami w ogrodach lub w lasach łęgowych.",
+            "czesc": null,
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3372"
             ]
           }
         ]
@@ -229,7 +307,7 @@
             "tekst": "Znaczenie gospodarcze: Snyć pospolita, jako roślina lecznicza, jest stosowana jako środek moczopędny i żółciopędny. Snyć znajduje również zastosowanie w kuchni jako przyprawa, a jej liście można dodawać do sałatek.",
             "czesc": "liście",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s3118"
@@ -244,10 +322,30 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "Roślina ta zawiera 6,7 g białka na 100 g. Ponadto zawiera większe ilości magnezu, żelaza, wapnia, miedzi, manganu i witaminy C.",
+            "czesc": null,
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s5234"
+            ]
+          },
+          {
+            "tekst": "W porównaniu z sałatą głowiastą podagrycznik zawiera aż 15 razy więcej witaminy C i 4 razy więcej niż cytryny, dlatego można go uznać za „lokalny superfood”, który szczególnie wiosną bardzo dobrze wzmacnia nasz układ odpornościowy i pomaga w detoksykacji organizmu.",
+            "czesc": null,
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3375"
+            ]
+          },
+          {
             "tekst": "W nadziemnej części przytuliacza znajdują się witamina C (0,044–0,1 %), karoten (do 0,008 %), substancje białkowe (do 22 %), wapń i kobalt.",
             "czesc": "ziele",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3228"
@@ -261,6 +359,46 @@
         "podsumowanie": null,
         "podsumowanie_zrodla": [],
         "punkty": [
+          {
+            "tekst": "Zmielone liście można stosować do łagodzenia podrażnień skóry po ukąszeniu przez owady.",
+            "czesc": "liście",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5221"
+            ]
+          },
+          {
+            "tekst": "Świeże liście, drobno pokrojone, zmieszane z mielonym mięsem i puree z płatków owsianych, aby ułatwić trawienie.​",
+            "czesc": "liście",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5222"
+            ]
+          },
+          {
+            "tekst": "Suszone lub świeże, starsze liście mogą służyć jako zamiennik pietruszki.",
+            "czesc": "liście",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3378"
+            ]
+          },
+          {
+            "tekst": "Owoce w postaci naparu lub wywaru stosuje się w leczeniu chorób jelit, nerek i pęcherzyka żółciowego.​",
+            "czesc": "owoce",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5220"
+            ]
+          },
           {
             "tekst": "Dawniej leczono zielem dnę moczanową i okładano nim rany, ale już w początkach XIX wieku jego wykorzystanie do celów leczniczych zanikało.",
             "czesc": "ziele",
@@ -279,6 +417,36 @@
             ],
             "fakty": [
               "s2949"
+            ]
+          },
+          {
+            "tekst": "Od wieków jest stosowana jako zioło lecznicze we wszystkich postaciach – surowa, gotowana, suszona – na przykład w leczeniu dny moczanowej, ponieważ główną właściwością tej rośliny jest wspomaganie oczyszczania organizmu z kwasu moczowego.",
+            "czesc": "ziele",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s5235"
+            ]
+          },
+          {
+            "tekst": "Należy do najstarszych gatunków dzikich warzyw i doskonale nadaje się do przygotowania sałatek z dzikich warzyw, jako dziki szpinak, a także do zup warzywnych, zapiekanek, pesto, nadzień do strudli i tym podobnych potraw.",
+            "czesc": "ziele",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3377"
+            ]
+          },
+          {
+            "tekst": "Trzy razy dziennie można pić filiżankę letniej herbaty jako środek wspomagający w przypadku dny moczanowej, rwy kulszowej lub reumatyzmu.",
+            "czesc": "ziele",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3380"
             ]
           }
         ]
@@ -341,17 +509,37 @@
             "tekst": "Nazwa naukowa Aegopodium pochodzi od greckich słów aïx, aïgos, oznaczających „kozę”, oraz podion, czyli „stopę”, co nawiązuje do bocznych listków, które zazwyczaj są podzielone na dwie części, przypominając kopyta kozy.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3231"
             ]
           },
           {
+            "tekst": "Znaleziska archeologiczne wskazują jednak, że uprawiano ją w Szwecji już w przedrzymskiej epoce żelaza (500–1 p.n.e.), na długo przed pojawieniem się zakonnictwa w Skandynawii.",
+            "czesc": null,
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s5230"
+            ]
+          },
+          {
+            "tekst": "Już w średniowieczu stosowano podagrycznik w leczeniu dny moczanowej.",
+            "czesc": null,
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3376"
+            ]
+          },
+          {
             "tekst": "Według niektórych źródeł, czcigodny Serafim z Sarowa przez trzy lata, prowadząc ascetyczny tryb życia, żywił się wyłącznie liśćmi rdestu.",
             "czesc": "liście",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3223"
@@ -361,7 +549,7 @@
             "tekst": "W szczególności w latach Wielkiej Wojny Ojczyźnianej pracownicy moskiewskich placówek gastronomicznych wyjeżdżali wiosną i latem poza miasto, aby zebrać liście rdestu na zimę dla stołówek w stolicy.",
             "czesc": "liście",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3224"
@@ -379,7 +567,7 @@
             "tekst": "Gorczyca pospolita symbolizuje również pokój i harmonię. W niektórych kulturach jej wizerunki są wykorzystywane w sztuce jako symbol pokoju i równowagi.",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s3117"
@@ -397,7 +585,7 @@
             "tekst": "W starożytnych kulturach roślina ta była uważana za świętą, a jej liście wykorzystywano w obrzędach mających chronić przed złymi duchami. W średniowiecznej Europie rdest zwyczajny stosowano jako amulet chroniący przed chorobami i nieszczęściami.",
             "czesc": null,
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s3116"
@@ -412,10 +600,30 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "Hiszpański: pie de cabra, podagraria, yerba de San Gerardo",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5223"
+            ]
+          },
+          {
+            "tekst": "Roślina ta znana jest również pod nazwami: grzebień koguta, smutek ogrodnika i heers.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5224"
+            ]
+          },
+          {
             "tekst": "Rosyjskie nazwy potoczne: snitka, snyd, sned-trawa, borina, borszczówka, dyaglica, jaglyca, ger, gir, khawa, szelest, dedilnica, snit.",
             "czesc": null,
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3222"
@@ -443,7 +651,7 @@
             "tekst": "Podobnie jak wiele roślin z tej samej rodziny (w tym marchew), egopoda wytwarza substancje fotouczulające; osoby uczulone na rośliny z tej rodziny powinny obchodzić się z nią ze szczególną ostrożnością i/lub unikać ekspozycji na słońce po kontakcie z nią lub spożyciu jej na surowo.",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3234"
@@ -453,10 +661,20 @@
             "tekst": "U gatunków trujących łodygi są grubsze, rozgałęzione i wyższe (ponad 1 m), często z purpurowym lub fioletowym odcieniem, a liście znacznie węższe niż u snitki.",
             "czesc": null,
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3229"
+            ]
+          },
+          {
+            "tekst": "Kwiatostany tych trujących roślin można pomylić z podagrycznikiem: pietruszką psia, barszczem olbrzymim lub cykutą.",
+            "czesc": null,
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3379"
             ]
           }
         ]
@@ -471,10 +689,20 @@
             "tekst": "Jeśli wyrwie się ją, pozostawiając system korzeniowy na miejscu, odrośnie. Nawet niewielki fragment korzenia, który został pominięty, może dać początek nowej roślinie. Roślina ta rozmnaża się również przez nasiona. Jedna roślina może wydać setki nasion…",
             "czesc": null,
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3235"
+            ]
+          },
+          {
+            "tekst": "Żywopłot z buku może stanowić naturalną barierę.",
+            "czesc": null,
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5228"
             ]
           }
         ]
@@ -509,7 +737,7 @@
             "tekst": "Plon miodu przy uprawie monokulturowej wynosi do 200 kg/ha. Miód jest jasny, o żółtawo-zielonym kolorze, o dobrym smaku i wysokiej jakości.",
             "czesc": "kwiaty",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3227"
@@ -519,7 +747,7 @@
             "tekst": "Ogonki liściowe można marynować w occie; wykorzystuje się je również do przygotowywania ikry i dodatków.",
             "czesc": "liście",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3226"
@@ -533,7 +761,9 @@
         "s3233"
       ],
       "kwiaty": [
+        "s5219",
         "s3230",
+        "s5232",
         "s3227"
       ],
       "kłącze": [
@@ -543,12 +773,16 @@
       "liście": [
         "s2952",
         "s3232",
+        "s5225",
         "s3225",
         "s2954",
         "s2955",
         "s2956",
         "s2957",
         "s3118",
+        "s5221",
+        "s5222",
+        "s3378",
         "s3223",
         "s3224",
         "s3226"
@@ -556,7 +790,13 @@
       "ziele": [
         "s3228",
         "s2948",
-        "s2949"
+        "s2949",
+        "s5235",
+        "s3377",
+        "s3380"
+      ],
+      "owoce": [
+        "s5220"
       ]
     },
     "fakty": [
@@ -1003,23 +1243,258 @@
           "url": "https://fr.wikipedia.org/wiki/%C3%89gopode_podagraire"
         },
         "cytat": "Si on l'arrache en laissant son système racinaire en place, elle repousse. Un petit morceau de racine oublié peut redonner une nouvelle plante . Cette plante se reproduit également par graines. Un pied peut donner des centaines de graines…"
+      },
+      {
+        "id": "s3372",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Lubi miejsca zacienione i półcieniste, dlatego często można go spotkać pod drzewami w ogrodach lub w lasach łęgowych.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.diekraeuterjaegerin.at",
+          "url": "https://www.diekraeuterjaegerin.at/post/giersch"
+        },
+        "cytat": "Er liebt schattige und halbschattige Plätze und ist deshalb häufig unter Bäumen in Gärten oder auch Auwäldern anzutreffen."
+      },
+      {
+        "id": "s3373",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "- Łodyga o przekroju trójkątnym; bruzdowana, nagie, o długości do 20 cm; w miejscu złamania łodyga ma barwę czerwono-brązową - 3 listki - Najwyższy listek jest z kolei podzielony na 3 części (może być nieco bardziej zrośnięty niż na zdjęciu) 3 Liście dwu- lub trójlistkowe są nagie i mają lekko ząbkowane brzegi.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.diekraeuterjaegerin.at",
+          "url": "https://www.diekraeuterjaegerin.at/post/giersch"
+        },
+        "cytat": "- 3-eckiger Stängel im Querschnitt; gefurcht, unbehaart, bis zu 20 cm lang; Stängel bei Bruchstelle rötlich-bräunlich - 3 Teilblätter - Das oberste Teilblatt ist wiederum in 3 Teile geteilt (kann auch etwas verwachsener sein als am Foto) 3 "
+      },
+      {
+        "id": "s3375",
+        "sekcja": "sklad",
+        "czesc": null,
+        "tekst": "W porównaniu z sałatą głowiastą podagrycznik zawiera aż 15 razy więcej witaminy C i 4 razy więcej niż cytryny, dlatego można go uznać za „lokalny superfood”, który szczególnie wiosną bardzo dobrze wzmacnia nasz układ odpornościowy i pomaga w detoksykacji organizmu.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.diekraeuterjaegerin.at",
+          "url": "https://www.diekraeuterjaegerin.at/post/giersch"
+        },
+        "cytat": "Im Vergleich zu Kopfsalat enthält Giersch sogar 15x mehr Vitamin C und 4x mehr als Zitronen, weshalb er als „heimisches Superfood“ anzusehen ist und unser Immunsystem gerade im Frühjahr sehr gut unterstützen kann und beim Entgiften nützlich"
+      },
+      {
+        "id": "s3376",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Już w średniowieczu stosowano podagrycznik w leczeniu dny moczanowej.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.diekraeuterjaegerin.at",
+          "url": "https://www.diekraeuterjaegerin.at/post/giersch"
+        },
+        "cytat": "Der Giersch wurde bereits im Mittelalter bei Gichtleiden eingesetzt."
+      },
+      {
+        "id": "s3377",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "ziele",
+        "tekst": "Należy do najstarszych gatunków dzikich warzyw i doskonale nadaje się do przygotowania sałatek z dzikich warzyw, jako dziki szpinak, a także do zup warzywnych, zapiekanek, pesto, nadzień do strudli i tym podobnych potraw.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.diekraeuterjaegerin.at",
+          "url": "https://www.diekraeuterjaegerin.at/post/giersch"
+        },
+        "cytat": "Er zählt zu den ältesten Wildgemüsearten und kann wunderbar als Wildsalat, Wildspinat, in Gemüsesuppen, Aufläufen, Pesto, Strudelfüllungen und Co. verwendet werden."
+      },
+      {
+        "id": "s3378",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "liście",
+        "tekst": "Suszone lub świeże, starsze liście mogą służyć jako zamiennik pietruszki.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.diekraeuterjaegerin.at",
+          "url": "https://www.diekraeuterjaegerin.at/post/giersch"
+        },
+        "cytat": "Getrocknete oder frische ältere Blätter sind ein Petersilienersatz."
+      },
+      {
+        "id": "s3379",
+        "sekcja": "bezpieczenstwo",
+        "czesc": null,
+        "tekst": "Kwiatostany tych trujących roślin można pomylić z podagrycznikiem: pietruszką psia, barszczem olbrzymim lub cykutą.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.diekraeuterjaegerin.at",
+          "url": "https://www.diekraeuterjaegerin.at/post/giersch"
+        },
+        "cytat": "Die Doldenblüten dieser giftigen Pflanzen könnte man mit dem Giersch verwechseln: Hundspetersilie, Riesenbärenklau oder Schierling."
+      },
+      {
+        "id": "s3380",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "ziele",
+        "tekst": "Trzy razy dziennie można pić filiżankę letniej herbaty jako środek wspomagający w przypadku dny moczanowej, rwy kulszowej lub reumatyzmu.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.diekraeuterjaegerin.at",
+          "url": "https://www.diekraeuterjaegerin.at/post/giersch"
+        },
+        "cytat": "Dreimal täglich kann eine Tasse lauwarmer Tee bei Gichtleiden, Ischiasbeschwerden oder Rheuma zur Unterstützung getrunken werden."
+      },
+      {
+        "id": "s5219",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Kwiaty są małe, białe, mają pięć płatków i wyrastają ponad liśćmi, tworząc płaskie skupiska.",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Aegopodium podagraria",
+          "url": "https://es.wikipedia.org/wiki/Aegopodium_podagraria"
+        },
+        "cytat": "Las flores son pequeñas, de color blanco, con cinco pétalos y salen por encima de las hojas, en grupos planos."
+      },
+      {
+        "id": "s5220",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "owoce",
+        "tekst": "Owoce w postaci naparu lub wywaru stosuje się w leczeniu chorób jelit, nerek i pęcherzyka żółciowego.​",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Aegopodium podagraria",
+          "url": "https://es.wikipedia.org/wiki/Aegopodium_podagraria"
+        },
+        "cytat": "Los frutos en infusión o cocimiento se usan para enfermedades intestinales, renales o de la vesícula.​"
+      },
+      {
+        "id": "s5221",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "liście",
+        "tekst": "Zmielone liście można stosować do łagodzenia podrażnień skóry po ukąszeniu przez owady.",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Aegopodium podagraria",
+          "url": "https://es.wikipedia.org/wiki/Aegopodium_podagraria"
+        },
+        "cytat": "Las hojas trituradas se pueden emplear para refrescar la piel tras la picadura de insectos."
+      },
+      {
+        "id": "s5222",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "liście",
+        "tekst": "Świeże liście, drobno pokrojone, zmieszane z mielonym mięsem i puree z płatków owsianych, aby ułatwić trawienie.​",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Aegopodium podagraria",
+          "url": "https://es.wikipedia.org/wiki/Aegopodium_podagraria"
+        },
+        "cytat": "Las hojas frescas cortadas finamente con carne picada y puré de avena para facilitar la digestión.​"
+      },
+      {
+        "id": "s5223",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Hiszpański: pie de cabra, podagraria, yerba de San Gerardo",
+        "jezyk": "es",
+        "zrodlo": {
+          "nazwa": "Wikipedia (es): Aegopodium podagraria",
+          "url": "https://es.wikipedia.org/wiki/Aegopodium_podagraria"
+        },
+        "cytat": "Castellano: pie de cabra, podagraria, yerba de San Gerardo"
+      },
+      {
+        "id": "s5224",
+        "sekcja": "nazwy_ludowe",
+        "czesc": null,
+        "tekst": "Roślina ta znana jest również pod nazwami: grzebień koguta, smutek ogrodnika i heers.",
+        "jezyk": "nl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (nl): Zevenblad",
+          "url": "https://nl.wikipedia.org/wiki/Zevenblad"
+        },
+        "cytat": "De plant wordt ook hanenkam, tuinmansverdriet en heers genoemd."
+      },
+      {
+        "id": "s5225",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Liście u podstawy łodygi są siedmioramienne (stąd nazwa) i mają trzy listki w górnej części oraz po dwa listki w dolnej części liścia.",
+        "jezyk": "nl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (nl): Zevenblad",
+          "url": "https://nl.wikipedia.org/wiki/Zevenblad"
+        },
+        "cytat": "De bladeren zijn onder aan de stengel zeventallig (vandaar de naam) en hebben drie blaadjes bovenaan en twee maal twee blaadjes onderaan het blad."
+      },
+      {
+        "id": "s5228",
+        "sekcja": "uprawa",
+        "czesc": null,
+        "tekst": "Żywopłot z buku może stanowić naturalną barierę.",
+        "jezyk": "nl",
+        "zrodlo": {
+          "nazwa": "Wikipedia (nl): Zevenblad",
+          "url": "https://nl.wikipedia.org/wiki/Zevenblad"
+        },
+        "cytat": "Een beukenhaag kan een natuurlijke barrière vormen."
+      },
+      {
+        "id": "s5230",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Znaleziska archeologiczne wskazują jednak, że uprawiano ją w Szwecji już w przedrzymskiej epoce żelaza (500–1 p.n.e.), na długo przed pojawieniem się zakonnictwa w Skandynawii.",
+        "jezyk": "sv",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sv): Kirskål",
+          "url": "https://sv.wikipedia.org/wiki/Kirsk%C3%A5l"
+        },
+        "cytat": "Arkeologiska fynd visar emellertid att den odlades i Sverige redan under förromersk järnålder (500–1 f.Kr.), långt innan klosterväsendet etablerats i Skandinavien."
+      },
+      {
+        "id": "s5232",
+        "sekcja": "opis",
+        "czesc": "kwiaty",
+        "tekst": "Małe białe kwiaty (lipiec–sierpień) zgrupowane są w kępki i zapylane są głównie przez muchy i chrząszcze.",
+        "jezyk": "sv",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sv): Kirskål",
+          "url": "https://sv.wikipedia.org/wiki/Kirsk%C3%A5l"
+        },
+        "cytat": "De små vita blommorna (juli–augusti) sitter samlade i flockar, och pollineras framförallt av flugor och skalbaggar."
+      },
+      {
+        "id": "s5234",
+        "sekcja": "sklad",
+        "czesc": null,
+        "tekst": "Roślina ta zawiera 6,7 g białka na 100 g. Ponadto zawiera większe ilości magnezu, żelaza, wapnia, miedzi, manganu i witaminy C.",
+        "jezyk": "sv",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sv): Kirskål",
+          "url": "https://sv.wikipedia.org/wiki/Kirsk%C3%A5l"
+        },
+        "cytat": "Växten har en proteinhalt av 6,7 g per 100 g. Den har dessutom större halter av magnesium, järn, kalcium, koppar, mangan och vitamin C."
+      },
+      {
+        "id": "s5235",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "ziele",
+        "tekst": "Od wieków jest stosowana jako zioło lecznicze we wszystkich postaciach – surowa, gotowana, suszona – na przykład w leczeniu dny moczanowej, ponieważ główną właściwością tej rośliny jest wspomaganie oczyszczania organizmu z kwasu moczowego.",
+        "jezyk": "sv",
+        "zrodlo": {
+          "nazwa": "Wikipedia (sv): Kirskål",
+          "url": "https://sv.wikipedia.org/wiki/Kirsk%C3%A5l"
+        },
+        "cytat": "Genom tiderna har den använts som en medicinsk ört i alla dess former, rå, tillagad, torkad, till exempel mot gikt, då växtens främsta egenskap är att främja kroppens rensning från urinsyra."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-19",
+    "zaktualizowano": "2026-12-27",
     "pola": {
-      "opis": {
-        "tytul": "Opis - Opis ogólny",
-        "typ": "tekst",
-        "oryginal": "Charakterystyczną cechą gatunkową pozwalającą na rozróżnienie tego gatunku od innych, poza tym podobnych roślin, jest budowa ogonków liściowych.",
+      "identyfikacja.cechy_kluczowe": {
+        "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
+        "typ": "lista",
+        "oryginal": null,
         "tresc": [
-          {
-            "tekst": "Charakterystyczną cechą gatunkową pozwalającą na rozróżnienie tego gatunku od innych, poza tym podobnych roślin, jest budowa ogonków liściowych.",
-            "zrodla": [],
-            "fakty": []
-          },
           {
             "tekst": "Łodygi są wyprostowane, puste w środku i rowkowane.",
             "zrodla": [
@@ -1028,32 +1503,50 @@
             "fakty": [
               "s2961"
             ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "1bc5c9461135dcd3"
-      },
-      "identyfikacja.cechy_kluczowe": {
-        "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
-        "typ": "lista",
-        "oryginal": null,
-        "tresc": [
+          },
+          {
+            "tekst": "- Łodyga o przekroju trójkątnym; bruzdowana, nagie, o długości do 20 cm; w miejscu złamania łodyga ma barwę czerwono-brązową - 3 listki - Najwyższy listek jest z kolei podzielony na 3 części (może być nieco bardziej zrośnięty niż na zdjęciu) 3 Liście dwu- lub trójlistkowe są nagie i mają lekko ząbkowane brzegi.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3373"
+            ]
+          },
           {
             "tekst": "Jej liczne i głęboko sięgające korzenie pozwalają jej przetrwać w warunkach panujących w podszyciu; pachną one jak marchewka.",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3233"
             ]
           },
           {
+            "tekst": "Kwiaty są małe, białe, mają pięć płatków i wyrastają ponad liśćmi, tworząc płaskie skupiska.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5219"
+            ]
+          },
+          {
             "tekst": "Parasolka wierzchołkowa jest owocująca, a boczne — bezowocowe.",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3230"
+            ]
+          },
+          {
+            "tekst": "Małe białe kwiaty (lipiec–sierpień) zgrupowane są w kępki i zapylane są głównie przez muchy i chrząszcze.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s5232"
             ]
           },
           {
@@ -1077,39 +1570,57 @@
           {
             "tekst": "Zmięte liście pachną podobnie jak seler, marchew czy pietruszka.",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3232"
             ]
-          }
-        ],
-        "model": "bez LLM",
-        "wejscie": "0d10305abac51137"
-      },
-      "profil_energetyczny.smak": {
-        "tytul": "Natura i siedlisko - Smak",
-        "typ": "tekst",
-        "oryginal": null,
-        "tresc": [
+          },
           {
-            "tekst": "Smak delikatnych liści, łodyg i pąków rdestu przypomina mieszankę pietruszki i marchwi. Kwiaty mają słodszy smak, a owoce — ostrzejszy.",
+            "tekst": "U gatunków trujących łodygi są grubsze, rozgałęzione i wyższe (ponad 1 m), często z purpurowym lub fioletowym odcieniem, a liście znacznie węższe niż u snitki.",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
-              "s3225"
+              "s3229"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "7639d6fa3899ee22"
+        "wejscie": "274c7fe44c7a51d6"
+      },
+      "czesci_rosliny.liście.opis_botaniczny": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Opis surowca",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Liście u podstawy łodygi są siedmioramienne (stąd nazwa) i mają trzy listki w górnej części oraz po dwa listki w dolnej części liścia.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5225"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "f3e19147c6efe369"
       },
       "zastosowanie.kulinarne": {
         "tytul": "Praktyczne zastosowanie - Kuchnia",
         "typ": "tekst",
         "oryginal": null,
         "tresc": [
+          {
+            "tekst": "Smak delikatnych liści, łodyg i pąków rdestu przypomina mieszankę pietruszki i marchwi. Kwiaty mają słodszy smak, a owoce — ostrzejszy.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3225"
+            ]
+          },
           {
             "tekst": "Delikatne liście można wykorzystywać jako wiosenne warzywo liściaste, podobnie jak szpinak; stosuje się je w ten sposób już od starożytności.",
             "zrodla": [
@@ -1127,10 +1638,132 @@
             "fakty": [
               "s2955"
             ]
+          },
+          {
+            "tekst": "Można jednak zapobiec kwitnieniu, usuwając kwiaty, dzięki czemu roślina pozostaje jadalna, o ile jest stosowana w mniejszych ilościach jako zioło do potraw.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2957"
+            ]
+          },
+          {
+            "tekst": "Znaczenie gospodarcze: Snyć pospolita, jako roślina lecznicza, jest stosowana jako środek moczopędny i żółciopędny. Snyć znajduje również zastosowanie w kuchni jako przyprawa, a jej liście można dodawać do sałatek.",
+            "zrodla": [
+              8
+            ],
+            "fakty": [
+              "s3118"
+            ]
+          },
+          {
+            "tekst": "Roślina ta zawiera 6,7 g białka na 100 g. Ponadto zawiera większe ilości magnezu, żelaza, wapnia, miedzi, manganu i witaminy C.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s5234"
+            ]
+          },
+          {
+            "tekst": "W porównaniu z sałatą głowiastą podagrycznik zawiera aż 15 razy więcej witaminy C i 4 razy więcej niż cytryny, dlatego można go uznać za „lokalny superfood”, który szczególnie wiosną bardzo dobrze wzmacnia nasz układ odpornościowy i pomaga w detoksykacji organizmu.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3375"
+            ]
+          },
+          {
+            "tekst": "Ogonki liściowe można marynować w occie; wykorzystuje się je również do przygotowywania ikry i dodatków.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3226"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "e34e4a0ae3daad90"
+        "wejscie": "3282e9f684de2488"
+      },
+      "opis": {
+        "tytul": "Opis - Opis ogólny",
+        "typ": "tekst",
+        "oryginal": "Charakterystyczną cechą gatunkową pozwalającą na rozróżnienie tego gatunku od innych, poza tym podobnych roślin, jest budowa ogonków liściowych.",
+        "tresc": [
+          {
+            "tekst": "Charakterystyczną cechą gatunkową pozwalającą na rozróżnienie tego gatunku od innych, poza tym podobnych roślin, jest budowa ogonków liściowych.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Rodzimy obszar jego występowania to Europa i zachodnia Azja.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2951"
+            ]
+          },
+          {
+            "tekst": "Aegopodium podagraria występuje powszechnie w strefie umiarkowanej Azji Zachodniej oraz na całym kontynencie europejskim.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2962"
+            ]
+          },
+          {
+            "tekst": "Został wprowadzony w innych krajach, m.in. w Irlandii, Wielkiej Brytanii, Stanach Zjednoczonych, Kanadzie, Australii (w tym na Tasmanii), Nowej Zelandii i Japonii.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2963"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "d8551c9f76ec7770"
+      },
+      "wymagania.stanowisko": {
+        "tytul": "Natura i siedlisko - Stanowisko",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Lubi miejsca zacienione i półcieniste, dlatego często można go spotkać pod drzewami w ogrodach lub w lasach łęgowych.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3372"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "4a6bcdbddc8d7ad6"
+      },
+      "czesci_rosliny.liście.czas_zbioru": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Zbiór",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Jeśli zostanie zebrana po tym terminie, ma ostry smak i działa przeczyszczająco.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2956"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "cd4580000695174c"
       },
       "czesci_rosliny.ziele.skladniki_aktywne": {
         "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Substancje czynne",
@@ -1140,7 +1773,7 @@
           {
             "tekst": "W nadziemnej części przytuliacza znajdują się witamina C (0,044–0,1 %), karoten (do 0,008 %), substancje białkowe (do 22 %), wapń i kobalt.",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3228"
@@ -1149,6 +1782,60 @@
         ],
         "model": "bez LLM",
         "wejscie": "f13506b8fceb3d72"
+      },
+      "czesci_rosliny.liście.wlasciwości": {
+        "tytul": "Surowce i zbiory - Liście (nowa część z sieci): Działanie",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Zmielone liście można stosować do łagodzenia podrażnień skóry po ukąszeniu przez owady.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5221"
+            ]
+          },
+          {
+            "tekst": "Świeże liście, drobno pokrojone, zmieszane z mielonym mięsem i puree z płatków owsianych, aby ułatwić trawienie.​",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5222"
+            ]
+          },
+          {
+            "tekst": "Suszone lub świeże, starsze liście mogą służyć jako zamiennik pietruszki.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3378"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "0fc31495a1640283"
+      },
+      "czesci_rosliny.owoce.wlasciwości": {
+        "tytul": "Surowce i zbiory - Owoce (nowa część z sieci): Działanie",
+        "typ": "tekst",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Owoce w postaci naparu lub wywaru stosuje się w leczeniu chorób jelit, nerek i pęcherzyka żółciowego.​",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s5220"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "b82cef311459aed3"
       },
       "czesci_rosliny.ziele.wlasciwości": {
         "tytul": "Surowce i zbiory - Ziele (nowa część z sieci): Działanie",
@@ -1172,10 +1859,37 @@
             "fakty": [
               "s2949"
             ]
+          },
+          {
+            "tekst": "Od wieków jest stosowana jako zioło lecznicze we wszystkich postaciach – surowa, gotowana, suszona – na przykład w leczeniu dny moczanowej, ponieważ główną właściwością tej rośliny jest wspomaganie oczyszczania organizmu z kwasu moczowego.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s5235"
+            ]
+          },
+          {
+            "tekst": "Należy do najstarszych gatunków dzikich warzyw i doskonale nadaje się do przygotowania sałatek z dzikich warzyw, jako dziki szpinak, a także do zup warzywnych, zapiekanek, pesto, nadzień do strudli i tym podobnych potraw.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3377"
+            ]
+          },
+          {
+            "tekst": "Trzy razy dziennie można pić filiżankę letniej herbaty jako środek wspomagający w przypadku dny moczanowej, rwy kulszowej lub reumatyzmu.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3380"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "de0532dd7c9793f0"
+        "wejscie": "0d11306c9451337b"
       },
       "zastosowanie.rzemieslnicze": {
         "tytul": "Praktyczne zastosowanie - Rzemiosło",
@@ -1230,16 +1944,34 @@
           {
             "tekst": "Nazwa naukowa Aegopodium pochodzi od greckich słów aïx, aïgos, oznaczających „kozę”, oraz podion, czyli „stopę”, co nawiązuje do bocznych listków, które zazwyczaj są podzielone na dwie części, przypominając kopyta kozy.",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3231"
             ]
           },
           {
+            "tekst": "Znaleziska archeologiczne wskazują jednak, że uprawiano ją w Szwecji już w przedrzymskiej epoce żelaza (500–1 p.n.e.), na długo przed pojawieniem się zakonnictwa w Skandynawii.",
+            "zrodla": [
+              7
+            ],
+            "fakty": [
+              "s5230"
+            ]
+          },
+          {
+            "tekst": "Już w średniowieczu stosowano podagrycznik w leczeniu dny moczanowej.",
+            "zrodla": [
+              9
+            ],
+            "fakty": [
+              "s3376"
+            ]
+          },
+          {
             "tekst": "Według niektórych źródeł, czcigodny Serafim z Sarowa przez trzy lata, prowadząc ascetyczny tryb życia, żywił się wyłącznie liśćmi rdestu.",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3223"
@@ -1248,7 +1980,7 @@
           {
             "tekst": "W szczególności w latach Wielkiej Wojny Ojczyźnianej pracownicy moskiewskich placówek gastronomicznych wyjeżdżali wiosną i latem poza miasto, aby zebrać liście rdestu na zimę dla stołówek w stolicy.",
             "zrodla": [
-              4
+              6
             ],
             "fakty": [
               "s3224"
@@ -1257,28 +1989,37 @@
           {
             "tekst": "Gorczyca pospolita symbolizuje również pokój i harmonię. W niektórych kulturach jej wizerunki są wykorzystywane w sztuce jako symbol pokoju i równowagi.",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s3117"
             ]
           },
           {
-            "tekst": "Rosyjskie nazwy potoczne: snitka, snyd, sned-trawa, borina, borszczówka, dyaglica, jaglyca, ger, gir, khawa, szelest, dedilnica, snit.",
+            "tekst": "Hiszpański: pie de cabra, podagraria, yerba de San Gerardo",
             "zrodla": [
-              4
+              3
             ],
             "fakty": [
-              "s3222"
+              "s5223"
             ]
           },
           {
-            "tekst": "Odmiana o barwnym ulistnieniu jest uprawiana jako roślina ozdobna.",
+            "tekst": "Roślina ta znana jest również pod nazwami: grzebień koguta, smutek ogrodnika i heers.",
             "zrodla": [
-              2
+              5
             ],
             "fakty": [
-              "s2965"
+              "s5224"
+            ]
+          },
+          {
+            "tekst": "Rosyjskie nazwy potoczne: snitka, snyd, sned-trawa, borina, borszczówka, dyaglica, jaglyca, ger, gir, khawa, szelest, dedilnica, snit.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3222"
             ]
           },
           {
@@ -1289,28 +2030,10 @@
             "fakty": [
               "s2966"
             ]
-          },
-          {
-            "tekst": "Plon miodu przy uprawie monokulturowej wynosi do 200 kg/ha. Miód jest jasny, o żółtawo-zielonym kolorze, o dobrym smaku i wysokiej jakości.",
-            "zrodla": [
-              4
-            ],
-            "fakty": [
-              "s3227"
-            ]
-          },
-          {
-            "tekst": "Ogonki liściowe można marynować w occie; wykorzystuje się je również do przygotowywania ikry i dodatków.",
-            "zrodla": [
-              4
-            ],
-            "fakty": [
-              "s3226"
-            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "6d520a4b31fdbd18"
+        "wejscie": "9a4817c3efd2dce7"
       },
       "ostrzezenia": {
         "tytul": "Bezpieczeństwo i interakcje - Przeciwwskazania",
@@ -1329,24 +2052,24 @@
           {
             "tekst": "Podobnie jak wiele roślin z tej samej rodziny (w tym marchew), egopoda wytwarza substancje fotouczulające; osoby uczulone na rośliny z tej rodziny powinny obchodzić się z nią ze szczególną ostrożnością i/lub unikać ekspozycji na słońce po kontakcie z nią lub spożyciu jej na surowo.",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3234"
             ]
           },
           {
-            "tekst": "U gatunków trujących łodygi są grubsze, rozgałęzione i wyższe (ponad 1 m), często z purpurowym lub fioletowym odcieniem, a liście znacznie węższe niż u snitki.",
+            "tekst": "Kwiatostany tych trujących roślin można pomylić z podagrycznikiem: pietruszką psia, barszczem olbrzymim lub cykutą.",
             "zrodla": [
-              4
+              9
             ],
             "fakty": [
-              "s3229"
+              "s3379"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "cc6cfeccec0dd736"
+        "wejscie": "22c824b52e7f82a6"
       },
       "zastosowanie.ogrodowe": {
         "tytul": "Praktyczne zastosowanie - Ogród",
@@ -1356,15 +2079,51 @@
           {
             "tekst": "Jeśli wyrwie się ją, pozostawiając system korzeniowy na miejscu, odrośnie. Nawet niewielki fragment korzenia, który został pominięty, może dać początek nowej roślinie. Roślina ta rozmnaża się również przez nasiona. Jedna roślina może wydać setki nasion…",
             "zrodla": [
-              3
+              4
             ],
             "fakty": [
               "s3235"
             ]
+          },
+          {
+            "tekst": "Żywopłot z buku może stanowić naturalną barierę.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5228"
+            ]
+          },
+          {
+            "tekst": "Odmiana o barwnym ulistnieniu jest uprawiana jako roślina ozdobna.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2965"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "4c56c24f61b0d53a"
+        "wejscie": "c12d32966c4d7ef7"
+      },
+      "permakultura.funkcje": {
+        "tytul": "Cykl życia i ekosystem - Permakultura - funkcje",
+        "typ": "lista",
+        "oryginal": null,
+        "tresc": [
+          {
+            "tekst": "Plon miodu przy uprawie monokulturowej wynosi do 200 kg/ha. Miód jest jasny, o żółtawo-zielonym kolorze, o dobrym smaku i wysokiej jakości.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3227"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "51864fe290494eeb"
       }
     },
     "uzyte_fakty": [
@@ -1372,17 +2131,23 @@
       "s2948",
       "s2949",
       "s2950",
+      "s2951",
       "s2952",
       "s2954",
       "s2955",
+      "s2956",
+      "s2957",
       "s2958",
       "s2959",
       "s2960",
       "s2961",
+      "s2962",
+      "s2963",
       "s2964",
       "s2965",
       "s2966",
       "s3117",
+      "s3118",
       "s3222",
       "s3223",
       "s3224",
@@ -1396,57 +2161,35 @@
       "s3232",
       "s3233",
       "s3234",
-      "s3235"
+      "s3235",
+      "s3372",
+      "s3373",
+      "s3375",
+      "s3376",
+      "s3377",
+      "s3378",
+      "s3379",
+      "s3380",
+      "s5219",
+      "s5220",
+      "s5221",
+      "s5222",
+      "s5223",
+      "s5224",
+      "s5225",
+      "s5228",
+      "s5230",
+      "s5232",
+      "s5234",
+      "s5235"
     ]
   },
   "rozmieszczenie": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-19",
-    "jak": "reguly",
-    "wejscie": "9363cc8f98952aa3",
+    "zaktualizowano": "2026-12-27",
+    "jak": "llm:groq/openai/gpt-oss-120b",
+    "wejscie": "60865530f7284c22",
     "wstawki": [
-      {
-        "miejsce": "natura/wystepowanie",
-        "rozdzial": "Natura i siedlisko",
-        "tytul": "Występowanie i zasięg",
-        "ikona": "ra-compass",
-        "nowy": true,
-        "punkty": [
-          {
-            "tekst": "Rodzimy obszar jego występowania to Europa i zachodnia Azja.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s2951"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          },
-          {
-            "tekst": "Aegopodium podagraria występuje powszechnie w strefie umiarkowanej Azji Zachodniej oraz na całym kontynencie europejskim.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s2962"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          },
-          {
-            "tekst": "Został wprowadzony w innych krajach, m.in. w Irlandii, Wielkiej Brytanii, Stanach Zjednoczonych, Kanadzie, Australii (w tym na Tasmanii), Nowej Zelandii i Japonii.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s2963"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          }
-        ]
-      },
       {
         "miejsce": "surowce/czesc:kłącze",
         "rozdzial": "Surowce i zbiory",
@@ -1468,57 +2211,6 @@
         ]
       },
       {
-        "miejsce": "surowce/czesc:liście",
-        "rozdzial": "Surowce i zbiory",
-        "tytul": "Liście",
-        "ikona": "ra-potion",
-        "nowy": true,
-        "punkty": [
-          {
-            "tekst": "Jeśli zostanie zebrana po tym terminie, ma ostry smak i działa przeczyszczająco.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s2956"
-            ],
-            "sekcja": "czesci_rosliny",
-            "czesc": "liście"
-          },
-          {
-            "tekst": "Można jednak zapobiec kwitnieniu, usuwając kwiaty, dzięki czemu roślina pozostaje jadalna, o ile jest stosowana w mniejszych ilościach jako zioło do potraw.",
-            "zrodla": [
-              2
-            ],
-            "fakty": [
-              "s2957"
-            ],
-            "sekcja": "czesci_rosliny",
-            "czesc": "liście"
-          }
-        ]
-      },
-      {
-        "miejsce": "zastosowanie/kuchnia",
-        "rozdzial": "Praktyczne zastosowanie",
-        "tytul": "Kuchnia",
-        "ikona": "ra-meat",
-        "nowy": false,
-        "punkty": [
-          {
-            "tekst": "Znaczenie gospodarcze: Snyć pospolita, jako roślina lecznicza, jest stosowana jako środek moczopędny i żółciopędny. Snyć znajduje również zastosowanie w kuchni jako przyprawa, a jej liście można dodawać do sałatek.",
-            "zrodla": [
-              5
-            ],
-            "fakty": [
-              "s3118"
-            ],
-            "sekcja": "czesci_rosliny",
-            "czesc": "liście"
-          }
-        ]
-      },
-      {
         "miejsce": "tajemna/kultura",
         "rozdzial": "Wiedza tajemna",
         "tytul": "Wierzenia i legendy",
@@ -1528,7 +2220,7 @@
           {
             "tekst": "W starożytnych kulturach roślina ta była uważana za świętą, a jej liście wykorzystywano w obrzędach mających chronić przed złymi duchami. W średniowiecznej Europie rdest zwyczajny stosowano jako amulet chroniący przed chorobami i nieszczęściami.",
             "zrodla": [
-              5
+              8
             ],
             "fakty": [
               "s3116"
@@ -1549,7 +2241,7 @@
     "Rycina": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/BGTransp_L_Illustration_Aegopodium_podagraria0_clean_no-description.png/960px-BGTransp_L_Illustration_Aegopodium_podagraria0_clean_no-description.png"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-20",
+    "zaktualizowano": "2026-12-27",
     "w_url": true,
     "zdjecia": [
       {
