@@ -118,7 +118,7 @@
     "Nasiona": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Young_trees_of_Sorbus_aucuparia.jpg/960px-Young_trees_of_Sorbus_aucuparia.jpg"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-20",
+    "zaktualizowano": "2027-01-02",
     "w_url": true,
     "zdjecia": [
       {
@@ -170,8 +170,8 @@
   },
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-20",
-    "uporzadkowano": "2026-11-20",
+    "zaktualizowano": "2027-01-02",
+    "uporzadkowano": "2027-01-02",
     "uklad": "deterministyczny",
     "zrodla": [
       {
@@ -182,18 +182,39 @@
         "nr": 1
       },
       {
+        "nazwa": "de.wikipedia.org",
+        "url": "https://de.wikipedia.org/wiki/Vogelbeere",
+        "jezyk": "de",
+        "typ": "wikipedia",
+        "nr": 2
+      },
+      {
+        "nazwa": "ja.wikipedia.org",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%83%8A%E3%83%8A%E3%82%AB%E3%83%9E%E3%83%89",
+        "jezyk": "ja",
+        "typ": "wikipedia",
+        "nr": 3
+      },
+      {
         "nazwa": "sklepnaturawita.pl",
         "url": "https://sklepnaturawita.pl/en/blog/post/27-czerwone-korale-korale-czerwone-niczym-wino",
         "jezyk": "en",
         "typ": "strona",
-        "nr": 2
+        "nr": 4
       },
       {
         "nazwa": "stronazdrowia.pl",
         "url": "https://stronazdrowia.pl/ten-napoj-to-prawdziwy-cud-jeden-lyk-i-jak-reka-odjal/ar/c14p2-26671387",
         "jezyk": "pl-PL",
         "typ": "strona",
-        "nr": 3
+        "nr": 5
+      },
+      {
+        "nazwa": "www.pharmawiki.ch",
+        "url": "https://www.pharmawiki.ch/wiki/index.php?wiki=Vogelbeeren",
+        "jezyk": "de",
+        "typ": "strona",
+        "nr": 6
       }
     ],
     "sekcje": [
@@ -214,13 +235,61 @@
             ]
           },
           {
-            "tekst": "Jej owoce są aromatyczne, ale też gorzkie. Zawierają szkodliwy kwas parasorbowy (który po wysuszeniu, przegotowaniu lub zamrożeniu owoców zanika), a także alkohol cukrowy zwany sorbitolem oraz garbniki, ale także mnóstwo witaminy C (więcej niż cytryna!) i beta-karotenu.",
-            "czesc": "kwiaty",
+            "tekst": "Jarzębina, osiągająca średnio 15 metrów wysokości, jest drzewem raczej niewielkich rozmiarów. Rosnąc samotnie, bez zacienienia przez konkurujące gatunki drzew i krzewów, może osiągać nawet 25 metrów wysokości. Średnica pnia wynosi do 70 centymetrów, bardzo rzadko więcej. Odrosty z pnia jarzębiny zwykle rosną jako wielopniowe, znacznie mniejsze krzewy.",
+            "czesc": null,
             "zrodla": [
               2
             ],
             "fakty": [
+              "s4932"
+            ]
+          },
+          {
+            "tekst": "Jej owoce są aromatyczne, ale też gorzkie. Zawierają szkodliwy kwas parasorbowy (który po wysuszeniu, przegotowaniu lub zamrożeniu owoców zanika), a także alkohol cukrowy zwany sorbitolem oraz garbniki, ale także mnóstwo witaminy C (więcej niż cytryna!) i beta-karotenu.",
+            "czesc": "kwiaty",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
               "s2908"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "wystepowanie",
+        "tytul": "Występowanie",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Nazwa „speierling” jest myląca, ponieważ jest to potoczna nazwa innego, znacznie rzadszego gatunku z rodzaju Sorbus. Jarzębina występuje na znacznej części terytorium Europy i jako gatunek pionierski charakteryzuje się szerokim spektrum glebowym. Stanowi cenne źródło pożywienia dla owadów, ptaków i ssaków. Jej różnorodne wykorzystanie przez człowieka znajduje odzwierciedlenie w licznych regionalnych nazwach.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4930"
+            ]
+          },
+          {
+            "tekst": "Jarzębina pospolita (ang. rowan, mountain-ash; nazwa naukowa: Sorbus aucuparia) to pochodzący z Europy krzew liściasty należący do rodziny różowatych (Rosaceae) i rodzaju jarzębina (Sorbus). Występuje na rozległym obszarze od środkowej do zachodniej Europy, a jego zasięg sięga nawet koła podbiegunowego.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4703"
+            ]
+          },
+          {
+            "tekst": "Owoce są zjadane przez ptaki, dzięki czemu nasiona są roznoszone.",
+            "czesc": null,
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3333"
             ]
           }
         ]
@@ -245,7 +314,7 @@
             "tekst": "Wystarczy przemrozić umyte i osuszone owoce w zamrażarce przez ok. 24 godziny. Zawierają one wtedy mniej witaminy C, ale mają słodszy i lepszy smak. Następnie należy je wysuszyć w uchylonym piekarniku rozgrzanym do temp. 50-80 st. C.",
             "czesc": "owoce",
             "zrodla": [
-              3
+              5
             ],
             "fakty": [
               "s2910"
@@ -259,6 +328,16 @@
         "podsumowanie": null,
         "podsumowanie_zrodla": [],
         "punkty": [
+          {
+            "tekst": "Owoce jarzębiny zachodniej zawierają kwas sorbinowy, który jest substancją konserwującą. Kwas sorbinowy nie wywiera znaczącego wpływu na organizm ludzki, ale hamuje rozwój pleśni i bakterii. W przemyśle spożywczym syntetyczny kwas sorbinowy i jego pochodne są szeroko stosowane jako środki konserwujące.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4710"
+            ]
+          },
           {
             "tekst": "Zawierają dwukrotnie więcej karotenu niż marchew oraz alkaloid sorbinę, który nadaje im gorzki smak.",
             "czesc": "owoce",
@@ -283,7 +362,7 @@
             "tekst": "Jak informuje znany fitoterapeuta dr Henryk Różański owoce jarzębiny bogate są w flawonoidy (kwercetyna, kaempferol), fitosterole, związki fenolowe, lignany. Zawierają też alkohole cukrowe (sorbitol), sorbozę, metylopentozany, karotenoidy (alfa- i beta-karoten, kryptoksantyna), cukry (sacharoza, glukoza), garbniki, pektyny, a także kwasy organiczne: chinowy, chlorogenowy, izochlorogenowy, neochlorogenowy, kawowy i cynamonowy.",
             "czesc": "owoce",
             "zrodla": [
-              3
+              5
             ],
             "fakty": [
               "s2909"
@@ -310,6 +389,24 @@
         ]
       },
       {
+        "klucz": "barwienie",
+        "tytul": "Barwienie i rzemiosło",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Pień jarzębiny charakteryzuje się smukłym, walcowatym pokrojem. Gałęzie odchodzą od pnia lub są skierowane ukośnie w górę. Gładka, błyszcząca kora młodszych drzew ma barwę od żółtawej do zielonkawo-szarej i wykazuje podłużne, ułożone poprzecznie do kierunku wzrostu lentycel, które zapewniają wymianę gazową z otoczeniem.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4933"
+            ]
+          }
+        ]
+      },
+      {
         "klucz": "kosmetyka",
         "tytul": "Kosmetyka",
         "podsumowanie": null,
@@ -319,7 +416,7 @@
             "tekst": "Napar lub odwar z owoców jarzębiny można także stosować do pielęgnacji twarzy, szczególnie do cery suchej, z przebarwieniami i plamami. Rozjaśnia, nawadnia i uelastycznia skórę. Sprawdzi się także do okładów na oczy, ponieważ zmniejsza worki i cienie pod oczami.",
             "czesc": "owoce",
             "zrodla": [
-              3
+              5
             ],
             "fakty": [
               "s2911"
@@ -352,6 +449,16 @@
             "fakty": [
               "s2907"
             ]
+          },
+          {
+            "tekst": "Nazwa „Eberesche” wywodzi się od słowa „eberboum” z późnośredniowysokoniemieckiego oraz od słowa „Esche” (jesion) i wynika z faktu, że liście tego drzewa przypominają liście jesionu, mimo że między tymi gatunkami drzew nie ma bliższego pokrewieństwa. Pierwsza część nazwy pochodzi z języka galijskiego („eburos” – „cis”), co z kolei wywodzi się z indoeuropejskiego *erebʰ – „ciemnoczerwony, brązowawy”, odnoszącego się do czerwono-brązowego koloru jagód.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4931"
+            ]
           }
         ]
       },
@@ -379,6 +486,34 @@
             ],
             "fakty": [
               "s2905"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "uprawa",
+        "tytul": "Uprawa",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Liście, rozmieszczone naprzemiennie na gałęziach, składają się z ogonka i blaszki liściowej; osiągają długość około 17–20 cm oraz szerokość od 8 do 11 cm. Ogonek liściowy o długości 3–5 centymetrów oraz rowkowana oś liścia mają mniej lub bardziej czerwonawy odcień. Niesparowana, pierzasta blaszka liściowa składa się zazwyczaj z 9 do 19 wąsko-jajowatych, podłużnych lub eliptycznych listków, jaśniejszych od spodu.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4935"
+            ]
+          },
+          {
+            "tekst": "Podobnie jak inne gatunki jarzębiny, jarzębina pospolita jest uprawiana jako drzewo uliczne lub ozdobne w ogrodach, a do tego celu wyselekcjonowano odpowiednie odmiany. Na przykład odmiana Asplenifolia ma liście o głęboko ząbkowanych brzegach. Odmiana Beissneri charakteryzuje się korą i gałęziami w kolorze miedzianopomarańczowym. Odmiana „Fructu Luteo” wydaje żółte owoce.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4708"
             ]
           }
         ]
@@ -556,12 +691,120 @@
           "url": "https://stronazdrowia.pl/ten-napoj-to-prawdziwy-cud-jeden-lyk-i-jak-reka-odjal/ar/c14p2-26671387"
         },
         "cytat": "Napar lub odwar z owoców jarzębiny można także stosować do pielęgnacji twarzy, szczególnie do cery suchej, z przebarwieniami i plamami. Rozjaśnia, nawadnia i uelastycznia skórę. Sprawdzi się także do okładów na oczy, ponieważ zmniejsza work"
+      },
+      {
+        "id": "s3333",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Owoce są zjadane przez ptaki, dzięki czemu nasiona są roznoszone.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "www.pharmawiki.ch",
+          "url": "https://www.pharmawiki.ch/wiki/index.php?wiki=Vogelbeeren"
+        },
+        "cytat": "Die Früchte werden von Vögeln gefressen und so werden die Samen verbreitet."
+      },
+      {
+        "id": "s4703",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Jarzębina pospolita (ang. rowan, mountain-ash; nazwa naukowa: Sorbus aucuparia) to pochodzący z Europy krzew liściasty należący do rodziny różowatych (Rosaceae) i rodzaju jarzębina (Sorbus). Występuje na rozległym obszarze od środkowej do zachodniej Europy, a jego zasięg sięga nawet koła podbiegunowego.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "ja.wikipedia.org",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%83%8A%E3%83%8A%E3%82%AB%E3%83%9E%E3%83%89"
+        },
+        "cytat": "セイヨウナナカマド （西洋七竈、 英名: rowan, mountain-ash、 学名: Sorbus aucuparia ）は バラ科 ナナカマド属 に属する ヨーロッパ 原産の 落葉低木 である。ヨーロッパの中部から西部の広い範囲に分布し、その生育域は北極圏にも達する。"
+      },
+      {
+        "id": "s4708",
+        "sekcja": "uprawa",
+        "czesc": null,
+        "tekst": "Podobnie jak inne gatunki jarzębiny, jarzębina pospolita jest uprawiana jako drzewo uliczne lub ozdobne w ogrodach, a do tego celu wyselekcjonowano odpowiednie odmiany. Na przykład odmiana Asplenifolia ma liście o głęboko ząbkowanych brzegach. Odmiana Beissneri charakteryzuje się korą i gałęziami w kolorze miedzianopomarańczowym. Odmiana „Fructu Luteo” wydaje żółte owoce.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "ja.wikipedia.org",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%83%8A%E3%83%8A%E3%82%AB%E3%83%9E%E3%83%89"
+        },
+        "cytat": "ほかのナナカマド類と同様にセイヨウナナカマドは街路樹や庭の鑑賞樹として栽培されており、栽培 品種 が選定されている。例えばAsplenifoliaは深い鋸歯縁の葉を持つ。Beissneriは樹皮や枝が 銅 のようなオレンジ色である。Fructu Luteoは黄色の実をつける。"
+      },
+      {
+        "id": "s4710",
+        "sekcja": "sklad",
+        "czesc": null,
+        "tekst": "Owoce jarzębiny zachodniej zawierają kwas sorbinowy, który jest substancją konserwującą. Kwas sorbinowy nie wywiera znaczącego wpływu na organizm ludzki, ale hamuje rozwój pleśni i bakterii. W przemyśle spożywczym syntetyczny kwas sorbinowy i jego pochodne są szeroko stosowane jako środki konserwujące.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "ja.wikipedia.org",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%83%8A%E3%83%8A%E3%82%AB%E3%83%9E%E3%83%89"
+        },
+        "cytat": "セイヨウナナカマドの果実には ソルビン酸 という防腐剤成分が含まれている。ソルビン酸は、人体への影響はさほど大きくないが、 カビ や 細菌 の生育を防ぐ作用がある。食品産業界では合成ソルビン酸とその誘導体が防腐剤として広く使われている。"
+      },
+      {
+        "id": "s4930",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Nazwa „speierling” jest myląca, ponieważ jest to potoczna nazwa innego, znacznie rzadszego gatunku z rodzaju Sorbus. Jarzębina występuje na znacznej części terytorium Europy i jako gatunek pionierski charakteryzuje się szerokim spektrum glebowym. Stanowi cenne źródło pożywienia dla owadów, ptaków i ssaków. Jej różnorodne wykorzystanie przez człowieka znajduje odzwierciedlenie w licznych regionalnych nazwach.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Vogelbeere"
+        },
+        "cytat": "Die Bezeichnung als Speierling ist irreführend, da dies der gebräuchliche Name einer anderen, viel selteneren Sorbus -Art ist. Die Vogelbeere ist in weiten Teilen Europas verbreitet und besitzt als Pionierart ein breites Bodenspektrum. Für "
+      },
+      {
+        "id": "s4931",
+        "sekcja": "historia",
+        "czesc": null,
+        "tekst": "Nazwa „Eberesche” wywodzi się od słowa „eberboum” z późnośredniowysokoniemieckiego oraz od słowa „Esche” (jesion) i wynika z faktu, że liście tego drzewa przypominają liście jesionu, mimo że między tymi gatunkami drzew nie ma bliższego pokrewieństwa. Pierwsza część nazwy pochodzi z języka galijskiego („eburos” – „cis”), co z kolei wywodzi się z indoeuropejskiego *erebʰ – „ciemnoczerwony, brązowawy”, odnoszącego się do czerwono-brązowego koloru jagód.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Vogelbeere"
+        },
+        "cytat": "Der Name Eberesche leitet sich vom spätmittelhochdeutschen Wort eberboum und von Esche ab und rührt daher, dass die Blätter jenen der Eschen ähneln, obwohl keine nähere Verwandtschaft zwischen diesen Baumarten besteht. Der erste Bestandteil"
+      },
+      {
+        "id": "s4932",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Jarzębina, osiągająca średnio 15 metrów wysokości, jest drzewem raczej niewielkich rozmiarów. Rosnąc samotnie, bez zacienienia przez konkurujące gatunki drzew i krzewów, może osiągać nawet 25 metrów wysokości. Średnica pnia wynosi do 70 centymetrów, bardzo rzadko więcej. Odrosty z pnia jarzębiny zwykle rosną jako wielopniowe, znacznie mniejsze krzewy.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Vogelbeere"
+        },
+        "cytat": "Mit einer durchschnittlichen Wuchshöhe von 15 Metern ist die Eberesche ein eher kleinwüchsiger Baum. Einzelstehend, ohne Beschattung durch konkurrierende Gehölzarten, kann sie auch Wuchshöhen von bis 25 Metern erreichen. Der Stammdurchmesse"
+      },
+      {
+        "id": "s4933",
+        "sekcja": "barwienie",
+        "czesc": null,
+        "tekst": "Pień jarzębiny charakteryzuje się smukłym, walcowatym pokrojem. Gałęzie odchodzą od pnia lub są skierowane ukośnie w górę. Gładka, błyszcząca kora młodszych drzew ma barwę od żółtawej do zielonkawo-szarej i wykazuje podłużne, ułożone poprzecznie do kierunku wzrostu lentycel, które zapewniają wymianę gazową z otoczeniem.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Vogelbeere"
+        },
+        "cytat": "Der Stamm der Eberesche zeichnet sich durch eine schlanke, walzenförmige Wuchsform aus. Die Äste stehen vom Stamm ab oder sind schräg nach oben gerichtet. Die glatte, glänzende Rinde jüngerer Bäume ist gelblich bis grünlich grau gefärbt und"
+      },
+      {
+        "id": "s4935",
+        "sekcja": "uprawa",
+        "czesc": null,
+        "tekst": "Liście, rozmieszczone naprzemiennie na gałęziach, składają się z ogonka i blaszki liściowej; osiągają długość około 17–20 cm oraz szerokość od 8 do 11 cm. Ogonek liściowy o długości 3–5 centymetrów oraz rowkowana oś liścia mają mniej lub bardziej czerwonawy odcień. Niesparowana, pierzasta blaszka liściowa składa się zazwyczaj z 9 do 19 wąsko-jajowatych, podłużnych lub eliptycznych listków, jaśniejszych od spodu.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Vogelbeere"
+        },
+        "cytat": "Die wechselständig an den Zweigen angeordneten Laubblätter sind in Blattstiel und -spreite gegliedert und sind dabei bis etwa 17–20 cm lang sowie 8 bis 11 cm breit. Der 3–5 Zentimeter lange Blattstiel und die rinnige Rhachis sind mehr oder "
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-20",
+    "zaktualizowano": "2027-01-02",
     "pola": {
       "opis": {
         "tytul": "Opis - Opis ogólny",
@@ -591,10 +834,80 @@
             "fakty": [
               "s2899"
             ]
+          },
+          {
+            "tekst": "Jarzębina pospolita (ang. rowan, mountain-ash; nazwa naukowa: Sorbus aucuparia) to pochodzący z Europy krzew liściasty należący do rodziny różowatych (Rosaceae) i rodzaju jarzębina (Sorbus). Występuje na rozległym obszarze od środkowej do zachodniej Europy, a jego zasięg sięga nawet koła podbiegunowego.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4703"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "689b75c105092271"
+        "wejscie": "4e17d8e6977af690"
+      },
+      "identyfikacja.cechy_kluczowe": {
+        "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
+        "typ": "lista",
+        "oryginal": [
+          "Liście nieparzystopierzaste, złożone z 9-15 lancetowatych, piłkowanych listków.",
+          "Kwiaty białe, zebrane w gęste, płaskie baldachogrona, o charakterystycznym, nieco mdłym zapachu.",
+          "Owoce to kuliste, jaskrawoczerwone lub pomarańczowe jagody (pozorne), zebrane w zwisające kiście.",
+          "Pąki zimowe są duże, ciemne i wyraźnie owłosione (klucz do odróżnienia od jarzębu mącznego)."
+        ],
+        "tresc": [
+          {
+            "tekst": "Liście nieparzystopierzaste, złożone z 9-15 lancetowatych, piłkowanych listków.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kwiaty białe, zebrane w gęste, płaskie baldachogrona, o charakterystycznym, nieco mdłym zapachu.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Owoce to kuliste, jaskrawoczerwone lub pomarańczowe jagody (pozorne), zebrane w zwisające kiście.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Pąki zimowe są duże, ciemne i wyraźnie owłosione (klucz do odróżnienia od jarzębu mącznego).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jarzębina, osiągająca średnio 15 metrów wysokości, jest drzewem raczej niewielkich rozmiarów. Rosnąc samotnie, bez zacienienia przez konkurujące gatunki drzew i krzewów, może osiągać nawet 25 metrów wysokości. Średnica pnia wynosi do 70 centymetrów, bardzo rzadko więcej. Odrosty z pnia jarzębiny zwykle rosną jako wielopniowe, znacznie mniejsze krzewy.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4932"
+            ]
+          },
+          {
+            "tekst": "Pień jarzębiny charakteryzuje się smukłym, walcowatym pokrojem. Gałęzie odchodzą od pnia lub są skierowane ukośnie w górę. Gładka, błyszcząca kora młodszych drzew ma barwę od żółtawej do zielonkawo-szarej i wykazuje podłużne, ułożone poprzecznie do kierunku wzrostu lentycel, które zapewniają wymianę gazową z otoczeniem.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4933"
+            ]
+          },
+          {
+            "tekst": "Liście, rozmieszczone naprzemiennie na gałęziach, składają się z ogonka i blaszki liściowej; osiągają długość około 17–20 cm oraz szerokość od 8 do 11 cm. Ogonek liściowy o długości 3–5 centymetrów oraz rowkowana oś liścia mają mniej lub bardziej czerwonawy odcień. Niesparowana, pierzasta blaszka liściowa składa się zazwyczaj z 9 do 19 wąsko-jajowatych, podłużnych lub eliptycznych listków, jaśniejszych od spodu.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4935"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "6f4a3251c9319eaa"
       },
       "czesci_rosliny.owoce.skladniki_aktywne": {
         "tytul": "Surowce i zbiory - Fructus Sorbi: Substancje czynne",
@@ -641,10 +954,19 @@
           {
             "tekst": "Jej owoce są aromatyczne, ale też gorzkie. Zawierają szkodliwy kwas parasorbowy (który po wysuszeniu, przegotowaniu lub zamrożeniu owoców zanika), a także alkohol cukrowy zwany sorbitolem oraz garbniki, ale także mnóstwo witaminy C (więcej niż cytryna!) i beta-karotenu.",
             "zrodla": [
-              2
+              4
             ],
             "fakty": [
               "s2908"
+            ]
+          },
+          {
+            "tekst": "Owoce jarzębiny zachodniej zawierają kwas sorbinowy, który jest substancją konserwującą. Kwas sorbinowy nie wywiera znaczącego wpływu na organizm ludzki, ale hamuje rozwój pleśni i bakterii. W przemyśle spożywczym syntetyczny kwas sorbinowy i jego pochodne są szeroko stosowane jako środki konserwujące.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4710"
             ]
           },
           {
@@ -668,7 +990,7 @@
           {
             "tekst": "Jak informuje znany fitoterapeuta dr Henryk Różański owoce jarzębiny bogate są w flawonoidy (kwercetyna, kaempferol), fitosterole, związki fenolowe, lignany. Zawierają też alkohole cukrowe (sorbitol), sorbozę, metylopentozany, karotenoidy (alfa- i beta-karoten, kryptoksantyna), cukry (sacharoza, glukoza), garbniki, pektyny, a także kwasy organiczne: chinowy, chlorogenowy, izochlorogenowy, neochlorogenowy, kawowy i cynamonowy.",
             "zrodla": [
-              3
+              5
             ],
             "fakty": [
               "s2909"
@@ -676,7 +998,59 @@
           }
         ],
         "model": "bez LLM",
-        "wejscie": "8c0ff485636dc870"
+        "wejscie": "900e85c0322ba0a8"
+      },
+      "permakultura.funkcje": {
+        "tytul": "Cykl życia i ekosystem - Permakultura - funkcje",
+        "typ": "lista",
+        "oryginal": [
+          "Kluczowy dostawca pokarmu dla ptaków zimujących (tzw. stołówka dla gili).",
+          "Pionier regenerujący uboższe gleby.",
+          "Dostawca biomasy o szybkim tempie rozkładu.",
+          "Wypełniacz w gildiach drzew owocowych (przyciąga zapylacze i ptaki owadożerne)."
+        ],
+        "tresc": [
+          {
+            "tekst": "Kluczowy dostawca pokarmu dla ptaków zimujących (tzw. stołówka dla gili).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Pionier regenerujący uboższe gleby.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Dostawca biomasy o szybkim tempie rozkładu.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Wypełniacz w gildiach drzew owocowych (przyciąga zapylacze i ptaki owadożerne).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Nazwa „speierling” jest myląca, ponieważ jest to potoczna nazwa innego, znacznie rzadszego gatunku z rodzaju Sorbus. Jarzębina występuje na znacznej części terytorium Europy i jako gatunek pionierski charakteryzuje się szerokim spektrum glebowym. Stanowi cenne źródło pożywienia dla owadów, ptaków i ssaków. Jej różnorodne wykorzystanie przez człowieka znajduje odzwierciedlenie w licznych regionalnych nazwach.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4930"
+            ]
+          },
+          {
+            "tekst": "Owoce są zjadane przez ptaki, dzięki czemu nasiona są roznoszone.",
+            "zrodla": [
+              6
+            ],
+            "fakty": [
+              "s3333"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "b27b026e47123dc8"
       },
       "czesci_rosliny.owoce.czas_zbioru": {
         "tytul": "Surowce i zbiory - Fructus Sorbi: Zbiór",
@@ -700,7 +1074,7 @@
           {
             "tekst": "Wystarczy przemrozić umyte i osuszone owoce w zamrażarce przez ok. 24 godziny. Zawierają one wtedy mniej witaminy C, ale mają słodszy i lepszy smak. Następnie należy je wysuszyć w uchylonym piekarniku rozgrzanym do temp. 50-80 st. C.",
             "zrodla": [
-              3
+              5
             ],
             "fakty": [
               "s2910"
@@ -741,7 +1115,7 @@
           {
             "tekst": "Napar lub odwar z owoców jarzębiny można także stosować do pielęgnacji twarzy, szczególnie do cery suchej, z przebarwieniami i plamami. Rozjaśnia, nawadnia i uelastycznia skórę. Sprawdzi się także do okładów na oczy, ponieważ zmniejsza worki i cienie pod oczami.",
             "zrodla": [
-              3
+              5
             ],
             "fakty": [
               "s2911"
@@ -791,6 +1165,34 @@
             ]
           },
           {
+            "tekst": "Nazwa „Eberesche” wywodzi się od słowa „eberboum” z późnośredniowysokoniemieckiego oraz od słowa „Esche” (jesion) i wynika z faktu, że liście tego drzewa przypominają liście jesionu, mimo że między tymi gatunkami drzew nie ma bliższego pokrewieństwa. Pierwsza część nazwy pochodzi z języka galijskiego („eburos” – „cis”), co z kolei wywodzi się z indoeuropejskiego *erebʰ – „ciemnoczerwony, brązowawy”, odnoszącego się do czerwono-brązowego koloru jagód.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4931"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "30481b67a6c8deb1"
+      },
+      "zastosowanie.ogrodowe": {
+        "tytul": "Praktyczne zastosowanie - Ogród",
+        "typ": "tekst",
+        "oryginal": "Roślina pionierska, biocenotyczna (przyciąga mnóstwo ptaków, m.in. jemiołuszki i gile). Świetna do zadrzewień śródpolnych i pasów wiatrochronnych.",
+        "tresc": [
+          {
+            "tekst": "Roślina pionierska, biocenotyczna (przyciąga mnóstwo ptaków, m.in. jemiołuszki i gile).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Świetna do zadrzewień śródpolnych i pasów wiatrochronnych.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
             "tekst": "Jarzębina została introdukowana do Ameryki Północnej jako drzewo ozdobne.",
             "zrodla": [
               1
@@ -798,10 +1200,19 @@
             "fakty": [
               "s2907"
             ]
+          },
+          {
+            "tekst": "Podobnie jak inne gatunki jarzębiny, jarzębina pospolita jest uprawiana jako drzewo uliczne lub ozdobne w ogrodach, a do tego celu wyselekcjonowano odpowiednie odmiany. Na przykład odmiana Asplenifolia ma liście o głęboko ząbkowanych brzegach. Odmiana Beissneri charakteryzuje się korą i gałęziami w kolorze miedzianopomarańczowym. Odmiana „Fructu Luteo” wydaje żółte owoce.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4708"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "58703b1634e6de62"
+        "wejscie": "8601207497dad600"
       },
       "czesci_rosliny.owoce.ostrzezenia": {
         "tytul": "Surowce i zbiory - Fructus Sorbi: Ostrzeżenia",
@@ -849,7 +1260,16 @@
       "s2908",
       "s2909",
       "s2910",
-      "s2911"
+      "s2911",
+      "s3333",
+      "s4703",
+      "s4708",
+      "s4710",
+      "s4930",
+      "s4931",
+      "s4932",
+      "s4933",
+      "s4935"
     ]
   }
 }

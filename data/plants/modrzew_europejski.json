@@ -132,7 +132,7 @@
   },
   "ostrzezenia": "Osoby z astmą oskrzelową powinny zachować ostrożność przy inhalacjach olejkami eterycznymi (ryzyko skurczu oskrzeli). Drewno modrzewiowe pali się bardzo 'strzelając' iskrami – nie nadaje się do otwartych kominków.",
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-07",
+    "zaktualizowano": "2027-01-02",
     "w_url": false,
     "zdjecia": [
       {
@@ -169,8 +169,8 @@
   },
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-07",
-    "uporzadkowano": "2026-11-07",
+    "zaktualizowano": "2027-01-02",
+    "uporzadkowano": "2027-01-02",
     "uklad": "deterministyczny",
     "zrodla": [
       {
@@ -181,18 +181,39 @@
         "nr": 1
       },
       {
+        "nazwa": "de.wikipedia.org",
+        "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_L%C3%A4rche",
+        "jezyk": "de",
+        "typ": "wikipedia",
+        "nr": 2
+      },
+      {
+        "nazwa": "ja.wikipedia.org",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E3%82%AB%E3%83%A9%E3%83%9E%E3%83%84",
+        "jezyk": "ja",
+        "typ": "wikipedia",
+        "nr": 3
+      },
+      {
         "nazwa": "Wikipedia (zh): 欧洲落叶松",
         "url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E8%90%BD%E5%8F%B6%E6%9D%BE",
         "jezyk": "zh",
         "typ": "wikipedia",
-        "nr": 2
+        "nr": 4
+      },
+      {
+        "nazwa": "ogrodolandia.pl",
+        "url": "https://ogrodolandia.pl/drzewa-szybko-rosnace/?srsltid=AY6E961ycIzXNTw_A2rre99mAv6GefX2QCi6g8ErDmLltrNj8MbUHh8H",
+        "jezyk": "pl-PL",
+        "typ": "strona",
+        "nr": 5
       },
       {
         "nazwa": "stronazdrowia.pl",
         "url": "https://stronazdrowia.pl/te-paczki-jedz-za-darmo-i-bez-wyrzutow-sumienia-to-zrodlo-witamin-i-skladnikow-odzywczych-jedz-prosto-z-drzewa-lub-dodaj-do/ar/c14-16232765",
         "jezyk": "pl-PL",
         "typ": "strona",
-        "nr": 3
+        "nr": 6
       }
     ],
     "sekcje": [
@@ -213,6 +234,16 @@
             ]
           },
           {
+            "tekst": "Modrzew europejski (Larix decidua) to gatunek z rodzaju modrzewia, występujący głównie w Alpach i Karpatach w środkowej Europie.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s4691"
+            ]
+          },
+          {
             "tekst": "Igły są jasnozielone, delikatne, niekłujące, na krótkopędach wyrastają pęczkami po 20–40 sztuk, zaś na długopędach pojedynczo, skrętolegle.",
             "czesc": "liście",
             "zrodla": [
@@ -220,6 +251,26 @@
             ],
             "fakty": [
               "s2810"
+            ]
+          },
+          {
+            "tekst": "Modrzew europejski ma bardzo delikatne, miękkie igły, w soczystym kolorze jasnej zieleni.",
+            "czesc": "liście",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5319"
+            ]
+          },
+          {
+            "tekst": "Na młodych pędach pojawiają się także małe, drobne szyszki, które wiosną mają różowy odcień.",
+            "czesc": "owoce",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5320"
             ]
           }
         ]
@@ -241,10 +292,20 @@
             ]
           },
           {
-            "tekst": "Modrzew europejski (Larix decidua) to gatunek z rodzaju modrzewia, występujący głównie w Alpach i Karpatach w środkowej Europie.",
+            "tekst": "Modrzew europejski jest jedynym rodzimym w Europie drzewem iglastym, które zrzuca liście i pozostaje nagie zimą. Aby uniknąć uszkodzeń spowodowanych suszą mrozową w słoneczne zimowe dni, modrzew jesienią zrzuca liście, tak jak ma to zazwyczaj miejsce w przypadku drzew liściastych.",
             "czesc": null,
             "zrodla": [
               2
+            ],
+            "fakty": [
+              "s4958"
+            ]
+          },
+          {
+            "tekst": "Modrzew europejski (Larix decidua) to gatunek z rodzaju modrzewia, występujący głównie w Alpach i Karpatach w środkowej Europie.",
+            "czesc": null,
+            "zrodla": [
+              4
             ],
             "fakty": [
               "s2812"
@@ -272,7 +333,7 @@
             "tekst": "Podobne właściwości lecznicze mają pączki świerkowe, pączki jodłowe i pączki modrzewiowe.",
             "czesc": "pąki",
             "zrodla": [
-              3
+              6
             ],
             "fakty": [
               "s2586"
@@ -323,13 +384,77 @@
             "fakty": [
               "s2811"
             ]
+          },
+          {
+            "tekst": "Jej naturalne obszary występowania to głównie Alpy oraz niektóre obszary w Karpatach. Prawdopodobnie przetrwała ostatnią epokę lodowcową w Karpatach. Ze względów ekonomicznych modrzew europejski od wieków uprawiany jest daleko poza swoim naturalnym zasięgiem, w znacznie cieplejszych regionach, przede wszystkim w średnich pasmach górskich Europy Środkowej.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4955"
+            ]
+          },
+          {
+            "tekst": "Modrzewie europejskie osiągają wiek maksymalnie 600 lat, choć odnotowano również pojedyncze przypadki starszych okazów. W miejscowości Blitzingen w kantonie Valais ścięto drzewo o wysokości 30 metrów z 686 słojami (na wysokości 7 metrów od podstawy pnia), które musiało więc wykiełkować około roku 1280. W dolinie Ultental w Południowym Tyrolu rosną trzy pradawne modrzewie z Ultner, których kiełkowanie miało miejsce prawdopodobnie około roku 1150.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4957"
+            ]
+          },
+          {
+            "tekst": "Pierwsza publikacja dotycząca Larix decidua miała miejsce w 1754 roku i została autorstwa Philipa Millera w „The Gardener's Dictionary”... Abridged..., wydanie czwarte, nr 2. Synonimy Larix decidua Mill. to: Pinus larix L., Abies larix (L.) J.St.-Hil., Picea larix (L.) Peterm.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4959"
+            ]
+          },
+          {
+            "tekst": "W ramach zalesień poza swoim naturalnym zasięgiem występowania modrzew europejski często występuje w drzewostanach mieszanych z bukiem zwyczajnym.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4960"
+            ]
+          },
+          {
+            "tekst": "Jasnozielone, młode i wciąż gęste wierzchołki pędów modrzewia zwyczajnego (Larix decidua) mają jednocześnie kwaśny i cierpki smak (przypominający nieco cytrynę z nutą żywicy) i nadają się zarówno jako kwaśny dodatek do potraw z marchwi, jak i do potraw z twarogiem lub jako dodatek do deserów.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4961"
+            ]
+          },
+          {
+            "tekst": "Miasto Meklemburg w Niemczech słynie z alei z europejskiej modrzewi.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4681"
+            ]
           }
         ]
       }
     ],
     "czesci": {
       "liście": [
-        "s2810"
+        "s2810",
+        "s5319"
+      ],
+      "owoce": [
+        "s5320"
       ],
       "kora": [
         "s2807"
@@ -446,12 +571,132 @@
           "url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E8%90%BD%E5%8F%B6%E6%9D%BE"
         },
         "cytat": "欧洲落叶松（Larix decidua）是落叶松属下的一个物种，主要分布在欧洲中部的阿尔卑斯山脉和喀尔巴阡山脉。"
+      },
+      {
+        "id": "s4681",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Miasto Meklemburg w Niemczech słynie z alei z europejskiej modrzewi.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "ja.wikipedia.org",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E3%82%AB%E3%83%A9%E3%83%9E%E3%83%84"
+        },
+        "cytat": "ドイツの メクレンブルク 市には、ヨーロッパカラマツの並木があり、著名。"
+      },
+      {
+        "id": "s4691",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Modrzew europejski (Larix decidua) to gatunek z rodzaju modrzewia, występujący głównie w Alpach i Karpatach w środkowej Europie.",
+        "jezyk": "zh",
+        "zrodlo": {
+          "nazwa": "zh.wikipedia.org",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E8%90%BD%E5%8F%B6%E6%9D%BE"
+        },
+        "cytat": "欧洲落叶松 （ Larix decidua ）是 落叶松属 下的一个物种，主要分布在 欧洲 中部的 阿尔卑斯山脉 和 喀尔巴阡山脉。"
+      },
+      {
+        "id": "s4955",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Jej naturalne obszary występowania to głównie Alpy oraz niektóre obszary w Karpatach. Prawdopodobnie przetrwała ostatnią epokę lodowcową w Karpatach. Ze względów ekonomicznych modrzew europejski od wieków uprawiany jest daleko poza swoim naturalnym zasięgiem, w znacznie cieplejszych regionach, przede wszystkim w średnich pasmach górskich Europy Środkowej.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_L%C3%A4rche"
+        },
+        "cytat": "Ihre natürlichen Verbreitungsgebiete sind hauptsächlich die Alpen und einige Gebiete in den Karpaten. Sie überdauerte die letzte Eiszeit vermutlich in den Karpaten. Aus wirtschaftlichen Motiven wird die Europäische Lärche seit Jahrhunderten"
+      },
+      {
+        "id": "s4957",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Modrzewie europejskie osiągają wiek maksymalnie 600 lat, choć odnotowano również pojedyncze przypadki starszych okazów. W miejscowości Blitzingen w kantonie Valais ścięto drzewo o wysokości 30 metrów z 686 słojami (na wysokości 7 metrów od podstawy pnia), które musiało więc wykiełkować około roku 1280. W dolinie Ultental w Południowym Tyrolu rosną trzy pradawne modrzewie z Ultner, których kiełkowanie miało miejsce prawdopodobnie około roku 1150.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_L%C3%A4rche"
+        },
+        "cytat": "Europäische Lärchen erreichen ein Alter von maximal 600 Jahren, allerdings wurden vereinzelt auch ältere Exemplare nachgewiesen. In Blitzingen im Wallis wurde ein 30 Meter hoher Baum mit 686 Jahresringen (in 7 Meter Stammhöhe) gefällt, der "
+      },
+      {
+        "id": "s4958",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Modrzew europejski jest jedynym rodzimym w Europie drzewem iglastym, które zrzuca liście i pozostaje nagie zimą. Aby uniknąć uszkodzeń spowodowanych suszą mrozową w słoneczne zimowe dni, modrzew jesienią zrzuca liście, tak jak ma to zazwyczaj miejsce w przypadku drzew liściastych.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_L%C3%A4rche"
+        },
+        "cytat": "Die Europäische Lärche ist der einzige in Europa heimische laubabwerfende, winterkahle Nadelbaum. Um Schädigungen durch Frosttrocknis an sonnigen Wintertagen zu vermeiden, verliert die Lärche im Herbst ihre Blätter, wie es sonst bei laubabw"
+      },
+      {
+        "id": "s4959",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Pierwsza publikacja dotycząca Larix decidua miała miejsce w 1754 roku i została autorstwa Philipa Millera w „The Gardener's Dictionary”... Abridged..., wydanie czwarte, nr 2. Synonimy Larix decidua Mill. to: Pinus larix L., Abies larix (L.) J.St.-Hil., Picea larix (L.) Peterm.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_L%C3%A4rche"
+        },
+        "cytat": "Die Erstveröffentlichung von Larix decidua erfolgte 1754 durch Philip Miller in The Gardener's Dictionary... Abridged..., fourth edition, no. 2. Synonyme für Larix decidua Mill. sind: Pinus larix L., Abies larix (L.) J.St.-Hil., Picea larix"
+      },
+      {
+        "id": "s4960",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "W ramach zalesień poza swoim naturalnym zasięgiem występowania modrzew europejski często występuje w drzewostanach mieszanych z bukiem zwyczajnym.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_L%C3%A4rche"
+        },
+        "cytat": "In Aufforstungen außerhalb ihres natürlichen Verbreitungsgebietes kommt die Europäische Lärche oft in gemischten Beständen mit der Rotbuche vor."
+      },
+      {
+        "id": "s4961",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Jasnozielone, młode i wciąż gęste wierzchołki pędów modrzewia zwyczajnego (Larix decidua) mają jednocześnie kwaśny i cierpki smak (przypominający nieco cytrynę z nutą żywicy) i nadają się zarówno jako kwaśny dodatek do potraw z marchwi, jak i do potraw z twarogiem lub jako dodatek do deserów.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_L%C3%A4rche"
+        },
+        "cytat": "Die hellgrünen, jungen und noch dichten Triebspitzen der Larix decidua schmecken sauer und herb zugleich (etwas wie harzige Zitrone) und eignen sich als säuerliche Ergänzung zu einem Karottengemüse ebenso wie für eine Frischkäse-Zubereitung"
+      },
+      {
+        "id": "s5319",
+        "sekcja": "opis",
+        "czesc": "liście",
+        "tekst": "Modrzew europejski ma bardzo delikatne, miękkie igły, w soczystym kolorze jasnej zieleni.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "ogrodolandia.pl",
+          "url": "https://ogrodolandia.pl/drzewa-szybko-rosnace/?srsltid=AY6E961ycIzXNTw_A2rre99mAv6GefX2QCi6g8ErDmLltrNj8MbUHh8H"
+        },
+        "cytat": "Modrzew europejski ma bardzo delikatne, miękkie igły, w soczystym kolorze jasnej zieleni."
+      },
+      {
+        "id": "s5320",
+        "sekcja": "opis",
+        "czesc": "owoce",
+        "tekst": "Na młodych pędach pojawiają się także małe, drobne szyszki, które wiosną mają różowy odcień.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "ogrodolandia.pl",
+          "url": "https://ogrodolandia.pl/drzewa-szybko-rosnace/?srsltid=AY6E961ycIzXNTw_A2rre99mAv6GefX2QCi6g8ErDmLltrNj8MbUHh8H"
+        },
+        "cytat": "Na młodych pędach pojawiają się także małe, drobne szyszki, które wiosną mają różowy odcień."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-07",
+    "zaktualizowano": "2027-01-02",
     "pola": {
       "opis": {
         "tytul": "Opis - Opis ogólny",
@@ -488,26 +733,17 @@
             ]
           },
           {
-            "tekst": "Pierwotnym miejscem jego występowania były góry środkowej Europy (Alpy, Karpaty), ale został rozpowszechniony na innych terenach w wyniku nasadzeń. W Polsce na naturalnych siedliskach rośnie tylko w Tatrach.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s2805"
-            ]
-          },
-          {
             "tekst": "Modrzew europejski (Larix decidua) to gatunek z rodzaju modrzewia, występujący głównie w Alpach i Karpatach w środkowej Europie.",
             "zrodla": [
-              2
+              4
             ],
             "fakty": [
-              "s2812"
+              "s4691"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "8db8fc68e857f4aa"
+        "wejscie": "1caa09dbe290a86c"
       },
       "identyfikacja.cechy_kluczowe": {
         "tytul": "Rozpoznawanie w terenie - Cechy kluczowe",
@@ -547,10 +783,88 @@
             "fakty": [
               "s2810"
             ]
+          },
+          {
+            "tekst": "Modrzew europejski ma bardzo delikatne, miękkie igły, w soczystym kolorze jasnej zieleni.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5319"
+            ]
+          },
+          {
+            "tekst": "Na młodych pędach pojawiają się także małe, drobne szyszki, które wiosną mają różowy odcień.",
+            "zrodla": [
+              5
+            ],
+            "fakty": [
+              "s5320"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "5262f3173703cf95"
+        "wejscie": "4563c28537b5a34f"
+      },
+      "wymagania.stanowisko": {
+        "tytul": "Natura i siedlisko - Stanowisko",
+        "typ": "tekst",
+        "oryginal": "Wybitnie słoneczne. Modrzew nie znosi cienia – w gęstym lesie szybko traci dolne gałęzie i 'ucieka' do światła.",
+        "tresc": [
+          {
+            "tekst": "Wybitnie słoneczne.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Modrzew nie znosi cienia – w gęstym lesie szybko traci dolne gałęzie i 'ucieka' do światła.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Pierwotnym miejscem jego występowania były góry środkowej Europy (Alpy, Karpaty), ale został rozpowszechniony na innych terenach w wyniku nasadzeń. W Polsce na naturalnych siedliskach rośnie tylko w Tatrach.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s2805"
+            ]
+          },
+          {
+            "tekst": "Modrzew europejski (Larix decidua) to gatunek z rodzaju modrzewia, występujący głównie w Alpach i Karpatach w środkowej Europie.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s2812"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "2d0a56c574fe7018"
+      },
+      "profil_energetyczny.termika": {
+        "tytul": "Natura i siedlisko - Termika",
+        "typ": "tekst",
+        "oryginal": "Gorąca",
+        "tresc": [
+          {
+            "tekst": "Gorąca",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Modrzew europejski jest jedynym rodzimym w Europie drzewem iglastym, które zrzuca liście i pozostaje nagie zimą. Aby uniknąć uszkodzeń spowodowanych suszą mrozową w słoneczne zimowe dni, modrzew jesienią zrzuca liście, tak jak ma to zazwyczaj miejsce w przypadku drzew liściastych.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4958"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "e5d514c91e5cb91d"
       },
       "czesci_rosliny.kora.opis_botaniczny": {
         "tytul": "Surowce i zbiory - Cortex Laricis: Opis surowca",
@@ -632,10 +946,78 @@
             "fakty": [
               "s2811"
             ]
+          },
+          {
+            "tekst": "Jej naturalne obszary występowania to głównie Alpy oraz niektóre obszary w Karpatach. Prawdopodobnie przetrwała ostatnią epokę lodowcową w Karpatach. Ze względów ekonomicznych modrzew europejski od wieków uprawiany jest daleko poza swoim naturalnym zasięgiem, w znacznie cieplejszych regionach, przede wszystkim w średnich pasmach górskich Europy Środkowej.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4955"
+            ]
+          },
+          {
+            "tekst": "Modrzewie europejskie osiągają wiek maksymalnie 600 lat, choć odnotowano również pojedyncze przypadki starszych okazów. W miejscowości Blitzingen w kantonie Valais ścięto drzewo o wysokości 30 metrów z 686 słojami (na wysokości 7 metrów od podstawy pnia), które musiało więc wykiełkować około roku 1280. W dolinie Ultental w Południowym Tyrolu rosną trzy pradawne modrzewie z Ultner, których kiełkowanie miało miejsce prawdopodobnie około roku 1150.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4957"
+            ]
+          },
+          {
+            "tekst": "Pierwsza publikacja dotycząca Larix decidua miała miejsce w 1754 roku i została autorstwa Philipa Millera w „The Gardener's Dictionary”... Abridged..., wydanie czwarte, nr 2. Synonimy Larix decidua Mill. to: Pinus larix L., Abies larix (L.) J.St.-Hil., Picea larix (L.) Peterm.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4959"
+            ]
+          },
+          {
+            "tekst": "W ramach zalesień poza swoim naturalnym zasięgiem występowania modrzew europejski często występuje w drzewostanach mieszanych z bukiem zwyczajnym.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4960"
+            ]
+          },
+          {
+            "tekst": "Miasto Meklemburg w Niemczech słynie z alei z europejskiej modrzewi.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4681"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "faf05844f2d4b3be"
+        "wejscie": "b9692ddaf86e2355"
+      },
+      "profil_energetyczny.smak": {
+        "tytul": "Natura i siedlisko - Smak",
+        "typ": "tekst",
+        "oryginal": "Żywiczny, ostry, gorzki",
+        "tresc": [
+          {
+            "tekst": "Żywiczny, ostry, gorzki",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jasnozielone, młode i wciąż gęste wierzchołki pędów modrzewia zwyczajnego (Larix decidua) mają jednocześnie kwaśny i cierpki smak (przypominający nieco cytrynę z nutą żywicy) i nadają się zarówno jako kwaśny dodatek do potraw z marchwi, jak i do potraw z twarogiem lub jako dodatek do deserów.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s4961"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "60fa3011b2e9f771"
       }
     },
     "uzyte_fakty": [
@@ -646,14 +1028,24 @@
       "s2809",
       "s2810",
       "s2811",
-      "s2812"
+      "s2812",
+      "s4681",
+      "s4691",
+      "s4955",
+      "s4957",
+      "s4958",
+      "s4959",
+      "s4960",
+      "s4961",
+      "s5319",
+      "s5320"
     ]
   },
   "rozmieszczenie": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-07",
-    "jak": "llm:groq/qwen/qwen3.8-27b",
-    "wejscie": "ae92782d124f266f",
+    "zaktualizowano": "2027-01-02",
+    "jak": "llm:groq/openai/gpt-oss-20b",
+    "wejscie": "78f92e6733e7e8a2",
     "wstawki": [
       {
         "miejsce": "surowce/czesc:pąki",
@@ -665,7 +1057,7 @@
           {
             "tekst": "Podobne właściwości lecznicze mają pączki świerkowe, pączki jodłowe i pączki modrzewiowe.",
             "zrodla": [
-              3
+              6
             ],
             "fakty": [
               "s2586"

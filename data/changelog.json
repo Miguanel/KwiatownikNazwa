@@ -3,31 +3,88 @@
  "opis": "Kronika Siedziby Kwiatownika - pisze ja agent wdrozen (Siedziba).",
  "wpisy": [
   {
-   "data": "2027-01-02T09:43:26+01:00",
-   "tytul": "Nowa wiedza o 1 roślinie",
-   "opis": "Siedziba zebrała 20 sprawdzonych informacji (źródła: niemieckie, hiszpańskie, nl, sv).",
+   "data": "2027-01-02T10:07:22+01:00",
+   "tytul": "Nowa wiedza o 6 roślinach",
+   "opis": "Siedziba zebrała 104 sprawdzone informacje (źródła: czeskie, niemieckie, hiszpańskie, francuskie, włoskie). 1 informacja z sieci trafiła do właściwych rozdziałów i podrozdziałów stron roślin.",
    "liczby": {
-    "informacje": 20,
+    "informacje": 104,
     "przepisy": 0,
-    "rosliny": 1,
+    "rosliny": 6,
     "nowe_rosliny": 0,
     "zdjecia": 0,
-    "rozmieszczone": 0
+    "rozmieszczone": 1
    },
    "rosliny": [
     {
      "id": "podagrycznik_pospolity",
      "nazwa": "Podagrycznik pospolity",
-     "nowe": 20,
+     "nowe": 29,
      "jezyki": [
       "de",
       "es",
+      "lv",
       "nl",
+      "pt",
       "sv"
+     ]
+    },
+    {
+     "id": "jasnota_biala",
+     "nazwa": "Jasnota biała",
+     "nowe": 26,
+     "jezyki": [
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ru",
+      "uk"
+     ]
+    },
+    {
+     "id": "mlecz_polny",
+     "nazwa": "Mlecz polny",
+     "nowe": 16,
+     "jezyki": [
+      "zh"
+     ]
+    },
+    {
+     "id": "kalina_koralowa",
+     "nazwa": "Kalina koralowa",
+     "nowe": 14,
+     "jezyki": [
+      "de",
+      "ja"
+     ]
+    },
+    {
+     "id": "modrzew_europejski",
+     "nazwa": "Modrzew europejski",
+     "nowe": 10,
+     "jezyki": [
+      "de",
+      "ja"
+     ]
+    },
+    {
+     "id": "jarzab_pospolity",
+     "nazwa": "Jarząb pospolity (Jarzębina)",
+     "nowe": 9,
+     "jezyki": [
+      "de",
+      "ja"
      ]
     }
    ],
-   "przepisy": []
+   "przepisy": [],
+   "aktualizacje": 2,
+   "godziny": [
+    "09:43",
+    "10:07"
+   ]
   },
   {
    "data": "2026-11-21T07:41:34+01:00",

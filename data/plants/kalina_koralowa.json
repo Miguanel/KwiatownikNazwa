@@ -140,7 +140,7 @@
     "Nasiona": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Viburnum_opulus_kz18.jpg/960px-Viburnum_opulus_kz18.jpg"
   },
   "zdjecia_wiki": {
-    "zaktualizowano": "2026-11-06",
+    "zaktualizowano": "2027-01-02",
     "w_url": true,
     "zdjecia": [
       {
@@ -192,16 +192,37 @@
   },
   "wiedza": {
     "wersja": 2,
-    "zaktualizowano": "2026-11-05",
-    "uporzadkowano": "2026-11-05",
+    "zaktualizowano": "2027-01-02",
+    "uporzadkowano": "2027-01-02",
     "uklad": "deterministyczny",
     "zrodla": [
+      {
+        "nazwa": "de.wikipedia.org",
+        "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Schneeball",
+        "jezyk": "de",
+        "typ": "wikipedia",
+        "nr": 1
+      },
       {
         "nazwa": "Wikipedia (en): Viburnum opulus",
         "url": "https://en.wikipedia.org/wiki/Viburnum_opulus",
         "jezyk": "en",
         "typ": "wikipedia",
-        "nr": 1
+        "nr": 2
+      },
+      {
+        "nazwa": "ja.wikipedia.org",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%82%AB%E3%83%B3%E3%83%9C%E3%82%AF",
+        "jezyk": "ja",
+        "typ": "wikipedia",
+        "nr": 3
+      },
+      {
+        "nazwa": "srebrni.pl",
+        "url": "https://srebrni.pl/2026/10/22/kalina-krzew-ktory-stal-sie-dziewczyna-symbolika-kaliny-w-kulturze-ludowej/",
+        "jezyk": "pl-PL",
+        "typ": "strona",
+        "nr": 4
       }
     ],
     "sekcje": [
@@ -212,10 +233,20 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
+            "tekst": "Kalina zachodnia (Viburnum opulus) to liściasty krzew z rodziny kalinowatych (Viburnaceae), należący do rodzaju kalina (Viburnum). Znana jest również pod nazwą kalina zachodnia (gatunek zachodni). Występuje powszechnie w Europie i jest uprawiany jako drzewo ogrodowe ze względu na walory dekoracyjne kwiatów i owoców, a ponadto na Ukrainie i w Rosji ma duże znaczenie kulturowe.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4639"
+            ]
+          },
+          {
             "tekst": "Kwiaty hermafrodytyczne są białe i zebrane w baldachy o średnicy 4–11 cm (2–4 cali) na szczytach łodyg.",
             "czesc": "kwiaty",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2892"
@@ -225,7 +256,7 @@
             "tekst": "Liście są naprzeciwległe, trójpłatowe, o długości i szerokości 5–10 cm (2–4 cali), z zaokrągloną podstawą i grubo ząbkowanymi brzegami; na pierwszy rzut oka przypominają liście niektórych klonów, od których najłatwiej je odróżnić po nieco pomarszczonej powierzchni z wyraźnie zaznaczonymi żyłkami.",
             "czesc": "liście",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2891"
@@ -235,7 +266,7 @@
             "tekst": "Owocem jest kulista, jaskrawoczerwona pestkowa o średnicy 7–10 mm (1⁄4–3⁄8 cala), zawierająca jedno nasiono.",
             "czesc": "owoce",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2893"
@@ -250,13 +281,61 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Viburnum opulus var. opulus pochodzi z Europy, północnej Afryki i Azji Środkowej.",
+            "tekst": "Kalina zwyczajna (Viburnum opulus L. subsp. opulus) występuje w całej Europie oraz w zachodniej i północnej Azji. Jako neofit gatunek ten występuje również w niektórych częściach Ameryki Północnej.",
             "czesc": null,
             "zrodla": [
               1
             ],
             "fakty": [
+              "s5085"
+            ]
+          },
+          {
+            "tekst": "Viburnum opulus jest jednym z około pięciu do sześciu gatunków należących do sekcji Opulus, występującej w obrębie strefy okołobiegunowej, w obrębie rodzaju Viburnum.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5088"
+            ]
+          },
+          {
+            "tekst": "Viburnum opulus var. opulus pochodzi z Europy, północnej Afryki i Azji Środkowej.",
+            "czesc": null,
+            "zrodla": [
+              2
+            ],
+            "fakty": [
               "s2895"
+            ]
+          },
+          {
+            "tekst": "W języku angielskim nazywa się go „cranberry bush”, jednak ze względu na występowanie na kontynencie północnoamerykańskim blisko spokrewnionego gatunku – kaliny amerykańskiej (wersja angielska) (Viburnum trilobum) – w Stanach Zjednoczonych ten konkretny gatunek nazywany jest również „European cranberry bush”.",
+            "czesc": null,
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4641"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "czesci_rosliny",
+        "tytul": "Części rośliny i surowce",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Tradycyjnie wykorzystywano je po obróbce, m.in. przemrożeniu lub podgrzaniu, które zmniejszają ich charakterystyczną gorycz.",
+            "czesc": "owoce",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5277"
             ]
           }
         ]
@@ -271,7 +350,7 @@
             "tekst": "Owoce zawierają średnio 88,0% wody, a ich masa sucha składa się w 17,3% z węglowodanów i w 1,3% z lipidów.",
             "czesc": "owoce",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2894"
@@ -289,17 +368,27 @@
             "tekst": "Termin „kora przeciwskurczowa” nawiązuje do stosowania tej kory w medycynie tradycyjnej w leczeniu skurczów, jednak nie ma naukowych dowodów potwierdzających jej skuteczność w tym ani w żadnym innym zastosowaniu.",
             "czesc": "kora",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2890"
             ]
           },
           {
+            "tekst": "W tradycyjnym ziołolecznictwie korę kaliny stosowano m.in. przy bolesnych skurczach macicy, nietypowych krwawieniach z dróg rodnych oraz w sytuacjach związanych z ryzykiem poronienia.",
+            "czesc": "kora",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5276"
+            ]
+          },
+          {
             "tekst": "Owoc ten nadaje się do spożycia w niewielkich ilościach, ma bardzo gorzki smak; można z niego przygotować dżem.",
             "czesc": "owoce",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2887"
@@ -309,7 +398,7 @@
             "tekst": "Jest jednak lekko toksyczny i spożyty w dużych ilościach może wywołać wymioty lub biegunkę.",
             "czesc": "owoce",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2888"
@@ -319,10 +408,58 @@
             "tekst": "Dojrzały owoc jest często ignorowany przez ptaki i unikany przez ludzi ze względu na nieprzyjemny zapach, który wydziela się po jego zgnieceniu, a który niektórzy opisują jako „zapach starych skarpet” lub „mocz i wymioty”.",
             "czesc": "owoce",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2889"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "kultura",
+        "tytul": "Wierzenia i tradycje",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Gałązki wykorzystywano między innymi do dekorowania wianków, korowajów i rózg weselnych. W niektórych regionach kalina z owocami trafiała także do bukietów święconych podczas Święta Matki Boskiej Zielnej – 15 sierpnia.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5272"
+            ]
+          },
+          {
+            "tekst": "Na Podlasiu odnotowano zwyczaj sadzenia kaliny na grobach młodych ludzi, szczególnie dziewcząt i kawalerów. Krzew miał symbolizować czystość, młodość i smutek po przedwczesnej śmierci.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5273"
+            ]
+          },
+          {
+            "tekst": "Takie nagrobne kaliny traktowano jako szczególne – ich złamanie lub wykopanie uznawano za czyn niedopuszczalny. Istniało również przekonanie, że dziewczyna, która umarła przed ślubem, może przemienić się w kalinę.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5274"
+            ]
+          },
+          {
+            "tekst": "W folklorze wschodniosłowiańskim, zwłaszcza w tradycji pieśniowej, pojawia się jeszcze jeden niezwykle interesujący motyw – kalinowy most. W pieśniach ludowych most z kaliny mógł symbolizować przejście przez granicę między światami, początkowo przede wszystkim między światem żywych i zmarłych.",
+            "czesc": null,
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5275"
             ]
           }
         ]
@@ -337,7 +474,7 @@
             "tekst": "Potoczna nazwa „guelder rose” nawiązuje do holenderskiej prowincji Gelderland, skąd rzekomo pochodzi popularna odmiana tej rośliny, znana jako „drzewo śnieżne”.",
             "czesc": null,
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2885"
@@ -347,7 +484,7 @@
             "tekst": "Inne popularne nazwy to: bez wodny, kora skurczowa, drzewo śnieżne, śnieżka pospolita oraz europejski krzew żurawinowy, choć roślina ta nie jest blisko spokrewniona z żurawiną.",
             "czesc": null,
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2886"
@@ -362,10 +499,30 @@
         "podsumowanie_zrodla": [],
         "punkty": [
           {
-            "tekst": "Viburnum opulus uprawia się jako roślinę ozdobną ze względu na kwiaty i jagody; najlepiej rośnie na glebach wilgotnych, umiarkowanie zasadowych, choć dobrze znosi większość rodzajów gleb.",
+            "tekst": "Liczba chromosomów podstawowa wynosi x = 9; występuje diploidia, 2n = 18. Dotyczy to również podgatunków Viburnum opulus subsp. calvescens i Viburnum opulus subsp. trilobum, a także odmiany „Roseum”.",
             "czesc": null,
             "zrodla": [
               1
+            ],
+            "fakty": [
+              "s5084"
+            ]
+          },
+          {
+            "tekst": "Viburnum opulus L. subsp. opulus występuje w Europie Środkowej od równin aż po Alpy, na wysokości około 1000 metrów. W Alpach Allgäu gatunek ten osiąga wysokość do 1100 metrów. Kalina pospolita występuje przede wszystkim w wilgotnych zaroślach, na brzegach strumieni, rzek i jezior, a także na skrajach lasów.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5086"
+            ]
+          },
+          {
+            "tekst": "Viburnum opulus uprawia się jako roślinę ozdobną ze względu na kwiaty i jagody; najlepiej rośnie na glebach wilgotnych, umiarkowanie zasadowych, choć dobrze znosi większość rodzajów gleb.",
+            "czesc": null,
+            "zrodla": [
+              2
             ],
             "fakty": [
               "s2896"
@@ -375,10 +532,38 @@
             "tekst": "Odmiany „Notcutt’s Variety”, „Roseum” oraz „Xanthocarpum” o żółtych owocach otrzymały nagrodę Garden Merit przyznawaną przez Królewskie Towarzystwo Ogrodnicze.",
             "czesc": null,
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2897"
+            ]
+          }
+        ]
+      },
+      {
+        "klucz": "ciekawostki",
+        "tytul": "Ciekawostki",
+        "podsumowanie": null,
+        "podsumowanie_zrodla": [],
+        "punkty": [
+          {
+            "tekst": "Pierwszy opis gatunku Viburnum opulus został opublikowany w 1753 roku przez Karola Linneusza w dziele „Species Plantarum”, tom 1, str. 268. Synonimy gatunku Viburnum opulus L. to: Opulus vulgaris Borkh. in Roem. nom. illeg., Opulus lobatofolia Gilib. nom. invalid., Viburnum lobatum Lam. nom. illeg., Viburnum glandulosum Salisb. nom. illeg., Opulus palustris Gray nom. illeg., Opulus glandulosus Moench.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5087"
+            ]
+          },
+          {
+            "tekst": "W obrębie gatunku Viburnum opulus występują dwa lub trzy podgatunki. Niektórzy autorzy uznają je również za odrębne gatunki.",
+            "czesc": null,
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5089"
             ]
           }
         ]
@@ -393,13 +578,15 @@
       ],
       "owoce": [
         "s2893",
+        "s5277",
         "s2894",
         "s2887",
         "s2888",
         "s2889"
       ],
       "kora": [
-        "s2890"
+        "s2890",
+        "s5276"
       ]
     },
     "fakty": [
@@ -558,13 +745,237 @@
           "url": "https://en.wikipedia.org/wiki/Viburnum_opulus"
         },
         "cytat": "The cultivars 'Notcutt's Variety', 'Roseum' and the yellow-fruited 'Xanthocarpum' have gained the Royal Horticultural Society's Award of Garden Merit."
+      },
+      {
+        "id": "s4639",
+        "sekcja": "opis",
+        "czesc": null,
+        "tekst": "Kalina zachodnia (Viburnum opulus) to liściasty krzew z rodziny kalinowatych (Viburnaceae), należący do rodzaju kalina (Viburnum). Znana jest również pod nazwą kalina zachodnia (gatunek zachodni). Występuje powszechnie w Europie i jest uprawiany jako drzewo ogrodowe ze względu na walory dekoracyjne kwiatów i owoców, a ponadto na Ukrainie i w Rosji ma duże znaczenie kulturowe.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "ja.wikipedia.org",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%82%AB%E3%83%B3%E3%83%9C%E3%82%AF"
+        },
+        "cytat": "セイヨウカンボク （西洋肝木、学名: Viburnum opulus ） は、 ガマズミ科 ガマズミ属 の 落葉 低木。別名 ヨウシュカンボク （洋種肝木）。ヨーロッパに広く分布し、花や実を観賞するために庭木として栽培されるほか、 ウクライナ や ロシア では文化的にも重要な樹木である。"
+      },
+      {
+        "id": "s4641",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "W języku angielskim nazywa się go „cranberry bush”, jednak ze względu na występowanie na kontynencie północnoamerykańskim blisko spokrewnionego gatunku – kaliny amerykańskiej (wersja angielska) (Viburnum trilobum) – w Stanach Zjednoczonych ten konkretny gatunek nazywany jest również „European cranberry bush”.",
+        "jezyk": "ja",
+        "zrodlo": {
+          "nazwa": "ja.wikipedia.org",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%82%AB%E3%83%B3%E3%83%9C%E3%82%AF"
+        },
+        "cytat": "英語 ではcranberry bushと呼ぶが、 北アメリカ大陸 には近縁種の アメリカカンボク （ 英語版 ） （ Viburnum trilobum ）が分布するため、 アメリカ合衆国 では特に本種を指してEuropean cranberry bushとも呼ぶ。"
+      },
+      {
+        "id": "s5084",
+        "sekcja": "uprawa",
+        "czesc": null,
+        "tekst": "Liczba chromosomów podstawowa wynosi x = 9; występuje diploidia, 2n = 18. Dotyczy to również podgatunków Viburnum opulus subsp. calvescens i Viburnum opulus subsp. trilobum, a także odmiany „Roseum”.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Schneeball"
+        },
+        "cytat": "Die Chromosomengrundzahl beträgt x = 9; es liegt Diploidie vor, 2n = 18. Dies gilt auch für die Unterarten Viburnum opulus subsp. calvescens und Viburnum opulus subsp. trilobum sowie für die Sorte „Roseum“."
+      },
+      {
+        "id": "s5085",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Kalina zwyczajna (Viburnum opulus L. subsp. opulus) występuje w całej Europie oraz w zachodniej i północnej Azji. Jako neofit gatunek ten występuje również w niektórych częściach Ameryki Północnej.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Schneeball"
+        },
+        "cytat": "Der Gewöhnliche Schneeball ( Viburnum opulus L. subsp. opulus) ist in ganz Europa, West- und Nordasien verbreitet. Als Neophyt kommt Viburnum opulus subsp. opulus auch in Teilen Nordamerikas vor."
+      },
+      {
+        "id": "s5086",
+        "sekcja": "uprawa",
+        "czesc": null,
+        "tekst": "Viburnum opulus L. subsp. opulus występuje w Europie Środkowej od równin aż po Alpy, na wysokości około 1000 metrów. W Alpach Allgäu gatunek ten osiąga wysokość do 1100 metrów. Kalina pospolita występuje przede wszystkim w wilgotnych zaroślach, na brzegach strumieni, rzek i jezior, a także na skrajach lasów.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Schneeball"
+        },
+        "cytat": "Viburnum opulus L. subsp. opulus ist in Mitteleuropa von den Ebenen bis in den Alpen in Höhenlagen von etwa 1000 Metern zu finden. In den Allgäuer Alpen steigt diese Sippe bis zu einer Höhenlage von 1100 Metern auf. Der Gewöhnliche Schneeba"
+      },
+      {
+        "id": "s5087",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "Pierwszy opis gatunku Viburnum opulus został opublikowany w 1753 roku przez Karola Linneusza w dziele „Species Plantarum”, tom 1, str. 268. Synonimy gatunku Viburnum opulus L. to: Opulus vulgaris Borkh. in Roem. nom. illeg., Opulus lobatofolia Gilib. nom. invalid., Viburnum lobatum Lam. nom. illeg., Viburnum glandulosum Salisb. nom. illeg., Opulus palustris Gray nom. illeg., Opulus glandulosus Moench.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Schneeball"
+        },
+        "cytat": "Die Erstbeschreibung von Viburnum opulus erfolgte 1753 durch Carl von Linné in Species Plantarum, Band 1, S. 268. Synonyme für Viburnum opulus L. sind: Opulus vulgaris Borkh. in Roem. nom. illeg., Opulus lobatofolia Gilib. nom. invalid., Vi"
+      },
+      {
+        "id": "s5088",
+        "sekcja": "wystepowanie",
+        "czesc": null,
+        "tekst": "Viburnum opulus jest jednym z około pięciu do sześciu gatunków należących do sekcji Opulus, występującej w obrębie strefy okołobiegunowej, w obrębie rodzaju Viburnum.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Schneeball"
+        },
+        "cytat": "Viburnum opulus ist eine von etwa fünf bis sechs Arten der circumboreal verbreiteten Sektion Opulus innerhalb der Gattung Viburnum."
+      },
+      {
+        "id": "s5089",
+        "sekcja": "ciekawostki",
+        "czesc": null,
+        "tekst": "W obrębie gatunku Viburnum opulus występują dwa lub trzy podgatunki. Niektórzy autorzy uznają je również za odrębne gatunki.",
+        "jezyk": "de",
+        "zrodlo": {
+          "nazwa": "de.wikipedia.org",
+          "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Schneeball"
+        },
+        "cytat": "Von der Art Viburnum opulus gibt es zwei oder drei Unterarten. Sie werden von manchen Autoren auch als Arten angesehen."
+      },
+      {
+        "id": "s5272",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "Gałązki wykorzystywano między innymi do dekorowania wianków, korowajów i rózg weselnych. W niektórych regionach kalina z owocami trafiała także do bukietów święconych podczas Święta Matki Boskiej Zielnej – 15 sierpnia.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "srebrni.pl",
+          "url": "https://srebrni.pl/2026/10/22/kalina-krzew-ktory-stal-sie-dziewczyna-symbolika-kaliny-w-kulturze-ludowej/"
+        },
+        "cytat": "Gałązki wykorzystywano między innymi do dekorowania wianków, korowajów i rózg weselnych. W niektórych regionach kalina z owocami trafiała także do bukietów święconych podczas Święta Matki Boskiej Zielnej – 15 sierpnia."
+      },
+      {
+        "id": "s5273",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "Na Podlasiu odnotowano zwyczaj sadzenia kaliny na grobach młodych ludzi, szczególnie dziewcząt i kawalerów. Krzew miał symbolizować czystość, młodość i smutek po przedwczesnej śmierci.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "srebrni.pl",
+          "url": "https://srebrni.pl/2026/10/22/kalina-krzew-ktory-stal-sie-dziewczyna-symbolika-kaliny-w-kulturze-ludowej/"
+        },
+        "cytat": "Na Podlasiu odnotowano zwyczaj sadzenia kaliny na grobach młodych ludzi, szczególnie dziewcząt i kawalerów. Krzew miał symbolizować czystość, młodość i smutek po przedwczesnej śmierci."
+      },
+      {
+        "id": "s5274",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "Takie nagrobne kaliny traktowano jako szczególne – ich złamanie lub wykopanie uznawano za czyn niedopuszczalny. Istniało również przekonanie, że dziewczyna, która umarła przed ślubem, może przemienić się w kalinę.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "srebrni.pl",
+          "url": "https://srebrni.pl/2026/10/22/kalina-krzew-ktory-stal-sie-dziewczyna-symbolika-kaliny-w-kulturze-ludowej/"
+        },
+        "cytat": "Takie nagrobne kaliny traktowano jako szczególne – ich złamanie lub wykopanie uznawano za czyn niedopuszczalny. Istniało również przekonanie, że dziewczyna, która umarła przed ślubem, może przemienić się w kalinę."
+      },
+      {
+        "id": "s5275",
+        "sekcja": "kultura",
+        "czesc": null,
+        "tekst": "W folklorze wschodniosłowiańskim, zwłaszcza w tradycji pieśniowej, pojawia się jeszcze jeden niezwykle interesujący motyw – kalinowy most. W pieśniach ludowych most z kaliny mógł symbolizować przejście przez granicę między światami, początkowo przede wszystkim między światem żywych i zmarłych.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "srebrni.pl",
+          "url": "https://srebrni.pl/2026/10/22/kalina-krzew-ktory-stal-sie-dziewczyna-symbolika-kaliny-w-kulturze-ludowej/"
+        },
+        "cytat": "W folklorze wschodniosłowiańskim, zwłaszcza w tradycji pieśniowej, pojawia się jeszcze jeden niezwykle interesujący motyw – kalinowy most. W pieśniach ludowych most z kaliny mógł symbolizować przejście przez granicę między światami, początk"
+      },
+      {
+        "id": "s5276",
+        "sekcja": "zastosowanie_lecznicze",
+        "czesc": "kora",
+        "tekst": "W tradycyjnym ziołolecznictwie korę kaliny stosowano m.in. przy bolesnych skurczach macicy, nietypowych krwawieniach z dróg rodnych oraz w sytuacjach związanych z ryzykiem poronienia.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "srebrni.pl",
+          "url": "https://srebrni.pl/2026/10/22/kalina-krzew-ktory-stal-sie-dziewczyna-symbolika-kaliny-w-kulturze-ludowej/"
+        },
+        "cytat": "W tradycyjnym ziołolecznictwie korę kaliny stosowano m.in. przy bolesnych skurczach macicy, nietypowych krwawieniach z dróg rodnych oraz w sytuacjach związanych z ryzykiem poronienia."
+      },
+      {
+        "id": "s5277",
+        "sekcja": "czesci_rosliny",
+        "czesc": "owoce",
+        "tekst": "Tradycyjnie wykorzystywano je po obróbce, m.in. przemrożeniu lub podgrzaniu, które zmniejszają ich charakterystyczną gorycz.",
+        "jezyk": "pl-PL",
+        "zrodlo": {
+          "nazwa": "srebrni.pl",
+          "url": "https://srebrni.pl/2026/10/22/kalina-krzew-ktory-stal-sie-dziewczyna-symbolika-kaliny-w-kulturze-ludowej/"
+        },
+        "cytat": "Tradycyjnie wykorzystywano je po obróbce, m.in. przemrożeniu lub podgrzaniu, które zmniejszają ich charakterystyczną gorycz."
       }
     ]
   },
   "scalone": {
     "wersja": 1,
-    "zaktualizowano": "2026-11-05",
+    "zaktualizowano": "2027-01-02",
     "pola": {
+      "opis": {
+        "tytul": "Opis - Opis ogólny",
+        "typ": "tekst",
+        "oryginal": "Rozłożysty krzew dorastający do 4-5 metrów wysokości, występujący pospolicie w wilgotnych lasach i zaroślach. Słynie z jaskrawoczerwonych, lśniących owoców, które zwisają w ciężkich baldachach i pozostają na krzewie długo po opadnięciu liści. Liście kaliny są szerokie, 3-5 klapowe, przypominające liście klonu. Jest to roślina o ogromnej sile symbolicznej w tradycji ludowej, obecna w pieśniach i legendach jako metafora dziewczęcej urody i nieszczęśliwej miłości.",
+        "tresc": [
+          {
+            "tekst": "Rozłożysty krzew dorastający do 4-5 metrów wysokości, występujący pospolicie w wilgotnych lasach i zaroślach.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Słynie z jaskrawoczerwonych, lśniących owoców, które zwisają w ciężkich baldachach i pozostają na krzewie długo po opadnięciu liści.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Liście kaliny są szerokie, 3-5 klapowe, przypominające liście klonu.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Jest to roślina o ogromnej sile symbolicznej w tradycji ludowej, obecna w pieśniach i legendach jako metafora dziewczęcej urody i nieszczęśliwej miłości.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kalina zachodnia (Viburnum opulus) to liściasty krzew z rodziny kalinowatych (Viburnaceae), należący do rodzaju kalina (Viburnum). Znana jest również pod nazwą kalina zachodnia (gatunek zachodni). Występuje powszechnie w Europie i jest uprawiany jako drzewo ogrodowe ze względu na walory dekoracyjne kwiatów i owoców, a ponadto na Ukrainie i w Rosji ma duże znaczenie kulturowe.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4639"
+            ]
+          },
+          {
+            "tekst": "Kalina zwyczajna (Viburnum opulus L. subsp. opulus) występuje w całej Europie oraz w zachodniej i północnej Azji. Jako neofit gatunek ten występuje również w niektórych częściach Ameryki Północnej.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5085"
+            ]
+          },
+          {
+            "tekst": "Viburnum opulus var. opulus pochodzi z Europy, północnej Afryki i Azji Środkowej.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2895"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "a78f45b5cb9fcd4d"
+      },
       "czesci_rosliny.kwiaty.opis_botaniczny": {
         "tytul": "Surowce i zbiory - Flos Viburni: Opis surowca",
         "typ": "tekst",
@@ -573,7 +984,7 @@
           {
             "tekst": "Kwiaty hermafrodytyczne są białe i zebrane w baldachy o średnicy 4–11 cm (2–4 cali) na szczytach łodyg.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2892"
@@ -616,7 +1027,7 @@
           {
             "tekst": "Liście są naprzeciwległe, trójpłatowe, o długości i szerokości 5–10 cm (2–4 cali), z zaokrągloną podstawą i grubo ząbkowanymi brzegami; na pierwszy rzut oka przypominają liście niektórych klonów, od których najłatwiej je odróżnić po nieco pomarszczonej powierzchni z wyraźnie zaznaczonymi żyłkami.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2891"
@@ -639,15 +1050,191 @@
           {
             "tekst": "Owocem jest kulista, jaskrawoczerwona pestkowa o średnicy 7–10 mm (1⁄4–3⁄8 cala), zawierająca jedno nasiono.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2893"
             ]
+          },
+          {
+            "tekst": "Dojrzały owoc jest często ignorowany przez ptaki i unikany przez ludzi ze względu na nieprzyjemny zapach, który wydziela się po jego zgnieceniu, a który niektórzy opisują jako „zapach starych skarpet” lub „mocz i wymioty”.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2889"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "1cfa732d0bf9ba26"
+        "wejscie": "198567c5fcad9ea4"
+      },
+      "ciekawostki": {
+        "tytul": "Wiedza tajemna - Ciekawostki",
+        "typ": "lista",
+        "oryginal": [
+          "Owoce kaliny po roztarciu wydzielają specyficzny zapach, który przypomina niektórym 'stare skarpety' lub ser – jest to wynik obecności kwasu masłowego i walerianowego. Zapach ten znika po zagotowaniu.",
+          "W tradycji ludowej wierzono, że dziewczyna, która umarła przed ślubem, zamienia się w krzew kaliny.",
+          "Nasiona kaliny mają unikalny, sercowaty kształt, co w dawnej 'medycynie sygnatur' oznaczało ich zbawienny wpływ na serce i sferę emocjonalną.",
+          "Kalina jest jedną z nielicznych roślin, której owoce są chętniej zjadane przez ptaki (jemiołuszki, gile) zimą, gdy kilkukrotnie przemarzną i stracą gorycz.",
+          "Na Podlasiu kalina zdobiła groby panien i kawalerów jako symbol czystości."
+        ],
+        "tresc": [
+          {
+            "tekst": "Owoce kaliny po roztarciu wydzielają specyficzny zapach, który przypomina niektórym 'stare skarpety' lub ser – jest to wynik obecności kwasu masłowego i walerianowego. Zapach ten znika po zagotowaniu.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "W tradycji ludowej wierzono, że dziewczyna, która umarła przed ślubem, zamienia się w krzew kaliny.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Nasiona kaliny mają unikalny, sercowaty kształt, co w dawnej 'medycynie sygnatur' oznaczało ich zbawienny wpływ na serce i sferę emocjonalną.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Kalina jest jedną z nielicznych roślin, której owoce są chętniej zjadane przez ptaki (jemiołuszki, gile) zimą, gdy kilkukrotnie przemarzną i stracą gorycz.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Na Podlasiu kalina zdobiła groby panien i kawalerów jako symbol czystości.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Viburnum opulus jest jednym z około pięciu do sześciu gatunków należących do sekcji Opulus, występującej w obrębie strefy okołobiegunowej, w obrębie rodzaju Viburnum.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5088"
+            ]
+          },
+          {
+            "tekst": "W języku angielskim nazywa się go „cranberry bush”, jednak ze względu na występowanie na kontynencie północnoamerykańskim blisko spokrewnionego gatunku – kaliny amerykańskiej (wersja angielska) (Viburnum trilobum) – w Stanach Zjednoczonych ten konkretny gatunek nazywany jest również „European cranberry bush”.",
+            "zrodla": [
+              3
+            ],
+            "fakty": [
+              "s4641"
+            ]
+          },
+          {
+            "tekst": "Gałązki wykorzystywano między innymi do dekorowania wianków, korowajów i rózg weselnych. W niektórych regionach kalina z owocami trafiała także do bukietów święconych podczas Święta Matki Boskiej Zielnej – 15 sierpnia.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5272"
+            ]
+          },
+          {
+            "tekst": "Na Podlasiu odnotowano zwyczaj sadzenia kaliny na grobach młodych ludzi, szczególnie dziewcząt i kawalerów. Krzew miał symbolizować czystość, młodość i smutek po przedwczesnej śmierci.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5273"
+            ]
+          },
+          {
+            "tekst": "Takie nagrobne kaliny traktowano jako szczególne – ich złamanie lub wykopanie uznawano za czyn niedopuszczalny. Istniało również przekonanie, że dziewczyna, która umarła przed ślubem, może przemienić się w kalinę.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5274"
+            ]
+          },
+          {
+            "tekst": "W folklorze wschodniosłowiańskim, zwłaszcza w tradycji pieśniowej, pojawia się jeszcze jeden niezwykle interesujący motyw – kalinowy most. W pieśniach ludowych most z kaliny mógł symbolizować przejście przez granicę między światami, początkowo przede wszystkim między światem żywych i zmarłych.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5275"
+            ]
+          },
+          {
+            "tekst": "Potoczna nazwa „guelder rose” nawiązuje do holenderskiej prowincji Gelderland, skąd rzekomo pochodzi popularna odmiana tej rośliny, znana jako „drzewo śnieżne”.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2885"
+            ]
+          },
+          {
+            "tekst": "Inne popularne nazwy to: bez wodny, kora skurczowa, drzewo śnieżne, śnieżka pospolita oraz europejski krzew żurawinowy, choć roślina ta nie jest blisko spokrewniona z żurawiną.",
+            "zrodla": [
+              2
+            ],
+            "fakty": [
+              "s2886"
+            ]
+          },
+          {
+            "tekst": "Liczba chromosomów podstawowa wynosi x = 9; występuje diploidia, 2n = 18. Dotyczy to również podgatunków Viburnum opulus subsp. calvescens i Viburnum opulus subsp. trilobum, a także odmiany „Roseum”.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5084"
+            ]
+          },
+          {
+            "tekst": "Pierwszy opis gatunku Viburnum opulus został opublikowany w 1753 roku przez Karola Linneusza w dziele „Species Plantarum”, tom 1, str. 268. Synonimy gatunku Viburnum opulus L. to: Opulus vulgaris Borkh. in Roem. nom. illeg., Opulus lobatofolia Gilib. nom. invalid., Viburnum lobatum Lam. nom. illeg., Viburnum glandulosum Salisb. nom. illeg., Opulus palustris Gray nom. illeg., Opulus glandulosus Moench.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5087"
+            ]
+          },
+          {
+            "tekst": "W obrębie gatunku Viburnum opulus występują dwa lub trzy podgatunki. Niektórzy autorzy uznają je również za odrębne gatunki.",
+            "zrodla": [
+              1
+            ],
+            "fakty": [
+              "s5089"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "15b185fc234e4729"
+      },
+      "zastosowanie.kulinarne": {
+        "tytul": "Praktyczne zastosowanie - Kuchnia",
+        "typ": "tekst",
+        "oryginal": "Konfitury, soki, galaretki, sosy do mięs (syberyjski przysmak). Owoce idealnie komponują się z jabłkiem lub gruszką, co łagodzi ich charakterystyczną gorycz.",
+        "tresc": [
+          {
+            "tekst": "Konfitury, soki, galaretki, sosy do mięs (syberyjski przysmak).",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Owoce idealnie komponują się z jabłkiem lub gruszką, co łagodzi ich charakterystyczną gorycz.",
+            "zrodla": [],
+            "fakty": []
+          },
+          {
+            "tekst": "Tradycyjnie wykorzystywano je po obróbce, m.in. przemrożeniu lub podgrzaniu, które zmniejszają ich charakterystyczną gorycz.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5277"
+            ]
+          }
+        ],
+        "model": "bez LLM",
+        "wejscie": "cc79b90c74943d43"
       },
       "czesci_rosliny.owoce.skladniki_aktywne": {
         "tytul": "Surowce i zbiory - Fructus Viburni: Substancje czynne",
@@ -688,7 +1275,7 @@
           {
             "tekst": "Owoce zawierają średnio 88,0% wody, a ich masa sucha składa się w 17,3% z węglowodanów i w 1,3% z lipidów.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2894"
@@ -711,15 +1298,24 @@
           {
             "tekst": "Termin „kora przeciwskurczowa” nawiązuje do stosowania tej kory w medycynie tradycyjnej w leczeniu skurczów, jednak nie ma naukowych dowodów potwierdzających jej skuteczność w tym ani w żadnym innym zastosowaniu.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2890"
             ]
+          },
+          {
+            "tekst": "W tradycyjnym ziołolecznictwie korę kaliny stosowano m.in. przy bolesnych skurczach macicy, nietypowych krwawieniach z dróg rodnych oraz w sytuacjach związanych z ryzykiem poronienia.",
+            "zrodla": [
+              4
+            ],
+            "fakty": [
+              "s5276"
+            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "8b531ecd3a36b25d"
+        "wejscie": "956d4eaf73327819"
       },
       "czesci_rosliny.owoce.wlasciwości": {
         "tytul": "Surowce i zbiory - Fructus Viburni: Działanie",
@@ -734,7 +1330,7 @@
           {
             "tekst": "Owoc ten nadaje się do spożycia w niewielkich ilościach, ma bardzo gorzki smak; można z niego przygotować dżem.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2887"
@@ -762,82 +1358,43 @@
           {
             "tekst": "Jest jednak lekko toksyczny i spożyty w dużych ilościach może wywołać wymioty lub biegunkę.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2888"
             ]
-          },
-          {
-            "tekst": "Dojrzały owoc jest często ignorowany przez ptaki i unikany przez ludzi ze względu na nieprzyjemny zapach, który wydziela się po jego zgnieceniu, a który niektórzy opisują jako „zapach starych skarpet” lub „mocz i wymioty”.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s2889"
-            ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "21d5ffcc6bf358cf"
+        "wejscie": "1634fda17ba7da69"
       },
-      "ciekawostki": {
-        "tytul": "Wiedza tajemna - Ciekawostki",
-        "typ": "lista",
-        "oryginal": [
-          "Owoce kaliny po roztarciu wydzielają specyficzny zapach, który przypomina niektórym 'stare skarpety' lub ser – jest to wynik obecności kwasu masłowego i walerianowego. Zapach ten znika po zagotowaniu.",
-          "W tradycji ludowej wierzono, że dziewczyna, która umarła przed ślubem, zamienia się w krzew kaliny.",
-          "Nasiona kaliny mają unikalny, sercowaty kształt, co w dawnej 'medycynie sygnatur' oznaczało ich zbawienny wpływ na serce i sferę emocjonalną.",
-          "Kalina jest jedną z nielicznych roślin, której owoce są chętniej zjadane przez ptaki (jemiołuszki, gile) zimą, gdy kilkukrotnie przemarzną i stracą gorycz.",
-          "Na Podlasiu kalina zdobiła groby panien i kawalerów jako symbol czystości."
-        ],
+      "wymagania.stanowisko": {
+        "tytul": "Natura i siedlisko - Stanowisko",
+        "typ": "tekst",
+        "oryginal": "Półcieniste do słonecznego. Najlepiej owocuje w miejscach jasnych, ale o wilgotnym powietrzu.",
         "tresc": [
           {
-            "tekst": "Owoce kaliny po roztarciu wydzielają specyficzny zapach, który przypomina niektórym 'stare skarpety' lub ser – jest to wynik obecności kwasu masłowego i walerianowego. Zapach ten znika po zagotowaniu.",
+            "tekst": "Półcieniste do słonecznego.",
             "zrodla": [],
             "fakty": []
           },
           {
-            "tekst": "W tradycji ludowej wierzono, że dziewczyna, która umarła przed ślubem, zamienia się w krzew kaliny.",
+            "tekst": "Najlepiej owocuje w miejscach jasnych, ale o wilgotnym powietrzu.",
             "zrodla": [],
             "fakty": []
           },
           {
-            "tekst": "Nasiona kaliny mają unikalny, sercowaty kształt, co w dawnej 'medycynie sygnatur' oznaczało ich zbawienny wpływ na serce i sferę emocjonalną.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Kalina jest jedną z nielicznych roślin, której owoce są chętniej zjadane przez ptaki (jemiołuszki, gile) zimą, gdy kilkukrotnie przemarzną i stracą gorycz.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Na Podlasiu kalina zdobiła groby panien i kawalerów jako symbol czystości.",
-            "zrodla": [],
-            "fakty": []
-          },
-          {
-            "tekst": "Potoczna nazwa „guelder rose” nawiązuje do holenderskiej prowincji Gelderland, skąd rzekomo pochodzi popularna odmiana tej rośliny, znana jako „drzewo śnieżne”.",
+            "tekst": "Viburnum opulus L. subsp. opulus występuje w Europie Środkowej od równin aż po Alpy, na wysokości około 1000 metrów. W Alpach Allgäu gatunek ten osiąga wysokość do 1100 metrów. Kalina pospolita występuje przede wszystkim w wilgotnych zaroślach, na brzegach strumieni, rzek i jezior, a także na skrajach lasów.",
             "zrodla": [
               1
             ],
             "fakty": [
-              "s2885"
-            ]
-          },
-          {
-            "tekst": "Inne popularne nazwy to: bez wodny, kora skurczowa, drzewo śnieżne, śnieżka pospolita oraz europejski krzew żurawinowy, choć roślina ta nie jest blisko spokrewniona z żurawiną.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s2886"
+              "s5086"
             ]
           }
         ],
         "model": "bez LLM",
-        "wejscie": "91f770f4136a5743"
+        "wejscie": "4140658f96578a32"
       },
       "zastosowanie.ogrodowe": {
         "tytul": "Praktyczne zastosowanie - Ogród",
@@ -857,7 +1414,7 @@
           {
             "tekst": "Viburnum opulus uprawia się jako roślinę ozdobną ze względu na kwiaty i jagody; najlepiej rośnie na glebach wilgotnych, umiarkowanie zasadowych, choć dobrze znosi większość rodzajów gleb.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2896"
@@ -866,7 +1423,7 @@
           {
             "tekst": "Odmiany „Notcutt’s Variety”, „Roseum” oraz „Xanthocarpum” o żółtych owocach otrzymały nagrodę Garden Merit przyznawaną przez Królewskie Towarzystwo Ogrodnicze.",
             "zrodla": [
-              1
+              2
             ],
             "fakty": [
               "s2897"
@@ -888,37 +1445,23 @@
       "s2892",
       "s2893",
       "s2894",
+      "s2895",
       "s2896",
-      "s2897"
+      "s2897",
+      "s4639",
+      "s4641",
+      "s5084",
+      "s5085",
+      "s5086",
+      "s5087",
+      "s5088",
+      "s5089",
+      "s5272",
+      "s5273",
+      "s5274",
+      "s5275",
+      "s5276",
+      "s5277"
     ]
-  },
-  "rozmieszczenie": {
-    "wersja": 1,
-    "zaktualizowano": "2026-11-05",
-    "jak": "llm:groq/openai/gpt-oss-120b",
-    "wejscie": "f7ec5dda22d22943",
-    "wstawki": [
-      {
-        "miejsce": "natura/wystepowanie",
-        "rozdzial": "Natura i siedlisko",
-        "tytul": "Występowanie i zasięg",
-        "ikona": "ra-compass",
-        "nowy": true,
-        "punkty": [
-          {
-            "tekst": "Viburnum opulus var. opulus pochodzi z Europy, północnej Afryki i Azji Środkowej.",
-            "zrodla": [
-              1
-            ],
-            "fakty": [
-              "s2895"
-            ],
-            "sekcja": "wystepowanie",
-            "czesc": null
-          }
-        ]
-      }
-    ],
-    "duplikaty": []
   }
 }
